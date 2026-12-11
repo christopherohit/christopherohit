@@ -25,13 +25,20 @@ Focusing on **3D Gaussian Splatting (3DGS)**, **Neural Radiance Fields (NeRF)**,
 
 | Project | Domain | Summary |
 | :--- | :--- | :--- |
-| [**Hybrid-3DGS**](https://github.com/christopherohit/Hybrid-3DGS) | 3DGS · Talking Head | High-fidelity, speech-driven talking head synthesis free of visual artifacts |
-| [**SyncFace**](https://github.com/christopherohit/SyncFace) | NeRF · 3DGS | Hybrid approach combining Collapse NeRF and 3DGS for talking-head synthesis |
+| [**Hybrid-3DGS**](https://github.com/christopherohit/Hybrid-3DGS) ([Pages](https://christopherohit.github.io/Hybrid-3DGS/)) | 3DGS · Talking Head | High-fidelity, speech-driven talking head synthesis free of visual artifacts |
+| [**SyncFace**](https://github.com/christopherohit/SyncFace) ([Pages](https://christopherohit.github.io/SyncFace/)) | NeRF · 3DGS | Hybrid approach combining Collapse NeRF and 3DGS for talking-head synthesis |
 | [**pairtalk-research-landscape**](https://github.com/christopherohit/pairtalk-research-landscape) | Facial Motion | Reproducible research landscape and architecture notes for PairTalk |
-| [**CarInspectionDamage**](https://github.com/christopherohit/CarInspectionDamage) | Computer Vision | Automated vehicle damage detection and inspection pipeline |
+| [**CarInspectionDamage**](https://github.com/christopherohit/CarInspectionDamage) ([Pages](https://christopherohit.github.io/CarInspectionDamage/)) | Computer Vision | Automated vehicle damage detection and inspection pipeline |
 | [**nerf_data_preprocessing**](https://github.com/christopherohit/nerf_data_preprocessing) | NeRF · 3D Vision | Data preprocessing utilities for Neural Radiance Fields pipelines |
 | [**OCR_Extract-Feature-CAD**](https://github.com/christopherohit/OCR_Extract-Feature-CAD) | OCR · CAD | Feature extraction from CAD drawings using OCR |
 | [**Voice-Clone-TTS**](https://github.com/christopherohit/Voice-Clone-TTS) | Speech · TTS | Deep learning text-to-speech and voice cloning exploration |
+
+---
+
+### Recently Updated Repositories
+
+<!-- RECENT_REPOS_START -->
+<!-- RECENT_REPOS_END -->
 
 ---
 
@@ -45,3 +52,9 @@ Focusing on **3D Gaussian Splatting (3DGS)**, **Neural Radiance Fields (NeRF)**,
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
+
+---
+
+### GitHub Overview
+
+![GitHub Overview](assets/profile-overview.svg)
