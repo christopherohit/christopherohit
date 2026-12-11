@@ -1,0 +1,40 @@
+name: Daily Profile Stats & Activity Update
+
+on:
+  schedule:
+    # 09:00, 15:00, 21:00 Asia/Ho_Chi_Minh (UTC+7)
+    - cron: '0 2,8,14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Update GitHub stats SVG and recent activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: christopherohit
+        run: python scripts/update_profile_stats.py
+
+      - name: Commit and push updates if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-overview.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile overview stats and recent activity"
+            git push
+          else
+            echo "No changes to commit."
+          fi
