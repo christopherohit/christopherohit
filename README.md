@@ -45,12 +45,3 @@ Focusing on **3D Gaussian Splatting (3DGS)**, **Neural Radiance Fields (NeRF)**,
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
-
----
-
-### GitHub Metrics
-
-<p align="left">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=christopherohit&show_icons=true&theme=transparent&hide_border=true&title_color=539bf5&icon_color=539bf5&text_color=adbac7" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=christopherohit&layout=compact&theme=transparent&hide_border=true&title_color=539bf5&text_color=adbac7" alt="Top Languages" />
-</p>
