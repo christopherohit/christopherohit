@@ -59,11 +59,11 @@ Focusing on **Enterprise Generative AI & LLM Systems**, **3D Gaussian Splatting 
 ### Recently Updated Repositories
 
 <!-- RECENT_REPOS_START -->
+- [**portfolio**](https://github.com/christopherohit/portfolio) (9★) — Personal developer portfolio showcasing AI, Computer Vision, and software engineering projects.
+- [**KSE-2023**](https://github.com/christopherohit/KSE-2023) — Object detection implementation from scratch using a ResNet-101 backbone and region proposals in PyTorch and TensorFlow.
 - [**SyncFace**](https://github.com/christopherohit/SyncFace) (1★) — SynthFace: Hybrid Approach based on Collapse NeRF and 3DGS to Achieve High Performance
 - [**CarInspectionDamage**](https://github.com/christopherohit/CarInspectionDamage) (24★) — Automated vehicle damage detection and inspection pipeline using YOLO object detection.
 - [**Hybrid-3DGS**](https://github.com/christopherohit/Hybrid-3DGS) — Hybrid-3DGS: A Framework for High-Fidelity, Speech-Driven Talking Head Synthesis Free of Visual Artifacts
-- [**clox.io**](https://github.com/christopherohit/clox.io) (1★) — Java desktop student management application built with NetBeans.
-- [**GraphIsomorphisms**](https://github.com/christopherohit/GraphIsomorphisms) — JavaScript library for testing graph isomorphism via DataScript-based unification over edge lists.
 <!-- RECENT_REPOS_END -->
 
 ---
