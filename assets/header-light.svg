@@ -1,0 +1,85 @@
+<svg width="840" height="176" viewBox="0 0 840 176" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nhan Huynh (@christopherohit) — Senior AI Engineer (POC Lead) @ FPT Software · AI Researcher">
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5E0D6" stroke-width="0.65" />
+    </pattern>
+    <clipPath id="schematic-clip-light">
+      <rect x="556" y="20" width="260" height="136" rx="4" />
+    </clipPath>
+  </defs>
+
+  <!-- Warm paper surface with crisp hairline border -->
+  <rect x="0.5" y="0.5" width="839" height="175" rx="10" fill="#FAF8F5" stroke="#E3DED5" />
+
+  <!-- Editorial Masthead (Left) -->
+  <rect x="36" y="31" width="24" height="2" rx="1" fill="#B8432E" />
+  <text x="68" y="35.5" fill="#857F76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="500" letter-spacing="1.4">AI SYSTEMS · RESEARCH · HO CHI MINH CITY</text>
+
+  <text x="36" y="79" fill="#1B1917" font-family="Georgia, 'Iowan Old Style', 'Liberation Serif', 'Times New Roman', serif" font-size="33" font-weight="700" letter-spacing="-0.4">Nhan Huynh<tspan dx="12" fill="#857F76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="400" letter-spacing="0">@christopherohit</tspan></text>
+
+  <text x="36" y="108" fill="#44403C" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Senior AI Engineer (POC Lead) @ FPT Software · AI Researcher</text>
+
+  <!-- Architectural accent hairline -->
+  <line x1="36" y1="127" x2="518" y2="127" stroke="#E3DED5" stroke-width="1" />
+  <line x1="36" y1="127" x2="84" y2="127" stroke="#B8432E" stroke-width="1.75" />
+
+  <text x="36" y="148" fill="#6E6860" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.4" letter-spacing="0.1">Enterprise GenAI &amp; LLMs<tspan fill="#B8432E"> · </tspan>3D Gaussian Splatting<tspan fill="#B8432E"> · </tspan>Computer Vision<tspan fill="#B8432E"> · </tspan>AI4E</text>
+
+  <!-- Vertical structural divider -->
+  <line x1="542" y1="22" x2="542" y2="154" stroke="#E8E3DA" stroke-width="1" />
+
+  <!-- Right-side Mathematical / 3DGS & Neural Graph Vector Schematic -->
+  <g clip-path="url(#schematic-clip-light)">
+    <rect x="556" y="20" width="260" height="136" fill="url(#grid-light)" opacity="0.65" />
+
+    <!-- Subtle corner registration brackets -->
+    <path d="M 562 30 L 562 24 L 568 24" stroke="#B5AFA5" stroke-width="0.9" fill="none" />
+    <path d="M 810 146 L 810 152 L 804 152" stroke="#B5AFA5" stroke-width="0.9" fill="none" />
+
+    <!-- Neural / latent graph edges -->
+    <g stroke="#2C4A63" stroke-width="0.85" opacity="0.34">
+      <line x1="592" y1="56" x2="646" y2="44" />
+      <line x1="646" y1="44" x2="702" y2="89" />
+      <line x1="702" y1="89" x2="772" y2="52" />
+      <line x1="592" y1="56" x2="610" y2="116" />
+      <line x1="702" y1="89" x2="758" y2="128" />
+      <line x1="646" y1="44" x2="772" y2="52" stroke-dasharray="2.5 3" />
+      <line x1="610" y1="116" x2="758" y2="128" stroke-dasharray="2.5 3" />
+    </g>
+
+    <!-- Highlighted geodesic / attention vector -->
+    <line x1="610" y1="116" x2="702" y2="89" stroke="#B8432E" stroke-width="1.15" opacity="0.72" />
+
+    <!-- Primary anisotropic 3D Gaussian covariance contours -->
+    <g transform="translate(702, 89) rotate(-22)">
+      <line x1="-74" y1="0" x2="74" y2="0" stroke="#857F76" stroke-width="0.7" stroke-dasharray="2 3" opacity="0.55" />
+      <line x1="0" y1="-38" x2="0" y2="38" stroke="#857F76" stroke-width="0.7" stroke-dasharray="2 3" opacity="0.55" />
+      <ellipse cx="0" cy="0" rx="66" ry="32" stroke="#2C4A63" stroke-width="0.85" stroke-dasharray="3.5 3" opacity="0.4" />
+      <ellipse cx="0" cy="0" rx="43" ry="20.5" fill="#2C4A63" fill-opacity="0.05" stroke="#2C4A63" stroke-width="0.95" opacity="0.6" />
+      <ellipse cx="0" cy="0" rx="19" ry="9" fill="#B8432E" fill-opacity="0.09" stroke="#B8432E" stroke-width="1.2" />
+    </g>
+
+    <!-- Secondary Gaussian cluster -->
+    <g transform="translate(610, 116) rotate(16)">
+      <ellipse cx="0" cy="0" rx="26" ry="13" stroke="#2C4A63" stroke-width="0.8" stroke-dasharray="2.5 2.5" opacity="0.4" />
+      <ellipse cx="0" cy="0" rx="12" ry="6" fill="#2C4A63" fill-opacity="0.06" stroke="#2C4A63" stroke-width="0.9" opacity="0.55" />
+    </g>
+
+    <!-- Tertiary subtle contour -->
+    <g transform="translate(772, 52) rotate(-12)">
+      <ellipse cx="0" cy="0" rx="19" ry="9.5" stroke="#2C4A63" stroke-width="0.8" opacity="0.38" />
+    </g>
+
+    <!-- Latent graph nodes -->
+    <circle cx="592" cy="56" r="2.6" fill="#FAF8F5" stroke="#2C4A63" stroke-width="1.1" opacity="0.75" />
+    <circle cx="646" cy="44" r="2.3" fill="#2C4A63" opacity="0.65" />
+    <circle cx="772" cy="52" r="2.3" fill="#FAF8F5" stroke="#2C4A63" stroke-width="1.1" opacity="0.75" />
+    <circle cx="758" cy="128" r="2.5" fill="#FAF8F5" stroke="#2C4A63" stroke-width="1.1" opacity="0.7" />
+    <circle cx="610" cy="116" r="2.7" fill="#B8432E" opacity="0.85" />
+    <circle cx="702" cy="89" r="3" fill="#B8432E" />
+
+    <!-- Restrained scientific figure labels -->
+    <text x="808" y="33" fill="#857F76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" text-anchor="end" letter-spacing="0.8">FIG. 01 · 3DGS / LATENT</text>
+    <text x="804" y="148" fill="#857F76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" text-anchor="end" letter-spacing="0.4">&#931; = R S S<tspan dy="-3" font-size="6.2">T</tspan><tspan dy="3"> R</tspan><tspan dy="-3" font-size="6.2">T</tspan></text>
+  </g>
+</svg>
