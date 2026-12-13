@@ -11,7 +11,7 @@
   <a href="mailto:nhanht.18@grad.uit.edu.vn">Email</a>
 </p>
 
-Senior AI Engineer (POC Lead) at **FPT Software** and AI Researcher based in Ho Chi Minh City (M.S. in Mathematics & Data Science, UIT VNU-HCM). My work focuses on **Enterprise Generative AI & LLM Systems**, **3D Gaussian Splatting for digital humans**, **applied Computer Vision**, and open interactive AI education through [**AI4E**](https://christopherohit.github.io/ai4e/).
+Senior AI Engineer at **FPT Software** and AI Researcher based in Ho Chi Minh City (M.S. in Mathematics & Data Science, UIT VNU-HCM). My work focuses on **Enterprise Generative AI & LLM Systems**, **3D Gaussian Splatting for digital humans**, **applied Computer Vision**, and open interactive AI education through [**AI4E**](https://christopherohit.github.io/ai4e/).
 
 ## Flagship Work
 
