@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile-overview.svg README.md
+          git add assets/profile-overview.svg assets/profile-overview-light.svg assets/profile-overview-dark.svg README.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: update profile overview stats and recent activity"
             git push
