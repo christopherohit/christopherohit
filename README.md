@@ -50,11 +50,11 @@ Senior AI Engineer (POC Lead) at **FPT Software** and AI Researcher based in Ho 
 ## Recently Updated
 
 <!-- RECENT_REPOS_START -->
-- [**portfolio**](https://github.com/christopherohit/portfolio) (9★) — Personal developer portfolio showcasing AI, Computer Vision, and software engineering projects.
+- [**kaggle-grandmaster-lab**](https://github.com/christopherohit/kaggle-grandmaster-lab) — Public GitHub <-> Kaggle Grandmaster Lab: VehiDE v2.0 (10.0/10), Name That LLM Stylometry Suite, and Santa 2026 Algebraic Atlas
 - [**KSE-2023**](https://github.com/christopherohit/KSE-2023) — Object detection implementation from scratch using a ResNet-101 backbone and region proposals in PyTorch and TensorFlow.
+- [**gittimeline**](https://github.com/christopherohit/gittimeline) — Watch any public GitHub repository perform its commit history live in your browser
+- [**portfolio**](https://github.com/christopherohit/portfolio) (9★) — Personal developer portfolio showcasing AI, Computer Vision, and software engineering projects.
 - [**SyncFace**](https://github.com/christopherohit/SyncFace) (1★) — SynthFace: Hybrid Approach based on Collapse NeRF and 3DGS to Achieve High Performance
-- [**CarInspectionDamage**](https://github.com/christopherohit/CarInspectionDamage) (24★) — Automated vehicle damage detection and inspection pipeline using YOLO object detection.
-- [**Hybrid-3DGS**](https://github.com/christopherohit/Hybrid-3DGS) — Hybrid-3DGS: A Framework for High-Fidelity, Speech-Driven Talking Head Synthesis Free of Visual Artifacts
 <!-- RECENT_REPOS_END -->
 
 ## GitHub Overview
