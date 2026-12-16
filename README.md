@@ -22,15 +22,18 @@ Senior AI Engineer (POC Lead) at **FPT Software** and AI Researcher based in Ho 
 | **Hybrid-3DGS** | 3DGS · Digital Humans | Artifact-free speech-driven 3D Gaussian Splatting talking-head synthesis (*MAPR 2026*). | [Code](https://github.com/christopherohit/Hybrid-3DGS) · [Page](https://christopherohit.github.io/Hybrid-3DGS/) |
 | **CarInspectionDamage** | Computer Vision | Automated vehicle damage detection and repair-cost estimation at `97.69%` accuracy (24★ · *Top 10 AI Award 2022*). | [Code](https://github.com/christopherohit/CarInspectionDamage) · [Page](https://christopherohit.github.io/CarInspectionDamage/) |
 | **U-Net Chest CT Segmentation** | Medical AI · U-Net | Improved Attention U-Net for COVID-19 chest CT lesion segmentation at `99.61%` accuracy (*SOMET 2022 Best Paper*). | [Code](https://github.com/christopherohit/unet-lung-segmentation) · [DOI](https://doi.org/10.3233/FAIA220288) |
-| **Kaggle Grandmaster Lab** | Open Datasets · Benchmarks | Public GitHub ↔ Kaggle mirror: VehiDE v2.0 (`10.0/10` Usability, `13,622` clean images), Name That LLM 18-Model Stylometry Suite, and Santa 2026 Algebraic Atlas. | [Repo](https://github.com/christopherohit/kaggle-grandmaster-lab) · [Kaggle](https://www.kaggle.com/hendrichscullen) |
+| **Kaggle Grandmaster Lab** | Open Datasets · Benchmarks | Public GitHub ↔ Kaggle mirror: **5/5 Kaggle Datasets (`10.00/10` Usability)** & **5/5 Public Notebooks** spanning VehiDE v2.0, Name That LLM Forensics, Santa 2026 Algebraic Atlas, Google QCC Quantum Verifier Atlas, and PLE/GGA Agent Harness Atlas. | [Repo](https://github.com/christopherohit/kaggle-grandmaster-lab) · [Kaggle](https://www.kaggle.com/hendrichscullen) |
+| **OSS Systems Contributions** | CUDA · Triton · LLM Serving | **3 PRs Merged** in [`jesdga95/basalt`](https://github.com/jesdga95/basalt/pull/2760) (`#2642`, `#2660`, `#2760` Blackwell `sm_120` BF16/Q8 GEMM), root-cause adopted in [`huggingface/peft#4290`](https://github.com/huggingface/peft/issues/4290), and open Triton/serving PRs in [`sglang#57757`](https://github.com/sgl-project/sglang/pull/57757) & [`vllm#74081`](https://github.com/vllm-project/vllm/pull/74081). | [Basalt #2760](https://github.com/jesdga95/basalt/pull/2760) · [SGLang #57757](https://github.com/sgl-project/sglang/pull/57757) |
 
 ## Kaggle Datasets & Public Benchmarks
 
 | Asset | Type | Verified Highlights | Link |
 | :--- | :--- | :--- | :--- |
 | **VehiDE Dataset v2.0** | Dataset (`10.0/10`) | `13,622` clean RGB JPEGs, `35,487` verified masks (7 classes), `0` leakage + `YOLO11s-seg` GPU benchmark (`0.4248` Box / `0.3857` Mask mAP@50). | [Dataset](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection) · [Notebook](https://www.kaggle.com/code/hendrichscullen/vehide-v2-complete-eda-coco-masks-yolo11-seg-b) |
-| **Name That LLM — 18-Model Stylometry Suite** | Dataset & Notebook | `132` forensic typography/discourse features + `GroupKFold(prompt_id)` CPU orthogonal baseline (`0.3671` Balanced Acc). | [Dataset](https://www.kaggle.com/datasets/hendrichscullen/name-that-llm-18-model-forensic-stylometry-suite) · [Notebook](https://www.kaggle.com/code/hendrichscullen/name-that-llm-stylometry-eda-prior-shift-oof) |
-| **Santa 2026 — Algebraic Complexity Atlas** | Dataset & Notebook | 64-bit Pollard-Rho prime factorizations + 91.0% CV family classifier + C++20 verified `320,224`-op baseline (`4.65×` vs sample). | [Dataset](https://www.kaggle.com/datasets/hendrichscullen/santa-2026-1000-puzzle-algebraic-complexity-atlas) · [Notebook](https://www.kaggle.com/code/hendrichscullen/santa-2026-algebraic-anatomy-c-20-solver) |
+| **Name That LLM — 18-Model Stylometry Suite** | Dataset (`10.0/10`) | `132` forensic typography/discourse features + `GroupKFold(prompt_id)` CPU orthogonal baseline (`0.3671` Balanced Acc). | [Dataset](https://www.kaggle.com/datasets/hendrichscullen/name-that-llm-18-model-forensic-stylometry-suite) · [Notebook](https://www.kaggle.com/code/hendrichscullen/name-that-llm-stylometry-eda-prior-shift-oof) |
+| **Santa 2026 — Algebraic Complexity Atlas** | Dataset (`10.0/10`) | 64-bit Pollard-Rho prime factorizations + 91.0% CV family classifier + C++20 verified `320,224`-op baseline (`4.65×` vs sample). | [Dataset](https://www.kaggle.com/datasets/hendrichscullen/santa-2026-1000-puzzle-algebraic-complexity-atlas) · [Notebook](https://www.kaggle.com/code/hendrichscullen/santa-2026-algebraic-anatomy-c-20-solver) |
+| **Google QCC — Quantum Verifier Atlas & Salt Ledger** | Dataset (`10.0/10`) | `7,278` exact analytical rows mapping DQI Clopper-Pearson `R(ε⁺)·Q²·T`, InvSqrt `Q·C` tolerance frontiers, and `FeMoCo76o113e` DFTHC-SOS `λ_eff` surfaces. | [Dataset](https://www.kaggle.com/datasets/hendrichscullen/google-qcc-verifier-atlas-salt-ledger) · [Notebook](https://www.kaggle.com/code/hendrichscullen/qcc-verifier-anatomy-cost-salt-eda) |
+| **PLE & GGA — Agent Harness Benchmark Atlas** | Dataset (`10.0/10`) | Structured 29-task Physical-Engineering Last Exam (`G=0` cliff surface) + 20 fps / 200 ms Generalist Gaming Agent latency-action budget benchmarks. | [Dataset](https://www.kaggle.com/datasets/hendrichscullen/ple-gga-agent-harness-benchmark-atlas) · [Notebook](https://www.kaggle.com/code/hendrichscullen/ple-gga-agent-harness-eda-benchmark) |
 
 ## Selected Publications
 
@@ -50,11 +53,11 @@ Senior AI Engineer (POC Lead) at **FPT Software** and AI Researcher based in Ho 
 ## Recently Updated
 
 <!-- RECENT_REPOS_START -->
-- [**kaggle-grandmaster-lab**](https://github.com/christopherohit/kaggle-grandmaster-lab) — Public GitHub <-> Kaggle Grandmaster Lab: VehiDE v2.0 (10.0/10), Name That LLM Stylometry Suite, and Santa 2026 Algebraic Atlas
-- [**KSE-2023**](https://github.com/christopherohit/KSE-2023) — Object detection implementation from scratch using a ResNet-101 backbone and region proposals in PyTorch and TensorFlow.
-- [**gittimeline**](https://github.com/christopherohit/gittimeline) — Watch any public GitHub repository perform its commit history live in your browser
 - [**portfolio**](https://github.com/christopherohit/portfolio) (9★) — Personal developer portfolio showcasing AI, Computer Vision, and software engineering projects.
+- [**KSE-2023**](https://github.com/christopherohit/KSE-2023) — Object detection implementation from scratch using a ResNet-101 backbone and region proposals in PyTorch and TensorFlow.
 - [**SyncFace**](https://github.com/christopherohit/SyncFace) (1★) — SynthFace: Hybrid Approach based on Collapse NeRF and 3DGS to Achieve High Performance
+- [**CarInspectionDamage**](https://github.com/christopherohit/CarInspectionDamage) (24★) — Automated vehicle damage detection and inspection pipeline using YOLO object detection.
+- [**Hybrid-3DGS**](https://github.com/christopherohit/Hybrid-3DGS) — Hybrid-3DGS: A Framework for High-Fidelity, Speech-Driven Talking Head Synthesis Free of Visual Artifacts
 <!-- RECENT_REPOS_END -->
 
 ## GitHub Overview
