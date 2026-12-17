@@ -1,4 +1,4 @@
-# AI research & engineering
+![Nhan Huynh — AI engineer and researcher; computer vision, multimodal AI and AI education](./profile-research-banner.svg)
 
 I build systems that interpret images, animate faces from speech, and make AI easier to learn. I’m based in Ho Chi Minh City.
 
