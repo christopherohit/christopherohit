@@ -1,26 +1,18 @@
-![Nhan Huynh — AI engineer and researcher; computer vision, multimodal AI and AI education](./profile-research-banner.svg)
+![Nhan Huynh — AI engineer and researcher](https://github.com/christopherohit/christopherohit/raw/8cb00152a68e0d2749667730fc053fda739f07b6/profile-research-banner.svg)
 
-I build systems that interpret images, animate faces from speech, and make AI easier to learn. I’m based in Ho Chi Minh City.
+I’m a senior AI engineer and researcher based in Ho Chi Minh City. I work on computer vision and multimodal systems, from animating 3D faces with speech to spotting vehicle damage in photos.
 
-**[Portfolio ↗](https://christopherohit.github.io/portfolio/)** · **[Kaggle ↗](https://www.kaggle.com/hendrichscullen)** · **[LinkedIn ↗](https://www.linkedin.com/in/nhanht/)**
+[Portfolio](https://christopherohit.github.io/portfolio/) · [Kaggle](https://www.kaggle.com/hendrichscullen) · [LinkedIn](https://www.linkedin.com/in/nhanht/)
 
-> [!TIP]
-> **Start here: [AI4E ↗](https://christopherohit.github.io/ai4e/)**  
-> Learn how AI works with Vietnamese explainers and interactive labs.
+## Start with AI4E
 
-## Selected work
+[**Open AI4E**](https://christopherohit.github.io/ai4e/) to learn AI in Vietnamese. The lessons pair explanations with interactive experiments you can try in your browser.
 
-### 01 · Speech-driven 3D faces
-**[Hybrid-3DGS demo](https://christopherohit.github.io/Hybrid-3DGS/)** · [Code](https://github.com/christopherohit/Hybrid-3DGS)  
-See how audio controls the mouth and nearby facial motion in a 3D talking head.
+## Research & open work
 
-### 02 · Vehicle damage detection
-**[VehiDE on Kaggle](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection)** · [Code](https://github.com/christopherohit/CarInspectionDamage) · [Dataset paper](https://doi.org/10.1109/KSE59128.2023.10299490)  
-Explore real vehicle photos and the labels used to train damage detectors.
-
-### 03 · Reproducible AI experiments
-**[Kaggle benchmarks & notebooks](https://github.com/christopherohit/kaggle-grandmaster-lab)**  
-Run baselines and explore the paired datasets and notebooks.
+- **[Hybrid-3DGS](https://christopherohit.github.io/Hybrid-3DGS/)**: Watch how a 3D face moves with speech. [Source code](https://github.com/christopherohit/Hybrid-3DGS)
+- **[VehiDE](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection)**: Explore vehicle photos and damage annotations for training detection models. [Dataset paper](https://doi.org/10.1109/KSE59128.2023.10299490) · [Code](https://github.com/christopherohit/CarInspectionDamage)
+- **[Kaggle research lab](https://github.com/christopherohit/kaggle-grandmaster-lab)**: Run baseline notebooks and find the corresponding datasets.
 
 <details>
 <summary>Recently updated repositories</summary>
