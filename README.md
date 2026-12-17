@@ -1,21 +1,26 @@
-# Nhan Huynh
+# AI research & engineering
 
-I’m an AI engineer and researcher in Ho Chi Minh City. Two questions behind my research: how do you make a digital face move in time with someone’s voice, and how do you teach a model to spot damage in a photo of a car?
+I build systems that interpret images, animate faces from speech, and make AI easier to learn. I’m based in Ho Chi Minh City.
 
-[Portfolio](https://christopherohit.github.io/portfolio/) · [Kaggle](https://www.kaggle.com/hendrichscullen) · [LinkedIn](https://www.linkedin.com/in/nhanht/)
+**[Portfolio ↗](https://christopherohit.github.io/portfolio/)** · **[Kaggle ↗](https://www.kaggle.com/hendrichscullen)** · **[LinkedIn ↗](https://www.linkedin.com/in/nhanht/)**
 
-## Explore my work
+> [!TIP]
+> **Start here: [AI4E ↗](https://christopherohit.github.io/ai4e/)**  
+> Learn how AI works with Vietnamese explainers and interactive labs.
 
-**Learn AI in Vietnamese.** [AI4E](https://christopherohit.github.io/ai4e/) pairs short experiments with explanations. Start with a question: when a model makes a bad prediction, how does it decide what to change? Try the gradient descent example in the knowledge library.
+## Selected work
 
-**See how speech drives a digital face.** [Hybrid-3DGS](https://github.com/christopherohit/Hybrid-3DGS) uses speech to animate a 3D head. The project shows how the mouth tracks speech and what happens to the rest of the face between frames.
+### 01 · Speech-driven 3D faces
+**[Hybrid-3DGS demo](https://christopherohit.github.io/Hybrid-3DGS/)** · [Code](https://github.com/christopherohit/Hybrid-3DGS)  
+See how audio controls the mouth and nearby facial motion in a 3D talking head.
 
-**Try vehicle damage detection.** The [VehiDE dataset](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection) pairs vehicle photos with damage annotations. Use the [inspection project](https://github.com/christopherohit/CarInspectionDamage) to see how those labels become training examples.
+### 02 · Vehicle damage detection
+**[VehiDE on Kaggle](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection)** · [Code](https://github.com/christopherohit/CarInspectionDamage) · [Dataset paper](https://doi.org/10.1109/KSE59128.2023.10299490)  
+Explore real vehicle photos and the labels used to train damage detectors.
 
-## Papers and benchmarks
-
-- [How we collected the VehiDE dataset](https://doi.org/10.1109/KSE59128.2023.10299490) and [how we used it to identify damage](https://doi.org/10.1080/24751839.2024.2367387).
-- [Kaggle research notebooks and benchmarks](https://github.com/christopherohit/kaggle-grandmaster-lab), with the matching datasets and runnable notebooks linked from each project.
+### 03 · Reproducible AI experiments
+**[Kaggle benchmarks & notebooks](https://github.com/christopherohit/kaggle-grandmaster-lab)**  
+Run baselines and explore the paired datasets and notebooks.
 
 <details>
 <summary>Recently updated repositories</summary>
