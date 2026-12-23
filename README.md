@@ -4,7 +4,7 @@
 
 I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on computer vision and multimodal systems, from animating 3D faces with speech to spotting vehicle damage in photos.
 
-[Portfolio](https://christopherohit.github.io/portfolio/) · [Kaggle](https://www.kaggle.com/hendrichscullen) · [LinkedIn](https://www.linkedin.com/in/nhanht/)
+[Portfolio](https://christopherohit.github.io/portfolio/) · [Kaggle](https://www.kaggle.com/hendrichscullen) · [LinkedIn](https://www.linkedin.com/in/nhanht/) · [Google Scholar](https://scholar.google.com/citations?user=N6YqBnUAAAAJ&hl=en&oi=ao)
 
 ## Projects
 
@@ -16,20 +16,30 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 
 ## What I’ve contributed
 
-Two changes that made it upstream:
+<p align="center">
+  <strong>37</strong> Pull requests &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>8</strong> Merged</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>29</strong> Open, including drafts</a>
+</p>
 
-- **[Basalt](https://github.com/jesdga95/basalt/pull/2660):** a watcher waiting for client disconnects kept polling unread data. The fix brought its load from one full CPU core to 0.1% of a core in the test.
-- **[LongVT](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28):** I fixed the CharXiv field that selects the answering instruction. All 1,000 validation prompts then matched the reference apart from whitespace, up from 234.
+<p align="center"><sub>Across 29 external projects · 24 Dec 2026</sub></p>
 
-[Public upstream pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit&type=pullrequests) · 24 Dec 2026: **39 submissions across 30 projects** (8 merged, 28 open, 3 closed without merge).
+**Selected work already merged**
 
-Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch under its test conditions, not a project-wide speedup. Badges refresh from GitHub and can be cached; click one for the current decision.
+| Project | Measured result | Details |
+| :--- | :--- | :---: |
+| **Basalt** | Client-disconnect monitor: CPU load fell from **100% to 0.1%** of one core in the one-second test. | [#2660](https://github.com/jesdga95/basalt/pull/2660) |
+| **Basalt** | Wide-window BF16 / Q8 kernels: **1.17–2.56×** faster across 14 shapes, with bit-identical output. | [#2760](https://github.com/jesdga95/basalt/pull/2760) |
+| **LongVT** | CharXiv prompt fidelity: **234 → 1,000 / 1,000** exact matches, ignoring whitespace. | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) |
+| **docTR** | Rotated box geometry: **11 / 11** targeted tests passed after a corner-preservation fix (previously 8 / 11). | [#2287](https://github.com/mindee/doctr/pull/2287) |
+
+<sub>Results are scoped to the tests in each linked pull request. Open PRs are proposals, not released changes. Status badges inside the sections may be cached; follow the PR link for the current state.</sub>
 
 <details>
-<summary><strong>LLM inference, serving and model conversion</strong></summary>
+<summary><strong>LLM inference & serving</strong> · 7 projects · 11 PRs</summary>
 
 <details>
-<summary>Basalt · 6 PRs</summary>
+<summary>Basalt · 5 PRs</summary>
 
 [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
@@ -38,9 +48,12 @@ Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch 
 - [![PR #2760 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2760?style=flat-square&label=%232760)](https://github.com/jesdga95/basalt/pull/2760) Wide BF16/Q8 kernels couldn’t prefetch activations with the old layout. Splitting the columns across four warps enabled prefetching and made the kernel 1.17–2.56× as fast on 14 shapes, with bit-identical output.
 - [![PR #4307 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Quantized weights were decoded repeatedly. Reusing each decoded block across tokens with AVX-512 raised aggregate throughput 6.56% at four slots in a CPU-heavy Qwen run, with identical output tokens.
 - [![PR #4311 (open draft, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) I opened this follow-up as a draft. The AVX-512 changes in [#4307](https://github.com/jesdga95/basalt/pull/4307) require VBMI. This follow-up adds a path without it. All six quantization formats were bit-exact in a direct test on a VBMI-capable CPU; no end-to-end measurement on a non-VBMI CPU yet.
-- [![PR #4003 (closed without merge, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4003?style=flat-square&label=%234003)](https://github.com/jesdga95/basalt/pull/4003) First submission of the AVX-512 change. I replaced it with [#4307](https://github.com/jesdga95/basalt/pull/4307) after rebasing; it is not a second optimization.
 
 </details>
+
+**[Splash](https://github.com/incoai/splash)**
+
+- [![PR #1451 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/incoai/splash/1451?style=flat-square&label=%231451)](https://github.com/incoai/splash/pull/1451) Server credentials could appear in process startup arguments or the environment. I proposed validated file-based loading without logging secrets. 126 Python checks passed; the compiled-binary check was not run.
 
 **[vLLM](https://github.com/vllm-project/vllm)**
 
@@ -49,10 +62,6 @@ Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch 
 **[SGLang](https://github.com/sgl-project/sglang)**
 
 - [![PR #57757 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/sgl-project/sglang/57757?style=flat-square&label=%2357757)](https://github.com/sgl-project/sglang/pull/57757) The KV-cache shuffle assumed valid slot indices and a fixed memory layout. I added bounds and layout checks; nine GPU tests plus three subtests passed.
-
-**[PEFT](https://github.com/huggingface/peft)**
-
-- [![PR #4330 (closed without merge, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/huggingface/peft/4330?style=flat-square&label=%234330)](https://github.com/huggingface/peft/pull/4330) In a Qwen2-VL test, a Transformers v5 conversion left all five `lora_B` weight tensors at zero. Using the model’s conversion map and actual target keys restored nonzero weights in all five. The maintainers used [#4333](https://github.com/huggingface/peft/pull/4333) instead.
 
 **[Core ML Tools](https://github.com/apple/coremltools)**
 
@@ -69,7 +78,7 @@ Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch 
 </details>
 
 <details>
-<summary><strong>Computer vision, video and 3D</strong></summary>
+<summary><strong>Computer vision, video & 3D</strong> · 9 projects · 13 PRs</summary>
 
 <details>
 <summary>LongVT · 5 PRs</summary>
@@ -90,7 +99,7 @@ Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch 
 
 **[docTR](https://github.com/mindee/doctr)**
 
-- [![PR #2287 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/mindee/doctr/2287?style=flat-square&label=%232287)](https://github.com/mindee/doctr/pull/2287) Combining axis-aligned boxes into a rotated enclosure could drop corners. I kept all four corners per box; three failing cases turned green and all eleven tests passed.
+- [![PR #2287 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/mindee/doctr/2287?style=flat-square&label=%232287)](https://github.com/mindee/doctr/pull/2287) Combining axis-aligned boxes into a rotated enclosure could drop corners. I kept all four corners per box; three failing cases turned green and all eleven targeted tests passed.
 
 **[DAP-MAE](https://github.com/CVI-SZU/DAP-MAE)**
 
@@ -119,7 +128,7 @@ Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch 
 </details>
 
 <details>
-<summary><strong>Speech, language and retrieval</strong></summary>
+<summary><strong>Speech, language & retrieval</strong> · 6 projects · 6 PRs</summary>
 
 **[Underthesea](https://github.com/undertheseanlp/underthesea)**
 
@@ -148,7 +157,7 @@ Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch 
 </details>
 
 <details>
-<summary><strong>Scientific computing, time series and ML tools</strong></summary>
+<summary><strong>Scientific computing & ML tooling</strong> · 6 projects · 6 PRs</summary>
 
 **[TimeFuse](https://github.com/ZhiningLiu1998/TimeFuse)**
 
@@ -170,10 +179,6 @@ Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch 
 
 - [![PR #201 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/Farama-Foundation/MO-Gymnasium/201?style=flat-square&label=%23201)](https://github.com/Farama-Foundation/MO-Gymnasium/pull/201) Every step built an array of repeated scalar discounts. Broadcasting the scalar reduced median step time about 11–13% across three environments, without changing the tracked outcomes apart from elapsed time.
 
-**[RelBench](https://github.com/stanford-star/relbench)**
-
-- [![PR #448 (closed without merge, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/stanford-star/relbench/448?style=flat-square&label=%23448)](https://github.com/stanford-star/relbench/pull/448) For short integer recommendation lists, I replaced per-row membership setup with direct comparisons. That shortened CPU evaluation on 74,575 rows with synthetic top-12 predictions from 522.057 to 145.919 ms at identical MAP. The maintainer did not consider the change necessary.
-
 **[Branches](https://github.com/Chaoukia/branches)**
 
 - [![PR #5 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/Chaoukia/branches/5?style=flat-square&label=%235)](https://github.com/Chaoukia/branches/pull/5) The search checked its time limit only when it logged progress. Checking the clock separately preserved the cooperative timeout even without logging; six failing cases passed.
@@ -181,7 +186,7 @@ Open PRs are proposals, not shipped fixes. Benchmarks describe the linked patch 
 </details>
 
 <details>
-<summary><strong>Developer tooling</strong></summary>
+<summary><strong>Developer tooling</strong> · 1 project · 1 PR</summary>
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 
