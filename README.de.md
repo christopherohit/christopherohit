@@ -4,7 +4,7 @@
 
 Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Computer Vision und multimodalen Systemen: Ich animiere 3D-Gesichter anhand von Sprache und erkenne Fahrzeugschäden auf Fotos.
 
-[Portfolio](https://christopherohit.github.io/portfolio/) · [Kaggle](https://www.kaggle.com/hendrichscullen) · [LinkedIn](https://www.linkedin.com/in/nhanht/)
+[Portfolio](https://christopherohit.github.io/portfolio/) · [Kaggle](https://www.kaggle.com/hendrichscullen) · [LinkedIn](https://www.linkedin.com/in/nhanht/) · [Google Scholar](https://scholar.google.com/citations?user=N6YqBnUAAAAJ&hl=en&oi=ao)
 
 ## Projekte
 
@@ -16,20 +16,30 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 
 ## Meine Open-Source-Beiträge
 
-Zwei Änderungen, die bereits übernommen wurden:
+<p align="center">
+  <strong>37</strong> Pull Requests &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>8</strong> Übernommen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>29</strong> Offen, inkl. Entwürfen</a>
+</p>
 
-- **[Basalt](https://github.com/jesdga95/basalt/pull/2660):** Die Verbindungsüberwachung fragte den Socket ständig ab. Im Test sank ihre Last von einem vollen CPU-Kern auf 0,1 % eines Kerns.
-- **[LongVT](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28):** Ich korrigierte das CharXiv-Feld für die Antwortanweisung. Abgesehen von Leerraum stimmten danach alle 1.000 Validierungsprompts mit der Referenz überein, zuvor nur 234.
+<p align="center"><sub>29 externe Projekte · Stand 24.12.2026</sub></p>
 
-[Öffentliche Pull Requests für andere Projekte](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit&type=pullrequests) · Stand 24.12.2026: **39 eingereichte PRs für 30 Projekte** (8 übernommen, 28 offen, 3 ohne Merge geschlossen).
+**Ausgewählte übernommene Änderungen**
 
-Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwerte gelten für den jeweiligen Patch unter den verlinkten Testbedingungen, nicht für das gesamte Projekt. Status-Badges beziehen ihre Daten von GitHub und können zwischengespeichert sein; ein Klick zeigt den aktuellen Stand.
+| Projekt | Gemessenes Ergebnis | Details |
+| :--- | :--- | :---: |
+| **Basalt** | Verbindungsüberwachung: CPU-Last im Ein-Sekunden-Test von **100 % auf 0,1 %** eines Kerns gesenkt. | [#2660](https://github.com/jesdga95/basalt/pull/2660) |
+| **Basalt** | Breite BF16-/Q8-Kernel: **1,17- bis 2,56-mal** so schnell bei 14 Formen, mit bitgleicher Ausgabe. | [#2760](https://github.com/jesdga95/basalt/pull/2760) |
+| **LongVT** | CharXiv-Prompts: **234 → 1.000 / 1.000** Übereinstimmungen, abgesehen von Leerraum. | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) |
+| **docTR** | Gedrehte Umrandungen: **11 / 11** gezielte Tests bestanden nach Korrektur der Eckpunkte (zuvor 8 / 11). | [#2287](https://github.com/mindee/doctr/pull/2287) |
+
+<sub>Die Messwerte gelten für die Tests im jeweiligen PR. Offene PRs sind Vorschläge, keine veröffentlichten Änderungen. Status-Badges in den aufklappbaren Bereichen können zwischengespeichert sein; ein Klick zeigt den aktuellen Stand auf GitHub.</sub>
 
 <details>
-<summary><strong>LLM-Inferenz, Betrieb und Modellkonvertierung</strong></summary>
+<summary><strong>LLM-Inferenz und Betrieb</strong> · 7 Projekte · 11 PRs</summary>
 
 <details>
-<summary>Basalt · 6 PRs</summary>
+<summary>Basalt · 5 PRs</summary>
 
 [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
@@ -38,9 +48,12 @@ Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwe
 - [![PR #2760 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2760?style=flat-square&label=%232760)](https://github.com/jesdga95/basalt/pull/2760) Bei breiten BF16/Q8-Fenstern verhinderte die alte Aufteilung das Vorladen der Aktivierungen. Vier Warps teilen sich nun die Spalten. Mit Vorladen war der Kernel bei 14 getesteten Formen 1,17- bis 2,56-mal so schnell, bei bitgleicher Ausgabe.
 - [![PR #4307 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Quantisierte Gewichte wurden mehrfach dekodiert. Mit AVX-512 nutzen mehrere Token denselben dekodierten Block. Bei vier Slots stieg der Gesamtdurchsatz im CPU-lastigen Qwen-Test um 6,56 %, bei identischen Ausgabetoken.
 - [![PR #4311 (offener Entwurf, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) Diesen Folgepatch habe ich als Entwurf eingereicht. Der AVX-512-Pfad aus [#4307](https://github.com/jesdga95/basalt/pull/4307) setzt VBMI voraus. Dieser Folgepatch ergänzt eine Variante ohne VBMI. Alle sechs Quantisierungsformate lieferten im direkten Test auf einer VBMI-fähigen CPU bitgleiche Ergebnisse; eine End-to-End-Messung auf Hardware ohne VBMI steht noch aus.
-- [![PR #4003 (ohne Merge geschlossen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4003?style=flat-square&label=%234003)](https://github.com/jesdga95/basalt/pull/4003) Erste Fassung der AVX-512-Änderung. Nach einem Rebase durch [#4307](https://github.com/jesdga95/basalt/pull/4307) ersetzt; das ist keine zweite Optimierung.
 
 </details>
+
+**[Splash](https://github.com/incoai/splash)**
+
+- [![PR #1451 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/incoai/splash/1451?style=flat-square&label=%231451)](https://github.com/incoai/splash/pull/1451) Server-Zugangsdaten konnten in Startargumenten oder Umgebungsvariablen erscheinen. Ich schlug das validierte Laden aus einer Datei ohne Protokollierung von Geheimnissen vor. 126 Python-Tests bestanden; der Test mit kompilierter Binärdatei wurde nicht ausgeführt.
 
 **[vLLM](https://github.com/vllm-project/vllm)**
 
@@ -49,10 +62,6 @@ Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwe
 **[SGLang](https://github.com/sgl-project/sglang)**
 
 - [![PR #57757 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/sgl-project/sglang/57757?style=flat-square&label=%2357757)](https://github.com/sgl-project/sglang/pull/57757) Die Umsortierung des KV-Caches setzte gültige Slot-Indizes und ein festes Speicherlayout voraus. Ich ergänzte die Behandlung von Grenzen und Speicherlayouts; neun GPU-Tests und drei Untertests bestanden.
-
-**[PEFT](https://github.com/huggingface/peft)**
-
-- [![PR #4330 (ohne Merge geschlossen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/huggingface/peft/4330?style=flat-square&label=%234330)](https://github.com/huggingface/peft/pull/4330) Bei der Konvertierung für Transformers v5 enthielten im Qwen2-VL-Test alle fünf `lora_B`-Gewichtstensoren nur Nullen. Mit der Konvertierungstabelle des Modells und den tatsächlichen Zielschlüsseln enthielten alle fünf wieder von null verschiedene Gewichte. Das Projekt wählte stattdessen [#4333](https://github.com/huggingface/peft/pull/4333).
 
 **[Core ML Tools](https://github.com/apple/coremltools)**
 
@@ -69,7 +78,7 @@ Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwe
 </details>
 
 <details>
-<summary><strong>Computer Vision, Video und 3D</strong></summary>
+<summary><strong>Computer Vision, Video und 3D</strong> · 9 Projekte · 13 PRs</summary>
 
 <details>
 <summary>LongVT · 5 PRs</summary>
@@ -90,7 +99,7 @@ Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwe
 
 **[docTR](https://github.com/mindee/doctr)**
 
-- [![PR #2287 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/mindee/doctr/2287?style=flat-square&label=%232287)](https://github.com/mindee/doctr/pull/2287) Beim Zusammenfassen achsenparalleler Boxen in ein gedrehtes Rechteck konnten Ecken fehlen. Ich berücksichtigte alle vier Ecken jeder Box; die drei Fehlerfälle und damit alle elf Tests bestanden.
+- [![PR #2287 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/mindee/doctr/2287?style=flat-square&label=%232287)](https://github.com/mindee/doctr/pull/2287) Beim Zusammenfassen achsenparalleler Boxen in ein gedrehtes Rechteck konnten Ecken fehlen. Ich berücksichtigte alle vier Ecken jeder Box; die drei Fehlerfälle und damit alle elf gezielten Tests bestanden.
 
 **[DAP-MAE](https://github.com/CVI-SZU/DAP-MAE)**
 
@@ -119,7 +128,7 @@ Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwe
 </details>
 
 <details>
-<summary><strong>Sprache, Audio und Retrieval</strong></summary>
+<summary><strong>Sprache, Audio und Retrieval</strong> · 6 Projekte · 6 PRs</summary>
 
 **[Underthesea](https://github.com/undertheseanlp/underthesea)**
 
@@ -148,7 +157,7 @@ Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwe
 </details>
 
 <details>
-<summary><strong>Wissenschaftliches Rechnen, Zeitreihen und ML-Werkzeuge</strong></summary>
+<summary><strong>Wissenschaftliches Rechnen und ML-Werkzeuge</strong> · 6 Projekte · 6 PRs</summary>
 
 **[TimeFuse](https://github.com/ZhiningLiu1998/TimeFuse)**
 
@@ -170,10 +179,6 @@ Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwe
 
 - [![PR #201 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/Farama-Foundation/MO-Gymnasium/201?style=flat-square&label=%23201)](https://github.com/Farama-Foundation/MO-Gymnasium/pull/201) Jeder Schritt erzeugte ein Array aus identischen Diskontfaktoren. Broadcasting des Skalars senkte die mediane Schrittzeit in drei Umgebungen um etwa 11–13 %; außer der Laufzeit blieben die erfassten Ergebnisse gleich.
 
-**[RelBench](https://github.com/stanford-star/relbench)**
-
-- [![PR #448 (ohne Merge geschlossen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/stanford-star/relbench/448?style=flat-square&label=%23448)](https://github.com/stanford-star/relbench/pull/448) Für kurze Listen ganzzahliger Empfehlungen ersetzte ich die wiederholte Vorbereitung von Mitgliedschaftstests durch direkte Vergleiche. Das senkte die CPU-Zeit bei 74.575 Zeilen mit synthetischen Top-12-Vorhersagen von 522,057 auf 145,919 ms, bei identischer MAP. Der Maintainer hielt die Änderung nicht für nötig.
-
 **[Branches](https://github.com/Chaoukia/branches)**
 
 - [![PR #5 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/Chaoukia/branches/5?style=flat-square&label=%235)](https://github.com/Chaoukia/branches/pull/5) Die Suche prüfte ihr Zeitlimit nur bei einer Fortschrittsmeldung. Ein unabhängiger Zeitcheck erhielt den kooperativen Abbruch auch ohne Logging; sechs zuvor fehlschlagende Fälle bestanden.
@@ -181,7 +186,7 @@ Offene PRs sind Vorschläge, keine bereits übernommenen Änderungen. Die Messwe
 </details>
 
 <details>
-<summary><strong>Entwicklungswerkzeuge</strong></summary>
+<summary><strong>Entwicklungswerkzeuge</strong> · 1 Projekt · 1 PR</summary>
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 
