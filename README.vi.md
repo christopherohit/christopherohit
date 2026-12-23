@@ -1,19 +1,18 @@
-<h1 align="center">Nhan Huynh</h1>
+# Chào bạn, tôi là Nhân
 
-<p align="center">
-  <a href="https://github.com/christopherohit/christopherohit/blob/main/README.md" title="English">EN</a> &nbsp;|&nbsp;
-  <a href="https://github.com/christopherohit/christopherohit/blob/main/README.vi.md" title="Tiếng Việt">VI</a> &nbsp;|&nbsp;
-  <a href="https://github.com/christopherohit/christopherohit/blob/main/README.de.md" title="Deutsch">GE</a>
-</p>
+[EN](https://github.com/christopherohit/christopherohit/blob/main/README.md "English") | [VI](https://github.com/christopherohit/christopherohit/blob/main/README.vi.md "Tiếng Việt") | [GE](https://github.com/christopherohit/christopherohit/blob/main/README.de.md "Deutsch")
 
 Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. Tôi làm về thị giác máy tính và các hệ thống đa phương thức, từ tái tạo khuôn mặt 3D chuyển động theo tiếng nói đến phát hiện hư hỏng của xe qua ảnh.
 
-<p align="center">
-  <a href="https://christopherohit.github.io/portfolio/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/nhanht/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.kaggle.com/hendrichscullen">Kaggle</a> &nbsp;·&nbsp;
-  <a href="https://scholar.google.com/citations?user=N6YqBnUAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>
-</p>
+[Portfolio](https://christopherohit.github.io/portfolio/) · [Kaggle](https://www.kaggle.com/hendrichscullen) · [LinkedIn](https://www.linkedin.com/in/nhanht/) · [Google Scholar](https://scholar.google.com/citations?user=N6YqBnUAAAAJ&hl=en&oi=ao)
+
+## Dự án
+
+**[Hybrid-3DGS](https://christopherohit.github.io/Hybrid-3DGS/)** — Khuôn mặt 3D chuyển động theo tiếng nói. [Mã nguồn](https://github.com/christopherohit/Hybrid-3DGS)
+
+**[VehiDE](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection)** — Bộ ảnh xe kèm nhãn hư hỏng để huấn luyện mô hình phát hiện. [Bài báo](https://doi.org/10.1109/KSE59128.2023.10299490) · [Mã nguồn](https://github.com/christopherohit/CarInspectionDamage)
+
+**[Kaggle research lab](https://github.com/christopherohit/kaggle-grandmaster-lab)** — Notebook mô hình cơ sở và bộ dữ liệu đi kèm.
 
 ## Những đóng góp của tôi
 
@@ -194,14 +193,6 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 - [![PR #5 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/lhofer/CS50_Rails_Seminar/5?style=flat-square&label=%235)](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) Kho mã của buổi seminar chưa có cấu hình Gitpod. Tôi đề xuất một cấu hình workspace để người đóng góp có thể mở dự án mà không phải dựng lại môi trường cục bộ trước.
 
 </details>
-
-## Dự án
-
-**[Hybrid-3DGS](https://christopherohit.github.io/Hybrid-3DGS/)** — Khuôn mặt 3D chuyển động theo tiếng nói. [Mã nguồn](https://github.com/christopherohit/Hybrid-3DGS)
-
-**[VehiDE](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection)** — Bộ ảnh xe kèm nhãn hư hỏng để huấn luyện mô hình phát hiện. [Bài báo](https://doi.org/10.1109/KSE59128.2023.10299490) · [Mã nguồn](https://github.com/christopherohit/CarInspectionDamage)
-
-**[Kaggle research lab](https://github.com/christopherohit/kaggle-grandmaster-lab)** — Notebook mô hình cơ sở và bộ dữ liệu đi kèm.
 
 ## Học AI bằng tiếng Việt
 
