@@ -1,35 +1,46 @@
-# Chào bạn, tôi là Nhân
+<h1 align="center">Nhan Huynh</h1>
 
-[EN](https://github.com/christopherohit/christopherohit/blob/main/README.md "English") | [VI](https://github.com/christopherohit/christopherohit/blob/main/README.vi.md "Tiếng Việt") | [GE](https://github.com/christopherohit/christopherohit/blob/main/README.de.md "Deutsch")
+<p align="center">
+  <a href="https://github.com/christopherohit/christopherohit/blob/main/README.md" title="English">EN</a> &nbsp;|&nbsp;
+  <a href="https://github.com/christopherohit/christopherohit/blob/main/README.vi.md" title="Tiếng Việt">VI</a> &nbsp;|&nbsp;
+  <a href="https://github.com/christopherohit/christopherohit/blob/main/README.de.md" title="Deutsch">GE</a>
+</p>
 
 Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. Tôi làm về thị giác máy tính và các hệ thống đa phương thức, từ tái tạo khuôn mặt 3D chuyển động theo tiếng nói đến phát hiện hư hỏng của xe qua ảnh.
 
-[Portfolio](https://christopherohit.github.io/portfolio/) · [Kaggle](https://www.kaggle.com/hendrichscullen) · [LinkedIn](https://www.linkedin.com/in/nhanht/)
-
-## Dự án
-
-**[Hybrid-3DGS](https://christopherohit.github.io/Hybrid-3DGS/)** — Khuôn mặt 3D chuyển động theo tiếng nói. [Mã nguồn](https://github.com/christopherohit/Hybrid-3DGS)
-
-**[VehiDE](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection)** — Bộ ảnh xe kèm nhãn hư hỏng để huấn luyện mô hình phát hiện. [Bài báo](https://doi.org/10.1109/KSE59128.2023.10299490) · [Mã nguồn](https://github.com/christopherohit/CarInspectionDamage)
-
-**[Kaggle research lab](https://github.com/christopherohit/kaggle-grandmaster-lab)** — Notebook mô hình cơ sở và bộ dữ liệu đi kèm.
+<p align="center">
+  <a href="https://christopherohit.github.io/portfolio/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nhanht/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.kaggle.com/hendrichscullen">Kaggle</a> &nbsp;·&nbsp;
+  <a href="https://scholar.google.com/citations?user=N6YqBnUAAAAJ&amp;hl=en&amp;oi=ao">Google Scholar</a>
+</p>
 
 ## Những đóng góp của tôi
 
-Hai thay đổi đã được các dự án tiếp nhận:
+<p align="center">
+  <strong>37</strong> Pull request &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>8</strong> Đã merge</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>29</strong> Đang mở, gồm bản nháp</a>
+</p>
 
-- **[Basalt](https://github.com/jesdga95/basalt/pull/2660):** vòng theo dõi kết nối liên tục thăm dò socket. Sau khi sửa, mức tải đo được giảm từ trọn một lõi CPU xuống 0,1% của một lõi.
-- **[LongVT](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28):** tôi sửa trường dùng để chọn hướng dẫn trả lời trong CharXiv. Khi bỏ qua khác biệt về khoảng trắng, số prompt khớp bản chuẩn tăng từ 234 lên đủ 1.000.
+<p align="center"><sub>29 dự án mã nguồn mở · 24/12/2026</sub></p>
 
-[Các PR công khai gửi đến dự án khác](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit&type=pullrequests) · Ngày 24/12/2026: **39 lượt gửi đến 30 dự án** (8 đã gộp, 28 đang mở, 3 đóng mà không gộp).
+**Một số đóng góp đã được tiếp nhận**
 
-PR còn mở là thay đổi đang được đề xuất, chưa được gộp. Số liệu thuộc phép thử của từng bản vá, không phải mức tăng tốc của cả dự án. Nhãn trạng thái lấy từ GitHub nhưng có thể cập nhật trễ; bấm vào nhãn để xem trạng thái hiện tại.
+| Dự án | Kết quả đã đo | Chi tiết |
+| :--- | :--- | :---: |
+| **Basalt** | Theo dõi ngắt kết nối: tải CPU giảm từ **100% xuống 0,1%** của một lõi trong phép thử một giây. | [#2660](https://github.com/jesdga95/basalt/pull/2660) |
+| **Basalt** | Kernel BF16 / Q8 với cửa sổ rộng: nhanh gấp **1,17–2,56 lần** trên 14 kích thước thử, đầu ra giống từng bit. | [#2760](https://github.com/jesdga95/basalt/pull/2760) |
+| **LongVT** | Prompt CharXiv: tăng từ **234 lên 1.000 / 1.000** prompt khớp bản chuẩn, bỏ qua khoảng trắng. | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) |
+| **docTR** | Khung bao xoay: **11 / 11** ca kiểm thử tập trung đạt sau khi sửa lỗi bỏ sót góc (trước đó 8 / 11). | [#2287](https://github.com/mindee/doctr/pull/2287) |
+
+<sub>Số liệu thuộc từng phép thử của PR. PR đang mở là đề xuất, chưa được gộp. Badge trong các nhóm có thể cập nhật trễ; bấm liên kết để xem trạng thái trực tiếp trên GitHub.</sub>
 
 <details>
-<summary><strong>Suy luận LLM, phục vụ mô hình và chuyển đổi mô hình</strong></summary>
+<summary><strong>Suy luận LLM và phục vụ mô hình</strong> · 7 dự án · 11 PR</summary>
 
 <details>
-<summary>Basalt · 6 PRs</summary>
+<summary>Basalt · 5 PRs</summary>
 
 [jesdga95/basalt](https://github.com/jesdga95/basalt)
 
@@ -38,9 +49,12 @@ PR còn mở là thay đổi đang được đề xuất, chưa được gộp. 
 - [![PR #2760 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2760?style=flat-square&label=%232760)](https://github.com/jesdga95/basalt/pull/2760) Cách chia việc cũ khiến kernel BF16/Q8 cửa sổ rộng không thể nạp trước activation. Tôi chia cột cho bốn warp để bật nạp trước; kernel nhanh gấp 1,17–2,56 lần trên 14 kích thước thử, đầu ra giống từng bit.
 - [![PR #4307 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Trọng số lượng tử bị giải mã lặp lại. Tôi dùng AVX-512 để các token dùng chung khối đã giải mã: thông lượng tổng tăng 6,56% với bốn slot trong phép thử Qwen thiên về CPU, chuỗi token đầu ra không đổi.
 - [![PR #4311 (đang mở, bản nháp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) Tôi gửi PR này ở dạng nháp. Nhánh AVX-512 ở [#4307](https://github.com/jesdga95/basalt/pull/4307) cần tập lệnh VBMI. Tôi bổ sung nhánh không dùng VBMI. Cả sáu định dạng lượng tử đều cho kết quả giống từng bit khi gọi trực tiếp trên CPU có VBMI; chưa đo toàn hệ thống trên CPU không có VBMI.
-- [![PR #4003 (đóng mà không gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4003?style=flat-square&label=%234003)](https://github.com/jesdga95/basalt/pull/4003) Bản gửi đầu tiên của thay đổi AVX-512. Sau khi cập nhật theo nhánh chính, tôi thay bằng [#4307](https://github.com/jesdga95/basalt/pull/4307); đây không phải hai tối ưu khác nhau.
 
 </details>
+
+**[Splash](https://github.com/incoai/splash)**
+
+- [![PR #1451 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/incoai/splash/1451?style=flat-square&label=%231451)](https://github.com/incoai/splash/pull/1451) Thông tin xác thực máy chủ có thể xuất hiện trong tham số khởi động hoặc biến môi trường. Tôi đề xuất đọc từ tệp có kiểm tra hợp lệ, không ghi bí mật vào log. 126 ca kiểm thử Python đạt; chưa chạy ca cần binary đã biên dịch.
 
 **[vLLM](https://github.com/vllm-project/vllm)**
 
@@ -49,10 +63,6 @@ PR còn mở là thay đổi đang được đề xuất, chưa được gộp. 
 **[SGLang](https://github.com/sgl-project/sglang)**
 
 - [![PR #57757 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/sgl-project/sglang/57757?style=flat-square&label=%2357757)](https://github.com/sgl-project/sglang/pull/57757) Phép sắp xếp lại KV cache mặc định chỉ số slot hợp lệ và bố cục bộ nhớ cố định. Tôi bổ sung xử lý biên và bố cục; chín bài kiểm thử GPU cùng ba ca con đều đạt.
-
-**[PEFT](https://github.com/huggingface/peft)**
-
-- [![PR #4330 (đóng mà không gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/huggingface/peft/4330?style=flat-square&label=%234330)](https://github.com/huggingface/peft/pull/4330) Trong bài thử Qwen2-VL, phép chuyển đổi cho Transformers v5 khiến cả năm tensor trọng số `lora_B` chỉ chứa số 0. Dùng bảng chuyển đổi của mô hình và đúng khóa đích giúp cả năm tensor có lại trọng số khác 0. Nhóm dự án chọn [#4333](https://github.com/huggingface/peft/pull/4333) thay thế.
 
 **[Core ML Tools](https://github.com/apple/coremltools)**
 
@@ -69,7 +79,7 @@ PR còn mở là thay đổi đang được đề xuất, chưa được gộp. 
 </details>
 
 <details>
-<summary><strong>Thị giác máy tính, video và 3D</strong></summary>
+<summary><strong>Thị giác máy tính, video và 3D</strong> · 9 dự án · 13 PR</summary>
 
 <details>
 <summary>LongVT · 5 PRs</summary>
@@ -90,7 +100,7 @@ PR còn mở là thay đổi đang được đề xuất, chưa được gộp. 
 
 **[docTR](https://github.com/mindee/doctr)**
 
-- [![PR #2287 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/mindee/doctr/2287?style=flat-square&label=%232287)](https://github.com/mindee/doctr/pull/2287) Khi gộp các hộp thẳng trục vào một khung xoay, thuật toán có thể bỏ sót góc. Tôi giữ đủ bốn góc của mỗi hộp; ba ca từng lỗi đã đạt, cả bộ kiểm thử đạt 11/11.
+- [![PR #2287 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/mindee/doctr/2287?style=flat-square&label=%232287)](https://github.com/mindee/doctr/pull/2287) Khi gộp các hộp thẳng trục vào một khung xoay, thuật toán có thể bỏ sót góc. Tôi giữ đủ bốn góc của mỗi hộp; ba ca từng lỗi đã đạt, cả bộ kiểm thử tập trung đạt 11/11.
 
 **[DAP-MAE](https://github.com/CVI-SZU/DAP-MAE)**
 
@@ -119,7 +129,7 @@ PR còn mở là thay đổi đang được đề xuất, chưa được gộp. 
 </details>
 
 <details>
-<summary><strong>Tiếng nói, ngôn ngữ và truy hồi</strong></summary>
+<summary><strong>Tiếng nói, ngôn ngữ và truy hồi</strong> · 6 dự án · 6 PR</summary>
 
 **[Underthesea](https://github.com/undertheseanlp/underthesea)**
 
@@ -148,7 +158,7 @@ PR còn mở là thay đổi đang được đề xuất, chưa được gộp. 
 </details>
 
 <details>
-<summary><strong>Tính toán khoa học, chuỗi thời gian và công cụ học máy</strong></summary>
+<summary><strong>Tính toán khoa học và công cụ học máy</strong> · 6 dự án · 6 PR</summary>
 
 **[TimeFuse](https://github.com/ZhiningLiu1998/TimeFuse)**
 
@@ -170,10 +180,6 @@ PR còn mở là thay đổi đang được đề xuất, chưa được gộp. 
 
 - [![PR #201 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/Farama-Foundation/MO-Gymnasium/201?style=flat-square&label=%23201)](https://github.com/Farama-Foundation/MO-Gymnasium/pull/201) Mỗi bước môi trường tạo một mảng lặp cùng hệ số chiết khấu. Dùng broadcast cho giá trị vô hướng giúp thời gian bước trung vị giảm khoảng 11–13% trên ba môi trường; kết quả theo dõi không đổi ngoài thời gian chạy.
 
-**[RelBench](https://github.com/stanford-star/relbench)**
-
-- [![PR #448 (đóng mà không gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/stanford-star/relbench/448?style=flat-square&label=%23448)](https://github.com/stanford-star/relbench/pull/448) Với danh sách gợi ý ngắn chứa số nguyên, tôi thay việc dựng phép kiểm tra thành viên ở từng hàng bằng so sánh trực tiếp. Thời gian chấm CPU trên 74.575 hàng với dự đoán top-12 tổng hợp giảm từ 522,057 xuống 145,919 ms, giữ nguyên MAP. Người duy trì dự án nhận định thay đổi này chưa cần thiết.
-
 **[Branches](https://github.com/Chaoukia/branches)**
 
 - [![PR #5 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/Chaoukia/branches/5?style=flat-square&label=%235)](https://github.com/Chaoukia/branches/pull/5) Tác vụ tìm kiếm chỉ kiểm tra thời hạn khi ghi tiến độ. Tách kiểm tra đồng hồ khỏi ghi log giúp cơ chế tự dừng vẫn hoạt động khi tắt log; sáu ca từng lỗi đều đạt.
@@ -181,13 +187,21 @@ PR còn mở là thay đổi đang được đề xuất, chưa được gộp. 
 </details>
 
 <details>
-<summary><strong>Công cụ phát triển</strong></summary>
+<summary><strong>Công cụ phát triển</strong> · 1 dự án · 1 PR</summary>
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 
 - [![PR #5 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/lhofer/CS50_Rails_Seminar/5?style=flat-square&label=%235)](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) Kho mã của buổi seminar chưa có cấu hình Gitpod. Tôi đề xuất một cấu hình workspace để người đóng góp có thể mở dự án mà không phải dựng lại môi trường cục bộ trước.
 
 </details>
+
+## Dự án
+
+**[Hybrid-3DGS](https://christopherohit.github.io/Hybrid-3DGS/)** — Khuôn mặt 3D chuyển động theo tiếng nói. [Mã nguồn](https://github.com/christopherohit/Hybrid-3DGS)
+
+**[VehiDE](https://www.kaggle.com/datasets/hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection)** — Bộ ảnh xe kèm nhãn hư hỏng để huấn luyện mô hình phát hiện. [Bài báo](https://doi.org/10.1109/KSE59128.2023.10299490) · [Mã nguồn](https://github.com/christopherohit/CarInspectionDamage)
+
+**[Kaggle research lab](https://github.com/christopherohit/kaggle-grandmaster-lab)** — Notebook mô hình cơ sở và bộ dữ liệu đi kèm.
 
 ## Học AI bằng tiếng Việt
 
