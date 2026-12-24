@@ -18,8 +18,8 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 
 <p align="center">
   <strong>37</strong> Pull request &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>8</strong> Đã merge</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>29</strong> Đang mở, gồm bản nháp</a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Đã merge</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Đang mở, gồm bản nháp</a>
 </p>
 
 <p align="center"><sub>29 dự án mã nguồn mở · 24/12/2026</sub></p>
@@ -132,11 +132,11 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 
 **[Underthesea](https://github.com/undertheseanlp/underthesea)**
 
-- [![PR #1134 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/undertheseanlp/underthesea/1134?style=flat-square&label=%231134)](https://github.com/undertheseanlp/underthesea/pull/1134) Bước tách từ tiếng Việt không gán nhãn vẫn tạo từ điển nhãn rồi bỏ không. Bỏ bước thừa giúp thời gian CPU của hàm tách từ giảm từ 71,17 xuống 68,17 ms; 2.624 ca đối chiếu cho cùng kết quả.
+- [![PR #1134 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/undertheseanlp/underthesea/1134?style=flat-square&label=%231134)](https://github.com/undertheseanlp/underthesea/pull/1134) Bước tách từ tiếng Việt không gán nhãn vẫn tạo từ điển nhãn rồi bỏ không. Bỏ bước thừa giúp thời gian CPU của hàm tách từ giảm từ 71,17 xuống 68,17 ms; 2.624 ca đối chiếu cho cùng kết quả.
 
 **[pyroomacoustics](https://github.com/LCAV/pyroomacoustics)**
 
-- [![PR #518 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/LCAV/pyroomacoustics/518?style=flat-square&label=%23518)](https://github.com/LCAV/pyroomacoustics/pull/518) Khi giới hạn là đại lượng vô hướng, bước chấm tiếng vọng vẫn tạo mặt nạ dày đặc. Tra các bin đã sắp thứ tự giúp riêng bước chấm giảm từ 202,389 xuống 36,230 ms trên dữ liệu mô phỏng 44,1 kHz, không tính thời gian mô phỏng.
+- [![PR #518 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/LCAV/pyroomacoustics/518?style=flat-square&label=%23518)](https://github.com/LCAV/pyroomacoustics/pull/518) Khi giới hạn là đại lượng vô hướng, bước chấm tiếng vọng vẫn tạo mặt nạ dày đặc. Tra các bin đã sắp thứ tự giúp riêng bước chấm giảm từ 202,389 xuống 36,230 ms trên dữ liệu mô phỏng 44,1 kHz, không tính thời gian mô phỏng.
 
 **[Lhotse](https://github.com/lhotse-speech/lhotse)**
 
