@@ -18,8 +18,8 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 
 <p align="center">
   <strong>37</strong> Pull Requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>8</strong> Übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>29</strong> Offen, inkl. Entwürfen</a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Übernommen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Offen, inkl. Entwürfen</a>
 </p>
 
 <p align="center"><sub>29 externe Projekte · Stand 24.12.2026</sub></p>
@@ -132,11 +132,11 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 
 **[Underthesea](https://github.com/undertheseanlp/underthesea)**
 
-- [![PR #1134 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/undertheseanlp/underthesea/1134?style=flat-square&label=%231134)](https://github.com/undertheseanlp/underthesea/pull/1134) Die vietnamesische Wortsegmentierung ohne Tagging baute ungenutzte Tag-Wörterbücher auf. Ohne diese Arbeit sank die CPU-Zeit des öffentlichen Tokenizers von 71,17 auf 68,17 ms; 2.624 Vergleichsfälle stimmten überein.
+- [![PR #1134 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/undertheseanlp/underthesea/1134?style=flat-square&label=%231134)](https://github.com/undertheseanlp/underthesea/pull/1134) Die vietnamesische Wortsegmentierung ohne Tagging baute ungenutzte Tag-Wörterbücher auf. Ohne diese Arbeit sank die CPU-Zeit des öffentlichen Tokenizers von 71,17 auf 68,17 ms; 2.624 Vergleichsfälle stimmten überein.
 
 **[pyroomacoustics](https://github.com/LCAV/pyroomacoustics)**
 
-- [![PR #518 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/LCAV/pyroomacoustics/518?style=flat-square&label=%23518)](https://github.com/LCAV/pyroomacoustics/pull/518) Die Echobewertung mit skalaren Grenzen erzeugte eine dichte Maske. Sortierte Intervalle senkten die reine Auswertungszeit bei simulierten 44,1-kHz-Daten von 202,389 auf 36,230 ms; die Simulation selbst ist nicht eingerechnet.
+- [![PR #518 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/LCAV/pyroomacoustics/518?style=flat-square&label=%23518)](https://github.com/LCAV/pyroomacoustics/pull/518) Die Echobewertung mit skalaren Grenzen erzeugte eine dichte Maske. Sortierte Intervalle senkten die reine Auswertungszeit bei simulierten 44,1-kHz-Daten von 202,389 auf 36,230 ms; die Simulation selbst ist nicht eingerechnet.
 
 **[Lhotse](https://github.com/lhotse-speech/lhotse)**
 
