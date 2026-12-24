@@ -18,8 +18,8 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 
 <p align="center">
   <strong>37</strong> Pull requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>8</strong> Merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>29</strong> Open, including drafts</a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Merged</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Open, including drafts</a>
 </p>
 
 <p align="center"><sub>Across 29 external projects · 24 Dec 2026</sub></p>
@@ -132,11 +132,11 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 
 **[Underthesea](https://github.com/undertheseanlp/underthesea)**
 
-- [![PR #1134 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/undertheseanlp/underthesea/1134?style=flat-square&label=%231134)](https://github.com/undertheseanlp/underthesea/pull/1134) Plain Vietnamese tokenization built tag dictionaries it never used. Skipping that work reduced the public tokenizer’s CPU time from 71.17 to 68.17 ms; 2,624 comparison cases matched.
+- [![PR #1134 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/undertheseanlp/underthesea/1134?style=flat-square&label=%231134)](https://github.com/undertheseanlp/underthesea/pull/1134) Plain Vietnamese tokenization built tag dictionaries it never used. Skipping that work reduced the public tokenizer’s CPU time from 71.17 to 68.17 ms; 2,624 comparison cases matched.
 
 **[pyroomacoustics](https://github.com/LCAV/pyroomacoustics)**
 
-- [![PR #518 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/LCAV/pyroomacoustics/518?style=flat-square&label=%23518)](https://github.com/LCAV/pyroomacoustics/pull/518) Echo scoring with scalar bounds built a dense mask. Using sorted bins reduced scoring from 202.389 to 36.230 ms in a 44.1 kHz simulation benchmark, excluding simulation time.
+- [![PR #518 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/LCAV/pyroomacoustics/518?style=flat-square&label=%23518)](https://github.com/LCAV/pyroomacoustics/pull/518) Echo scoring with scalar bounds built a dense mask. Using sorted bins reduced scoring from 202.389 to 36.230 ms in a 44.1 kHz simulation benchmark, excluding simulation time.
 
 **[Lhotse](https://github.com/lhotse-speech/lhotse)**
 
