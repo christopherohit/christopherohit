@@ -64,7 +64,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 
 **[GPUStack](https://github.com/gpustack/gpustack)**
 
-- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Xóa khóa API trước khi ghi số liệu có thể làm sai phân bổ sử dụng của tổ chức. Lưu định danh khóa và bên sử dụng trước khi đưa vào bộ đệm giữ đúng phân bổ; PR ghi nhận 182 ca kiểm thử đạt, nhưng CI vẫn lỗi lint.
+- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Xóa khóa API trước khi ghi số liệu có thể làm sai phân bổ sử dụng của tổ chức. Lưu định danh khóa và bên sử dụng trước khi đưa vào bộ đệm giữ đúng phân bổ; PR ghi nhận 182 ca kiểm thử đạt và [cả chín tác vụ CI đều thành công](https://github.com/gpustack/gpustack/actions/runs/51784427142).
 
 **[Splash](https://github.com/incoai/splash)**
 

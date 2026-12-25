@@ -64,7 +64,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 
 **[GPUStack](https://github.com/gpustack/gpustack)**
 
-- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Das Löschen eines API-Schlüssels vor dem Schreiben der Metriken konnte die Organisationsnutzung falsch zuordnen. Das Speichern von Schlüssel- und Verbraucheridentität vor dem Puffern erhält die Zuordnung; laut PR bestanden 182 Tests, der CI-Lint schlägt weiterhin fehl.
+- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Das Löschen eines API-Schlüssels vor dem Schreiben der Metriken konnte die Organisationsnutzung falsch zuordnen. Das Speichern von Schlüssel- und Verbraucheridentität vor dem Puffern erhält die Zuordnung; laut PR bestanden 182 Tests, und [alle neun CI-Jobs waren erfolgreich](https://github.com/gpustack/gpustack/actions/runs/51784427142).
 
 **[Splash](https://github.com/incoai/splash)**
 

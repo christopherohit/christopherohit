@@ -64,7 +64,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 
 **[GPUStack](https://github.com/gpustack/gpustack)**
 
-- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Deleting an API key before flushing metrics could misattribute organization usage. Capturing key and consumer identity before buffering preserves attribution; the PR reports 182 tests passing, while CI still fails lint.
+- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Deleting an API key before flushing metrics could misattribute organization usage. Capturing key and consumer identity before buffering preserves attribution; the PR reports 182 tests passing, and [all nine CI jobs passed](https://github.com/gpustack/gpustack/actions/runs/51784427142).
 
 **[Splash](https://github.com/incoai/splash)**
 
