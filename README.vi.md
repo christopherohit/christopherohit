@@ -17,12 +17,12 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ## Những đóng góp của tôi
 
 <p align="center">
-  <strong>37</strong> Pull request &nbsp;·&nbsp;
+  <strong>42</strong> Pull request &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Đã merge</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Đang mở, gồm bản nháp</a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>32</strong> Đang mở, gồm bản nháp</a>
 </p>
 
-<p align="center"><sub>29 dự án mã nguồn mở · 24/12/2026</sub></p>
+<p align="center"><sub>32 dự án mã nguồn mở · 25/12/2026</sub></p>
 
 **Một số đóng góp đã được tiếp nhận**
 
@@ -36,7 +36,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 <sub>Số liệu thuộc từng phép thử của PR. PR đang mở là đề xuất, chưa được gộp. Badge trong các nhóm có thể cập nhật trễ; bấm liên kết để xem trạng thái trực tiếp trên GitHub.</sub>
 
 <details>
-<summary><strong>Suy luận LLM và phục vụ mô hình</strong> · 7 dự án · 11 PR</summary>
+<summary><strong>Suy luận LLM và phục vụ mô hình</strong> · 9 dự án · 15 PR</summary>
 
 <details>
 <summary>Basalt · 5 PRs</summary>
@@ -50,6 +50,21 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 - [![PR #4311 (đang mở, bản nháp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) Tôi gửi PR này ở dạng nháp. Nhánh AVX-512 ở [#4307](https://github.com/jesdga95/basalt/pull/4307) cần tập lệnh VBMI. Tôi bổ sung nhánh không dùng VBMI. Cả sáu định dạng lượng tử đều cho kết quả giống từng bit khi gọi trực tiếp trên CPU có VBMI; chưa đo toàn hệ thống trên CPU không có VBMI.
 
 </details>
+
+<details>
+<summary>LocalAI · 3 PR</summary>
+
+[mudler/LocalAI](https://github.com/mudler/LocalAI)
+
+- [![PR #14196 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14196?style=flat-square&label=%2314196)](https://github.com/mudler/LocalAI/pull/14196) Tiền tố JSON lỗi có thể làm bộ phân tích bỏ qua dấu ngoặc mở và mất lời gọi công cụ. Tiếp tục từ byte gây lỗi giúp giữ lại dấu ngoặc; PR ghi nhận 273 ca kiểm thử Go đạt và 20.000 ca ngẫu nhiên có kết quả khớp.
+- [![PR #14197 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14197?style=flat-square&label=%2314197)](https://github.com/mudler/LocalAI/pull/14197) Thẻ suy luận trong tin nhắn người dùng có thể kích hoạt nhầm chế độ suy luận. Chỉ kiểm tra phần cuối prompt đã kết xuất để tránh lỗi nhưng vẫn giữ hành vi mẫu; PR ghi nhận 173 ca kiểm thử suy luận và 6 ca cấu hình đạt.
+- [![PR #14206 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14206?style=flat-square&label=%2314206)](https://github.com/mudler/LocalAI/pull/14206) API hội thoại tương thích Ollama bỏ mất định nghĩa và lời gọi công cụ. Chuyển tiếp cả hai trong yêu cầu và phản hồi có hoặc không phát luồng giúp giữ lịch sử lời gọi; PR ghi nhận 65 ca kiểm thử tập trung đạt.
+
+</details>
+
+**[GPUStack](https://github.com/gpustack/gpustack)**
+
+- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Xóa khóa API trước khi ghi số liệu có thể làm sai phân bổ sử dụng của tổ chức. Lưu định danh khóa và bên sử dụng trước khi đưa vào bộ đệm giữ đúng phân bổ; PR ghi nhận 182 ca kiểm thử đạt, nhưng CI vẫn lỗi lint.
 
 **[Splash](https://github.com/incoai/splash)**
 
@@ -186,7 +201,11 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 </details>
 
 <details>
-<summary><strong>Công cụ phát triển</strong> · 1 dự án · 1 PR</summary>
+<summary><strong>Công cụ phát triển</strong> · 2 dự án · 2 PR</summary>
+
+**[CrossGL / CrossTL](https://github.com/CrossGL/crosstl)**
+
+- [![PR #5839 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Lời gọi có tiền tố dành riêng chưa được chuyển đổi lọt qua năm bộ sinh mã đích. Từ chối các lời gọi này nhưng giữ nguyên hàm nội tại CUDA/HIP và hàm đã khai báo để tránh mã không hợp lệ; PR ghi nhận 727 ca kiểm thử tập trung đạt, 14 ca bỏ qua.
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 

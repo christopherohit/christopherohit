@@ -17,12 +17,12 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ## What I’ve contributed
 
 <p align="center">
-  <strong>37</strong> Pull requests &nbsp;·&nbsp;
+  <strong>42</strong> Pull requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Open, including drafts</a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>32</strong> Open, including drafts</a>
 </p>
 
-<p align="center"><sub>Across 29 external projects · 24 Dec 2026</sub></p>
+<p align="center"><sub>Across 32 external projects · 25 Dec 2026</sub></p>
 
 **Selected work already merged**
 
@@ -36,7 +36,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 <sub>Results are scoped to the tests in each linked pull request. Open PRs are proposals, not released changes. Status badges inside the sections may be cached; follow the PR link for the current state.</sub>
 
 <details>
-<summary><strong>LLM inference & serving</strong> · 7 projects · 11 PRs</summary>
+<summary><strong>LLM inference & serving</strong> · 9 projects · 15 PRs</summary>
 
 <details>
 <summary>Basalt · 5 PRs</summary>
@@ -50,6 +50,21 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 - [![PR #4311 (open draft, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) I opened this follow-up as a draft. The AVX-512 changes in [#4307](https://github.com/jesdga95/basalt/pull/4307) require VBMI. This follow-up adds a path without it. All six quantization formats were bit-exact in a direct test on a VBMI-capable CPU; no end-to-end measurement on a non-VBMI CPU yet.
 
 </details>
+
+<details>
+<summary>LocalAI · 3 PRs</summary>
+
+[mudler/LocalAI](https://github.com/mudler/LocalAI)
+
+- [![PR #14196 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14196?style=flat-square&label=%2314196)](https://github.com/mudler/LocalAI/pull/14196) Malformed JSON literal prefixes could skip an opening brace and lose a tool call. Resuming at the breaking byte preserves it; the PR reports 273 Go specs passing and randomized parity over 20,000 cases.
+- [![PR #14197 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14197?style=flat-square&label=%2314197)](https://github.com/mudler/LocalAI/pull/14197) A thinking tag in a user message could trigger reasoning prefill. Checking only the rendered prompt suffix prevents the false trigger while preserving template behavior; the PR reports 173 reasoning specs and six configuration checks passing.
+- [![PR #14206 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14206?style=flat-square&label=%2314206)](https://github.com/mudler/LocalAI/pull/14206) The Ollama-compatible chat endpoint dropped tool definitions and calls. Forwarding both through request conversion and streaming/non-streaming responses preserves tool-call history; the PR reports 65 targeted tests passing.
+
+</details>
+
+**[GPUStack](https://github.com/gpustack/gpustack)**
+
+- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Deleting an API key before flushing metrics could misattribute organization usage. Capturing key and consumer identity before buffering preserves attribution; the PR reports 182 tests passing, while CI still fails lint.
 
 **[Splash](https://github.com/incoai/splash)**
 
@@ -186,7 +201,11 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 </details>
 
 <details>
-<summary><strong>Developer tooling</strong> · 1 project · 1 PR</summary>
+<summary><strong>Developer tooling</strong> · 2 projects · 2 PRs</summary>
+
+**[CrossGL / CrossTL](https://github.com/CrossGL/crosstl)**
+
+- [![PR #5839 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Unlowered reserved-prefix calls slipped through five target code generators. Refusing those calls while retaining native CUDA/HIP intrinsics and declared helpers prevents invalid code output; the PR reports 727 targeted tests passing and 14 skipped.
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 

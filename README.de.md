@@ -17,12 +17,12 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ## Meine Open-Source-Beiträge
 
 <p align="center">
-  <strong>37</strong> Pull Requests &nbsp;·&nbsp;
+  <strong>42</strong> Pull Requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Offen, inkl. Entwürfen</a>
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>32</strong> Offen, inkl. Entwürfen</a>
 </p>
 
-<p align="center"><sub>29 externe Projekte · Stand 24.12.2026</sub></p>
+<p align="center"><sub>32 externe Projekte · Stand 25.12.2026</sub></p>
 
 **Ausgewählte übernommene Änderungen**
 
@@ -36,7 +36,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 <sub>Die Messwerte gelten für die Tests im jeweiligen PR. Offene PRs sind Vorschläge, keine veröffentlichten Änderungen. Status-Badges in den aufklappbaren Bereichen können zwischengespeichert sein; ein Klick zeigt den aktuellen Stand auf GitHub.</sub>
 
 <details>
-<summary><strong>LLM-Inferenz und Betrieb</strong> · 7 Projekte · 11 PRs</summary>
+<summary><strong>LLM-Inferenz und Betrieb</strong> · 9 Projekte · 15 PRs</summary>
 
 <details>
 <summary>Basalt · 5 PRs</summary>
@@ -50,6 +50,21 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 - [![PR #4311 (offener Entwurf, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) Diesen Folgepatch habe ich als Entwurf eingereicht. Der AVX-512-Pfad aus [#4307](https://github.com/jesdga95/basalt/pull/4307) setzt VBMI voraus. Dieser Folgepatch ergänzt eine Variante ohne VBMI. Alle sechs Quantisierungsformate lieferten im direkten Test auf einer VBMI-fähigen CPU bitgleiche Ergebnisse; eine End-to-End-Messung auf Hardware ohne VBMI steht noch aus.
 
 </details>
+
+<details>
+<summary>LocalAI · 3 PRs</summary>
+
+[mudler/LocalAI](https://github.com/mudler/LocalAI)
+
+- [![PR #14196 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14196?style=flat-square&label=%2314196)](https://github.com/mudler/LocalAI/pull/14196) Fehlerhafte JSON-Literalpräfixe konnten eine öffnende Klammer überspringen und einen Tool-Aufruf verlieren. Das Fortsetzen am fehlerauslösenden Byte erhält sie; laut PR bestanden 273 Go-Tests, und 20.000 Zufallsfälle stimmten überein.
+- [![PR #14197 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14197?style=flat-square&label=%2314197)](https://github.com/mudler/LocalAI/pull/14197) Ein Thinking-Tag in einer Nutzernachricht konnte fälschlich den Reasoning-Modus auslösen. Die Prüfung nur am Ende des gerenderten Prompts verhindert dies bei unverändertem Template-Verhalten; laut PR bestanden 173 Reasoning- und sechs Konfigurationstests.
+- [![PR #14206 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14206?style=flat-square&label=%2314206)](https://github.com/mudler/LocalAI/pull/14206) Der Ollama-kompatible Chat-Endpunkt verlor Tool-Definitionen und -Aufrufe. Die Weiterleitung in Anfragen und Antworten mit oder ohne Streaming erhält den Aufrufverlauf; laut PR bestanden 65 gezielte Tests.
+
+</details>
+
+**[GPUStack](https://github.com/gpustack/gpustack)**
+
+- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Das Löschen eines API-Schlüssels vor dem Schreiben der Metriken konnte die Organisationsnutzung falsch zuordnen. Das Speichern von Schlüssel- und Verbraucheridentität vor dem Puffern erhält die Zuordnung; laut PR bestanden 182 Tests, der CI-Lint schlägt weiterhin fehl.
 
 **[Splash](https://github.com/incoai/splash)**
 
@@ -186,7 +201,11 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 </details>
 
 <details>
-<summary><strong>Entwicklungswerkzeuge</strong> · 1 Projekt · 1 PR</summary>
+<summary><strong>Entwicklungswerkzeuge</strong> · 2 Projekte · 2 PRs</summary>
+
+**[CrossGL / CrossTL](https://github.com/CrossGL/crosstl)**
+
+- [![PR #5839 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Nicht umgesetzte Aufrufe mit reserviertem Präfix gelangten durch fünf Zielcodegeneratoren. Deren Ablehnung verhindert ungültigen Code, während native CUDA/HIP-Intrinsics und deklarierte Hilfsfunktionen erhalten bleiben; laut PR bestanden 727 gezielte Tests, 14 wurden übersprungen.
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 
