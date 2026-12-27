@@ -17,12 +17,12 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ## What I’ve contributed
 
 <p align="center">
-  <strong>42</strong> Pull requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>32</strong> Open, including drafts</a>
+  <strong>44</strong> Pull requests &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> Merged</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Open</a>
 </p>
 
-<p align="center"><sub>Across 32 external projects · 25 Dec 2026</sub></p>
+<p align="center"><sub>Across 34 external projects · 27 Dec 2026</sub></p>
 
 **Selected work already merged**
 
@@ -30,13 +30,16 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | :--- | :--- | :---: |
 | **Basalt** | Client-disconnect monitor: CPU load fell from **100% to 0.1%** of one core in the one-second test. | [#2660](https://github.com/jesdga95/basalt/pull/2660) |
 | **Basalt** | Wide-window BF16 / Q8 kernels: **1.17–2.56×** faster across 14 shapes, with bit-identical output. | [#2760](https://github.com/jesdga95/basalt/pull/2760) |
+| **CTranslate2** | Batch exception safety: drains submitted worker jobs before rethrowing (**435 passed, 16 skipped, 0 failed**; all 37 CI jobs passed). | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) |
 | **LongVT** | CharXiv prompt fidelity: **234 → 1,000 / 1,000** exact matches, ignoring whitespace. | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) |
+| **LongVT** | CPU scene detection: deferred unused imports cut CLI time from **23.10 to 4.63 s** and peak RSS from **320 to 81 MiB**. | [#31](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) |
+| **CrossTL** | Shader codegen safety: refused unlowered reserved-prefix calls across 5 backends (**727 targeted tests passed**, Corpus CI green). | [#5839](https://github.com/CrossGL/crosstl/pull/5839) |
 | **docTR** | Rotated box geometry: **11 / 11** targeted tests passed after a corner-preservation fix (previously 8 / 11). | [#2287](https://github.com/mindee/doctr/pull/2287) |
 
 <sub>Results are scoped to the tests in each linked pull request. Open PRs are proposals, not released changes. Status badges inside the sections may be cached; follow the PR link for the current state.</sub>
 
 <details>
-<summary><strong>LLM inference & serving</strong> · 9 projects · 15 PRs</summary>
+<summary><strong>LLM inference & serving</strong> · 11 projects · 17 PRs</summary>
 
 <details>
 <summary>Basalt · 5 PRs</summary>
@@ -46,10 +49,14 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 - [![PR #2642 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2642?style=flat-square&label=%232642)](https://github.com/jesdga95/basalt/pull/2642) The browser console kept redrawing in a hidden tab. Pausing redraws and transitions cut memory growth over 200 updates from 886.2 MB to 4.8 MB.
 - [![PR #2660 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2660?style=flat-square&label=%232660)](https://github.com/jesdga95/basalt/pull/2660) Unread socket data kept a disconnect watcher spinning. A selector with backoff cut its use of one CPU core from 100% to 0.1% in the one-second test.
 - [![PR #2760 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2760?style=flat-square&label=%232760)](https://github.com/jesdga95/basalt/pull/2760) Wide BF16/Q8 kernels couldn’t prefetch activations with the old layout. Splitting the columns across four warps enabled prefetching and made the kernel 1.17–2.56× as fast on 14 shapes, with bit-identical output.
-- [![PR #4307 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Quantized weights were decoded repeatedly. Reusing each decoded block across tokens with AVX-512 raised aggregate throughput 6.56% at four slots in a CPU-heavy Qwen run, with identical output tokens.
-- [![PR #4311 (open draft, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) I opened this follow-up as a draft. The AVX-512 changes in [#4307](https://github.com/jesdga95/basalt/pull/4307) require VBMI. This follow-up adds a path without it. All six quantization formats were bit-exact in a direct test on a VBMI-capable CPU; no end-to-end measurement on a non-VBMI CPU yet.
+- [![PR #4307 (merged, 2026-12-26)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Quantized weights were decoded repeatedly. Reusing each decoded block across tokens with AVX-512 cut per-window CPU run time by 1.8% at four slots and 2.5% at eight slots on an idle host (and raised throughput 6.56% under earlier CPU contention), with bit-identical output.
+- [![PR #4311 (open, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) The AVX-512 path in [#4307](https://github.com/jesdga95/basalt/pull/4307) requires VBMI. This follow-up adds a VBMI-free AVX-512 path with full CI passing; all six quantization formats were bit-exact in direct tests on a VBMI-capable CPU, and an end-to-end measurement on a non-VBMI CPU is pending.
 
 </details>
+
+**[CTranslate2](https://github.com/OpenNMT/CTranslate2)**
+
+- [![PR #2300 (merged, 2026-12-26)](https://img.shields.io/github/pulls/detail/state/OpenNMT/CTranslate2/2300?style=flat-square&label=%232300)](https://github.com/OpenNMT/CTranslate2/pull/2300) Synchronous batch calls could propagate an exception while submitted worker jobs were still running. Draining remaining valid futures before rethrowing prevents use-after-free; 3 new GTest regression tests, the full C++ suite (435 passed, 16 skipped, 0 failed), and all 37 CI jobs passed.
 
 <details>
 <summary>LocalAI · 3 PRs</summary>
@@ -64,7 +71,11 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 
 **[GPUStack](https://github.com/gpustack/gpustack)**
 
-- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Deleting an API key before flushing metrics could misattribute organization usage. Capturing key and consumer identity before buffering preserves attribution; the PR reports 182 tests passing, and [all nine CI jobs passed](https://github.com/gpustack/gpustack/actions/runs/51784427142).
+- [![PR #7610 (open, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Deleting an API key before gateway metrics flush could drop key identity and misattribute organization usage. Emitting verified key identity at auth time (paired with [gpustack-higress-plugin#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104)) preserves attribution without ingest DB lookups; all 10 CI checks passed.
+
+**[GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin)**
+
+- [![PR #104 (open, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack-higress-plugin/104?style=flat-square&label=%23104)](https://github.com/gpustack/gpustack-higress-plugin/pull/104) Companion gateway plugin for [gpustack#7610](https://github.com/gpustack/gpustack/pull/7610): strips spoofed client headers, relays verified API key identity from `gpustack-ext-auth` into `gpustack-token-usage` reports, and removes internal headers before upstream forwarding; Go tests passed in both extensions.
 
 **[Splash](https://github.com/incoai/splash)**
 
@@ -101,10 +112,10 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 [EvolvingLMMs-Lab/LongVT](https://github.com/EvolvingLMMs-Lab/LongVT)
 
 - [![PR #28 (merged, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/28?style=flat-square&label=%2328)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) CharXiv reasoning prompts used the question author’s type instead of the expected answer type. Switching fields raised agreement with the official prompts from 234/1,000 to 1,000/1,000, ignoring whitespace; this checks prompts, not accuracy.
-- [![PR #29 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/29?style=flat-square&label=%2329)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) Video-MME could drop subtitles for `.MP4` and `.mkv` files. I aligned the subtitle lookup with the video resolver; four focused tests covered the change.
-- [![PR #30 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/30?style=flat-square&label=%2330)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) Scene detection could attach timestamps to the wrong video when jobs finished out of order. Mapping each job to its input raised agreement with single-video runs from 5/24 to 24/24.
-- [![PR #31 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/31?style=flat-square&label=%2331)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) The CPU scene detector loaded captioning libraries it didn’t use. Delaying those imports cut CLI time on a two-minute clip from 23.10 to 4.63 s and peak RSS from 320 to 81 MiB.
-- [![PR #32 (open, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/32?style=flat-square&label=%2332)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/32) Preparing frames for video QA launched many FFmpeg processes. Batching compatible JPEG seeks reduced preparation from 17.75 to 3.95 s on one 21-second clip; all 213 JPEGs were byte-identical.
+- [![PR #29 (merged, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/29?style=flat-square&label=%2329)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) Video-MME could drop subtitles for `.MP4` and `.mkv` files. I aligned the subtitle lookup with the video resolver; four focused tests covered the change.
+- [![PR #30 (merged, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/30?style=flat-square&label=%2330)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) Scene detection could attach timestamps to the wrong video when jobs finished out of order. Mapping each job to its input raised agreement with single-video runs from 5/24 to 24/24.
+- [![PR #31 (merged, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/31?style=flat-square&label=%2331)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) The CPU scene detector loaded captioning libraries it didn’t use. Delaying those imports cut CLI time on a two-minute clip from 23.10 to 4.63 s and peak RSS from 320 to 81 MiB.
+- [![PR #32 (merged, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/32?style=flat-square&label=%2332)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/32) Preparing frames for video QA launched many FFmpeg processes. Batching compatible JPEG seeks reduced preparation from 17.75 to 3.95 s on one 21-second clip; all 213 JPEGs were byte-identical.
 
 </details>
 
@@ -205,7 +216,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 
 **[CrossGL / CrossTL](https://github.com/CrossGL/crosstl)**
 
-- [![PR #5839 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Unlowered reserved-prefix calls slipped through five target code generators. Refusing those calls while retaining native CUDA/HIP intrinsics and declared helpers prevents invalid code output; the PR reports 727 targeted tests passing and 14 skipped.
+- [![PR #5839 (merged, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Unlowered reserved-prefix calls slipped through five target code generators. Refusing those calls while retaining native CUDA/HIP intrinsics and declared helpers prevents invalid code output; 727 targeted tests passed (14 skipped) and all CI checks (including Corpus) passed.
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 

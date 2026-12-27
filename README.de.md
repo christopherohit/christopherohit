@@ -17,12 +17,12 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ## Meine Open-Source-Beiträge
 
 <p align="center">
-  <strong>42</strong> Pull Requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>32</strong> Offen, inkl. Entwürfen</a>
+  <strong>44</strong> Pull Requests &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> Übernommen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Offen</a>
 </p>
 
-<p align="center"><sub>32 externe Projekte · Stand 25.12.2026</sub></p>
+<p align="center"><sub>34 externe Projekte · Stand 27.12.2026</sub></p>
 
 **Ausgewählte übernommene Änderungen**
 
@@ -30,13 +30,16 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | :--- | :--- | :---: |
 | **Basalt** | Verbindungsüberwachung: CPU-Last im Ein-Sekunden-Test von **100 % auf 0,1 %** eines Kerns gesenkt. | [#2660](https://github.com/jesdga95/basalt/pull/2660) |
 | **Basalt** | Breite BF16-/Q8-Kernel: **1,17- bis 2,56-mal** so schnell bei 14 Formen, mit bitgleicher Ausgabe. | [#2760](https://github.com/jesdga95/basalt/pull/2760) |
+| **CTranslate2** | Ausnahmesicherheit bei Batches: wartet auf bereits gestartete Worker-Jobs vor dem Weiterreichen (**435 bestanden, 16 übersprungen, 0 fehlgeschlagen**; alle 37 CI-Jobs grün). | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) |
 | **LongVT** | CharXiv-Prompts: **234 → 1.000 / 1.000** Übereinstimmungen, abgesehen von Leerraum. | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) |
+| **LongVT** | CPU-Szenenerkennung: spätere Imports senkten die Laufzeit von **23,10 auf 4,63 s** und den maximalen RSS von **320 auf 81 MiB**. | [#31](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) |
+| **CrossTL** | Sichere Shader-Codegenerierung: nicht umgesetzte Aufrufe mit reserviertem Präfix in 5 Backends abgelehnt (**727 gezielte Tests bestanden**, Corpus-CI grün). | [#5839](https://github.com/CrossGL/crosstl/pull/5839) |
 | **docTR** | Gedrehte Umrandungen: **11 / 11** gezielte Tests bestanden nach Korrektur der Eckpunkte (zuvor 8 / 11). | [#2287](https://github.com/mindee/doctr/pull/2287) |
 
 <sub>Die Messwerte gelten für die Tests im jeweiligen PR. Offene PRs sind Vorschläge, keine veröffentlichten Änderungen. Status-Badges in den aufklappbaren Bereichen können zwischengespeichert sein; ein Klick zeigt den aktuellen Stand auf GitHub.</sub>
 
 <details>
-<summary><strong>LLM-Inferenz und Betrieb</strong> · 9 Projekte · 15 PRs</summary>
+<summary><strong>LLM-Inferenz und Betrieb</strong> · 11 Projekte · 17 PRs</summary>
 
 <details>
 <summary>Basalt · 5 PRs</summary>
@@ -46,25 +49,33 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 - [![PR #2642 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2642?style=flat-square&label=%232642)](https://github.com/jesdga95/basalt/pull/2642) Die Konsole zeichnete auch in inaktiven Tabs weiter. Seit Zeichnen und Animationen dort pausieren, stieg der Speicherbedarf im Test über 200 Updates um 4,8 statt 886,2 MB.
 - [![PR #2660 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2660?style=flat-square&label=%232660)](https://github.com/jesdga95/basalt/pull/2660) Bei ungelesenen Socket-Daten lief die Verbindungsüberwachung in einer Schleife. Mit Selector und Warteintervallen sank die Last eines CPU-Kerns im Ein-Sekunden-Test von 100 % auf 0,1 %.
 - [![PR #2760 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2760?style=flat-square&label=%232760)](https://github.com/jesdga95/basalt/pull/2760) Bei breiten BF16/Q8-Fenstern verhinderte die alte Aufteilung das Vorladen der Aktivierungen. Vier Warps teilen sich nun die Spalten. Mit Vorladen war der Kernel bei 14 getesteten Formen 1,17- bis 2,56-mal so schnell, bei bitgleicher Ausgabe.
-- [![PR #4307 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Quantisierte Gewichte wurden mehrfach dekodiert. Mit AVX-512 nutzen mehrere Token denselben dekodierten Block. Bei vier Slots stieg der Gesamtdurchsatz im CPU-lastigen Qwen-Test um 6,56 %, bei identischen Ausgabetoken.
-- [![PR #4311 (offener Entwurf, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) Diesen Folgepatch habe ich als Entwurf eingereicht. Der AVX-512-Pfad aus [#4307](https://github.com/jesdga95/basalt/pull/4307) setzt VBMI voraus. Dieser Folgepatch ergänzt eine Variante ohne VBMI. Alle sechs Quantisierungsformate lieferten im direkten Test auf einer VBMI-fähigen CPU bitgleiche Ergebnisse; eine End-to-End-Messung auf Hardware ohne VBMI steht noch aus.
+- [![PR #4307 (übernommen, 2026-12-26)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Quantisierte Gewichte wurden mehrfach dekodiert. Mit AVX-512 teilen sich mehrere Token denselben dekodierten Block: Auf einem unbelasteten Host sank die CPU-Laufzeit pro Fenster um 1,8 % bei vier Slots und um 2,5 % bei acht Slots (zuvor +6,56 % Durchsatz unter CPU-Last), bei bitgleicher Ausgabe.
+- [![PR #4311 (offen, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) Der AVX-512-Pfad aus [#4307](https://github.com/jesdga95/basalt/pull/4307) setzt VBMI voraus. Dieser Folgepatch ergänzt eine AVX-512-Variante ohne VBMI bei vollständig grüner CI; alle sechs Quantisierungsformate waren im direkten Test auf einer VBMI-fähigen CPU bitgleich, eine End-to-End-Messung auf Hardware ohne VBMI steht noch aus.
 
 </details>
+
+**[CTranslate2](https://github.com/OpenNMT/CTranslate2)**
+
+- [![PR #2300 (übernommen, 2026-12-26)](https://img.shields.io/github/pulls/detail/state/OpenNMT/CTranslate2/2300?style=flat-square&label=%232300)](https://github.com/OpenNMT/CTranslate2/pull/2300) Synchrone Batch-Aufrufe konnten eine Ausnahme weiterreichen, während bereits gestartete Worker-Jobs noch liefen. Das Abwarten verbleibender gültiger Futures verhindert Use-after-Free; 3 neue GTest-Regressionstests, die vollständige C++-Suite (435 bestanden, 16 übersprungen, 0 fehlgeschlagen) und alle 37 CI-Jobs waren erfolgreich.
 
 <details>
 <summary>LocalAI · 3 PRs</summary>
 
 [mudler/LocalAI](https://github.com/mudler/LocalAI)
 
-- [![PR #14196 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14196?style=flat-square&label=%2314196)](https://github.com/mudler/LocalAI/pull/14196) Fehlerhafte JSON-Literalpräfixe konnten eine öffnende Klammer überspringen und einen Tool-Aufruf verlieren. Das Fortsetzen am fehlerauslösenden Byte erhält sie; laut PR bestanden 273 Go-Tests, und 20.000 Zufallsfälle stimmten überein.
-- [![PR #14197 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14197?style=flat-square&label=%2314197)](https://github.com/mudler/LocalAI/pull/14197) Ein Thinking-Tag in einer Nutzernachricht konnte fälschlich den Reasoning-Modus auslösen. Die Prüfung nur am Ende des gerenderten Prompts verhindert dies bei unverändertem Template-Verhalten; laut PR bestanden 173 Reasoning- und sechs Konfigurationstests.
-- [![PR #14206 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14206?style=flat-square&label=%2314206)](https://github.com/mudler/LocalAI/pull/14206) Der Ollama-kompatible Chat-Endpunkt verlor Tool-Definitionen und -Aufrufe. Die Weiterleitung in Anfragen und Antworten mit oder ohne Streaming erhält den Aufrufverlauf; laut PR bestanden 65 gezielte Tests.
+- [![PR #14196 (offen, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14196?style=flat-square&label=%2314196)](https://github.com/mudler/LocalAI/pull/14196) Fehlerhafte JSON-Literalpräfixe konnten eine öffnende Klammer überspringen und einen Tool-Aufruf verlieren. Das Fortsetzen am fehlerauslösenden Byte erhält sie; laut PR bestanden 273 Go-Tests, und 20.000 Zufallsfälle stimmten überein.
+- [![PR #14197 (offen, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14197?style=flat-square&label=%2314197)](https://github.com/mudler/LocalAI/pull/14197) Ein Thinking-Tag in einer Nutzernachricht konnte fälschlich den Reasoning-Modus auslösen. Die Prüfung nur am Ende des gerenderten Prompts verhindert dies bei unverändertem Template-Verhalten; laut PR bestanden 173 Reasoning- und sechs Konfigurationstests.
+- [![PR #14206 (offen, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14206?style=flat-square&label=%2314206)](https://github.com/mudler/LocalAI/pull/14206) Der Ollama-kompatible Chat-Endpunkt verlor Tool-Definitionen und -Aufrufe. Die Weiterleitung in Anfragen und Antworten mit oder ohne Streaming erhält den Aufrufverlauf; laut PR bestanden 65 gezielte Tests.
 
 </details>
 
 **[GPUStack](https://github.com/gpustack/gpustack)**
 
-- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Das Löschen eines API-Schlüssels vor dem Schreiben der Metriken konnte die Organisationsnutzung falsch zuordnen. Das Speichern von Schlüssel- und Verbraucheridentität vor dem Puffern erhält die Zuordnung; laut PR bestanden 182 Tests, und [alle neun CI-Jobs waren erfolgreich](https://github.com/gpustack/gpustack/actions/runs/51784427142).
+- [![PR #7610 (offen, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Das Löschen eines API-Schlüssels vor dem Schreiben von Gateway-Metriken konnte die Schlüsselidentität verlieren und Organisationsnutzung falsch zuordnen. Das Mitgeben der verifizierten Identität bereits bei der Authentifizierung (zusammen mit [gpustack-higress-plugin#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104)) erhält die Zuordnung ohne DB-Abfrage beim Ingest; alle 10 CI-Prüfungen bestanden.
+
+**[GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin)**
+
+- [![PR #104 (offen, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack-higress-plugin/104?style=flat-square&label=%23104)](https://github.com/gpustack/gpustack-higress-plugin/pull/104) Begleitendes Gateway-Plugin zu [gpustack#7610](https://github.com/gpustack/gpustack/pull/7610): entfernt gefälschte Client-Header, leitet verifizierte API-Schlüssel-Identitäten von `gpustack-ext-auth` an `gpustack-token-usage` weiter und entfernt interne Header vor der Upstream-Weiterleitung; Go-Tests in beiden Erweiterungen bestanden.
 
 **[Splash](https://github.com/incoai/splash)**
 
@@ -101,10 +112,10 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 [EvolvingLMMs-Lab/LongVT](https://github.com/EvolvingLMMs-Lab/LongVT)
 
 - [![PR #28 (übernommen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/28?style=flat-square&label=%2328)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) Bei CharXiv wurde der Prompt anhand des Autorentyps statt des erwarteten Antworttyps gewählt. Nach dem Feldwechsel stimmten 1.000 von 1.000 Prompts bis auf Leerraum mit der Referenz überein, zuvor 234. Das ist keine Messung der Modellgüte.
-- [![PR #29 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/29?style=flat-square&label=%2329)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) Video-MME konnte Untertitel für `.MP4` und `.mkv` verlieren. Ich glich die Untertitelsuche an die Videosuche an und prüfte die Änderung mit vier gezielten Tests.
-- [![PR #30 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/30?style=flat-square&label=%2330)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) Endeten Aufträge in anderer Reihenfolge, konnten Szenenzeiten beim falschen Video landen. Mit einer Zuordnung jedes Auftrags zu seiner Eingabe stimmten 24 von 24 Ergebnissen mit Einzelläufen überein, zuvor 5.
-- [![PR #31 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/31?style=flat-square&label=%2331)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) Die CPU-Szenenerkennung lud unbenutzte Bibliotheken für Bildbeschreibungen. Spätere Imports senkten die Laufzeit beim Zwei-Minuten-Clip von 23,10 auf 4,63 s und den maximalen RSS von 320 auf 81 MiB.
-- [![PR #32 (offen, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/32?style=flat-square&label=%2332)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/32) Die Vorbereitung von Bildern für Video-QA startete viele FFmpeg-Prozesse. Gebündelte, kompatible JPEG-Zugriffe senkten die Vorbereitung bei einem 21-Sekunden-Clip von 17,75 auf 3,95 s; alle 213 JPEGs blieben bytegleich.
+- [![PR #29 (übernommen, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/29?style=flat-square&label=%2329)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) Video-MME konnte Untertitel für `.MP4` und `.mkv` verlieren. Ich glich die Untertitelsuche an die Videosuche an und prüfte die Änderung mit vier gezielten Tests.
+- [![PR #30 (übernommen, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/30?style=flat-square&label=%2330)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) Endeten Aufträge in anderer Reihenfolge, konnten Szenenzeiten beim falschen Video landen. Mit einer Zuordnung jedes Auftrags zu seiner Eingabe stimmten 24 von 24 Ergebnissen mit Einzelläufen überein, zuvor 5.
+- [![PR #31 (übernommen, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/31?style=flat-square&label=%2331)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) Die CPU-Szenenerkennung lud unbenutzte Bibliotheken für Bildbeschreibungen. Spätere Imports senkten die Laufzeit beim Zwei-Minuten-Clip von 23,10 auf 4,63 s und den maximalen RSS von 320 auf 81 MiB.
+- [![PR #32 (übernommen, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/32?style=flat-square&label=%2332)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/32) Die Vorbereitung von Bildern für Video-QA startete viele FFmpeg-Prozesse. Gebündelte, kompatible JPEG-Zugriffe senkten die Vorbereitung bei einem 21-Sekunden-Clip von 17,75 auf 3,95 s; alle 213 JPEGs blieben bytegleich.
 
 </details>
 
@@ -205,7 +216,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 
 **[CrossGL / CrossTL](https://github.com/CrossGL/crosstl)**
 
-- [![PR #5839 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Nicht umgesetzte Aufrufe mit reserviertem Präfix gelangten durch fünf Zielcodegeneratoren. Deren Ablehnung verhindert ungültigen Code, während native CUDA/HIP-Intrinsics und deklarierte Hilfsfunktionen erhalten bleiben; laut PR bestanden 727 gezielte Tests, 14 wurden übersprungen.
+- [![PR #5839 (übernommen, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Nicht umgesetzte Aufrufe mit reserviertem Präfix gelangten durch fünf Zielcodegeneratoren. Deren Ablehnung verhindert ungültigen Code, während native CUDA/HIP-Intrinsics und deklarierte Hilfsfunktionen erhalten bleiben; 727 gezielte Tests bestanden (14 übersprungen) und alle CI-Prüfungen (inklusive Corpus) waren erfolgreich.
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 

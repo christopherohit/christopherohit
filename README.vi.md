@@ -17,12 +17,12 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ## Những đóng góp của tôi
 
 <p align="center">
-  <strong>42</strong> Pull request &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>10</strong> Đã merge</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>32</strong> Đang mở, gồm bản nháp</a>
+  <strong>44</strong> Pull request &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> Đã merge</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> Đang mở</a>
 </p>
 
-<p align="center"><sub>32 dự án mã nguồn mở · 25/12/2026</sub></p>
+<p align="center"><sub>34 dự án mã nguồn mở · 27/12/2026</sub></p>
 
 **Một số đóng góp đã được tiếp nhận**
 
@@ -30,13 +30,16 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 | :--- | :--- | :---: |
 | **Basalt** | Theo dõi ngắt kết nối: tải CPU giảm từ **100% xuống 0,1%** của một lõi trong phép thử một giây. | [#2660](https://github.com/jesdga95/basalt/pull/2660) |
 | **Basalt** | Kernel BF16 / Q8 với cửa sổ rộng: nhanh gấp **1,17–2,56 lần** trên 14 kích thước thử, đầu ra giống từng bit. | [#2760](https://github.com/jesdga95/basalt/pull/2760) |
+| **CTranslate2** | An toàn ngoại lệ khi chạy theo lô: chờ hoàn tất các tác vụ đã gửi trước khi ném lỗi (**435 đạt, 16 bỏ qua, 0 lỗi**; 37/37 tác vụ CI thành công). | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) |
 | **LongVT** | Prompt CharXiv: tăng từ **234 lên 1.000 / 1.000** prompt khớp bản chuẩn, bỏ qua khoảng trắng. | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) |
+| **LongVT** | Tách cảnh trên CPU: trì hoãn nạp thư viện chú thích giúp thời gian chạy giảm từ **23,10 xuống 4,63 giây**, bộ nhớ RSS đỉnh từ **320 xuống 81 MiB**. | [#31](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) |
+| **CrossTL** | An toàn sinh mã shader: từ chối lời gọi tiền tố dành riêng chưa chuyển đổi ở 5 backend (**727 ca kiểm thử tập trung đạt**, Corpus CI xanh). | [#5839](https://github.com/CrossGL/crosstl/pull/5839) |
 | **docTR** | Khung bao xoay: **11 / 11** ca kiểm thử tập trung đạt sau khi sửa lỗi bỏ sót góc (trước đó 8 / 11). | [#2287](https://github.com/mindee/doctr/pull/2287) |
 
 <sub>Số liệu thuộc từng phép thử của PR. PR đang mở là đề xuất, chưa được gộp. Badge trong các nhóm có thể cập nhật trễ; bấm liên kết để xem trạng thái trực tiếp trên GitHub.</sub>
 
 <details>
-<summary><strong>Suy luận LLM và phục vụ mô hình</strong> · 9 dự án · 15 PR</summary>
+<summary><strong>Suy luận LLM và phục vụ mô hình</strong> · 11 dự án · 17 PR</summary>
 
 <details>
 <summary>Basalt · 5 PRs</summary>
@@ -46,25 +49,33 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 - [![PR #2642 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2642?style=flat-square&label=%232642)](https://github.com/jesdga95/basalt/pull/2642) Tab nền vẫn vẽ lại bảng điều khiển. Tôi cho dừng vẽ và chuyển cảnh khi tab bị ẩn; sau 200 lần cập nhật, bộ nhớ tăng 4,8 MB thay vì 886,2 MB.
 - [![PR #2660 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2660?style=flat-square&label=%232660)](https://github.com/jesdga95/basalt/pull/2660) Dữ liệu chưa đọc khiến vòng theo dõi ngắt kết nối liên tục thăm dò socket. Dùng selector và giãn nhịp kiểm tra giúp mức dùng một lõi CPU giảm từ 100% xuống 0,1% trong phép đo một giây.
 - [![PR #2760 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/2760?style=flat-square&label=%232760)](https://github.com/jesdga95/basalt/pull/2760) Cách chia việc cũ khiến kernel BF16/Q8 cửa sổ rộng không thể nạp trước activation. Tôi chia cột cho bốn warp để bật nạp trước; kernel nhanh gấp 1,17–2,56 lần trên 14 kích thước thử, đầu ra giống từng bit.
-- [![PR #4307 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Trọng số lượng tử bị giải mã lặp lại. Tôi dùng AVX-512 để các token dùng chung khối đã giải mã: thông lượng tổng tăng 6,56% với bốn slot trong phép thử Qwen thiên về CPU, chuỗi token đầu ra không đổi.
-- [![PR #4311 (đang mở, bản nháp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) Tôi gửi PR này ở dạng nháp. Nhánh AVX-512 ở [#4307](https://github.com/jesdga95/basalt/pull/4307) cần tập lệnh VBMI. Tôi bổ sung nhánh không dùng VBMI. Cả sáu định dạng lượng tử đều cho kết quả giống từng bit khi gọi trực tiếp trên CPU có VBMI; chưa đo toàn hệ thống trên CPU không có VBMI.
+- [![PR #4307 (đã gộp, 2026-12-26)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4307?style=flat-square&label=%234307)](https://github.com/jesdga95/basalt/pull/4307) Trọng số lượng tử bị giải mã lặp lại. Dùng AVX-512 để các token dùng chung khối đã giải mã giúp giảm 1,8% thời gian chạy CPU mỗi cửa sổ ở 4 slot và 2,5% ở 8 slot trên máy rảnh (cùng mức tăng thông lượng 6,56% ở lượt đo tải CPU trước đó), với đầu ra giống từng bit.
+- [![PR #4311 (đang mở, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/jesdga95/basalt/4311?style=flat-square&label=%234311)](https://github.com/jesdga95/basalt/pull/4311) Nhánh AVX-512 ở [#4307](https://github.com/jesdga95/basalt/pull/4307) cần tập lệnh VBMI. PR kế tiếp này bổ sung nhánh AVX-512 không dùng VBMI với toàn bộ CI đều đạt; cả sáu định dạng lượng tử giống từng bit trong phép thử trực tiếp trên CPU có VBMI, hiện chờ đo toàn hệ thống trên CPU không có VBMI.
 
 </details>
+
+**[CTranslate2](https://github.com/OpenNMT/CTranslate2)**
+
+- [![PR #2300 (đã gộp, 2026-12-26)](https://img.shields.io/github/pulls/detail/state/OpenNMT/CTranslate2/2300?style=flat-square&label=%232300)](https://github.com/OpenNMT/CTranslate2/pull/2300) Các lệnh gọi lô đồng bộ có thể ném ngoại lệ trong khi các tác vụ worker đã gửi vẫn đang chạy. Chờ hoàn tất các future hợp lệ còn lại trước khi ném lại lỗi giúp tránh lỗi truy cập bộ nhớ đã giải phóng; 3 ca kiểm thử hồi quy GTest mới, toàn bộ bộ kiểm thử C++ (435 đạt, 16 bỏ qua, 0 lỗi) và 37/37 tác vụ CI đều đạt.
 
 <details>
 <summary>LocalAI · 3 PR</summary>
 
 [mudler/LocalAI](https://github.com/mudler/LocalAI)
 
-- [![PR #14196 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14196?style=flat-square&label=%2314196)](https://github.com/mudler/LocalAI/pull/14196) Tiền tố JSON lỗi có thể làm bộ phân tích bỏ qua dấu ngoặc mở và mất lời gọi công cụ. Tiếp tục từ byte gây lỗi giúp giữ lại dấu ngoặc; PR ghi nhận 273 ca kiểm thử Go đạt và 20.000 ca ngẫu nhiên có kết quả khớp.
-- [![PR #14197 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14197?style=flat-square&label=%2314197)](https://github.com/mudler/LocalAI/pull/14197) Thẻ suy luận trong tin nhắn người dùng có thể kích hoạt nhầm chế độ suy luận. Chỉ kiểm tra phần cuối prompt đã kết xuất để tránh lỗi nhưng vẫn giữ hành vi mẫu; PR ghi nhận 173 ca kiểm thử suy luận và 6 ca cấu hình đạt.
-- [![PR #14206 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14206?style=flat-square&label=%2314206)](https://github.com/mudler/LocalAI/pull/14206) API hội thoại tương thích Ollama bỏ mất định nghĩa và lời gọi công cụ. Chuyển tiếp cả hai trong yêu cầu và phản hồi có hoặc không phát luồng giúp giữ lịch sử lời gọi; PR ghi nhận 65 ca kiểm thử tập trung đạt.
+- [![PR #14196 (đang mở, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14196?style=flat-square&label=%2314196)](https://github.com/mudler/LocalAI/pull/14196) Tiền tố JSON lỗi có thể làm bộ phân tích bỏ qua dấu ngoặc mở và mất lời gọi công cụ. Tiếp tục từ byte gây lỗi giúp giữ lại dấu ngoặc; PR ghi nhận 273 ca kiểm thử Go đạt và 20.000 ca ngẫu nhiên có kết quả khớp.
+- [![PR #14197 (đang mở, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14197?style=flat-square&label=%2314197)](https://github.com/mudler/LocalAI/pull/14197) Thẻ suy luận trong tin nhắn người dùng có thể kích hoạt nhầm chế độ suy luận. Chỉ kiểm tra phần cuối prompt đã kết xuất để tránh lỗi nhưng vẫn giữ hành vi mẫu; PR ghi nhận 173 ca kiểm thử suy luận và 6 ca cấu hình đạt.
+- [![PR #14206 (đang mở, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/mudler/LocalAI/14206?style=flat-square&label=%2314206)](https://github.com/mudler/LocalAI/pull/14206) API hội thoại tương thích Ollama bỏ mất định nghĩa và lời gọi công cụ. Chuyển tiếp cả hai trong yêu cầu và phản hồi có hoặc không phát luồng giúp giữ lịch sử lời gọi; PR ghi nhận 65 ca kiểm thử tập trung đạt.
 
 </details>
 
 **[GPUStack](https://github.com/gpustack/gpustack)**
 
-- [![PR #7610 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Xóa khóa API trước khi ghi số liệu có thể làm sai phân bổ sử dụng của tổ chức. Lưu định danh khóa và bên sử dụng trước khi đưa vào bộ đệm giữ đúng phân bổ; PR ghi nhận 182 ca kiểm thử đạt và [cả chín tác vụ CI đều thành công](https://github.com/gpustack/gpustack/actions/runs/51784427142).
+- [![PR #7610 (đang mở, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack/7610?style=flat-square&label=%237610)](https://github.com/gpustack/gpustack/pull/7610) Xóa khóa API trước khi gateway ghi số liệu có thể làm mất định danh khóa và gán nhầm mức sử dụng của tổ chức. Phát định danh khóa đã xác thực ngay lúc xác thực (đi kèm [gpustack-higress-plugin#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104)) giữ đúng phân bổ mà không cần tra DB khi nạp; cả 10 kiểm tra CI đều đạt.
+
+**[GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin)**
+
+- [![PR #104 (đang mở, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/gpustack/gpustack-higress-plugin/104?style=flat-square&label=%23104)](https://github.com/gpustack/gpustack-higress-plugin/pull/104) Plugin gateway đi kèm [gpustack#7610](https://github.com/gpustack/gpustack/pull/7610): loại bỏ header giả mạo từ client, chuyển tiếp định danh khóa API đã xác thực từ `gpustack-ext-auth` sang báo cáo của `gpustack-token-usage` và gỡ header nội bộ trước khi chuyển lên upstream; các bài kiểm thử Go đều đạt ở cả hai extension.
 
 **[Splash](https://github.com/incoai/splash)**
 
@@ -101,10 +112,10 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 [EvolvingLMMs-Lab/LongVT](https://github.com/EvolvingLMMs-Lab/LongVT)
 
 - [![PR #28 (đã gộp, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/28?style=flat-square&label=%2328)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) Prompt lập luận CharXiv lấy nhầm trường loại tác giả thay vì loại câu trả lời. Đổi đúng trường giúp số prompt khớp bản chuẩn tăng từ 234/1.000 lên 1.000/1.000 khi bỏ qua khoảng trắng; đây không phải độ chính xác của mô hình.
-- [![PR #29 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/29?style=flat-square&label=%2329)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) Video-MME có thể mất phụ đề với tệp `.MP4` và `.mkv`. Tôi sửa cách tìm phụ đề cho khớp với cách tìm tệp video và kiểm tra bằng bốn ca thử.
-- [![PR #30 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/30?style=flat-square&label=%2330)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) Khi các tác vụ tách cảnh kết thúc khác thứ tự gửi, mốc thời gian có thể bị gán sang video khác. Gắn mỗi tác vụ với đúng đầu vào giúp số kết quả khớp khi chạy từng video tăng từ 5/24 lên 24/24.
-- [![PR #31 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/31?style=flat-square&label=%2331)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) Công cụ tách cảnh trên CPU nạp cả thư viện sinh chú thích dù không dùng. Trì hoãn việc nạp giúp thời gian chạy trên clip hai phút giảm từ 23,10 xuống 4,63 giây, bộ nhớ RSS đỉnh từ 320 xuống 81 MiB.
-- [![PR #32 (đang mở, 2026-12-24)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/32?style=flat-square&label=%2332)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/32) Khâu chuẩn bị ảnh cho hỏi đáp video gọi FFmpeg nhiều lần. Tôi gom các lượt trích JPEG tương thích; với một clip 21 giây, thời gian giảm từ 17,75 xuống 3,95 giây và cả 213 ảnh giống từng byte.
+- [![PR #29 (đã gộp, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/29?style=flat-square&label=%2329)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) Video-MME có thể mất phụ đề với tệp `.MP4` và `.mkv`. Tôi sửa cách tìm phụ đề cho khớp với cách tìm tệp video và kiểm tra bằng bốn ca thử.
+- [![PR #30 (đã gộp, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/30?style=flat-square&label=%2330)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) Khi các tác vụ tách cảnh kết thúc khác thứ tự gửi, mốc thời gian có thể bị gán sang video khác. Gắn mỗi tác vụ với đúng đầu vào giúp số kết quả khớp khi chạy từng video tăng từ 5/24 lên 24/24.
+- [![PR #31 (đã gộp, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/31?style=flat-square&label=%2331)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) Công cụ tách cảnh trên CPU nạp cả thư viện sinh chú thích dù không dùng. Trì hoãn việc nạp giúp thời gian chạy trên clip hai phút giảm từ 23,10 xuống 4,63 giây, bộ nhớ RSS đỉnh từ 320 xuống 81 MiB.
+- [![PR #32 (đã gộp, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/EvolvingLMMs-Lab/LongVT/32?style=flat-square&label=%2332)](https://github.com/EvolvingLMMs-Lab/LongVT/pull/32) Khâu chuẩn bị ảnh cho hỏi đáp video gọi FFmpeg nhiều lần. Tôi gom các lượt trích JPEG tương thích; với một clip 21 giây, thời gian giảm từ 17,75 xuống 3,95 giây và cả 213 ảnh giống từng byte.
 
 </details>
 
@@ -205,7 +216,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 
 **[CrossGL / CrossTL](https://github.com/CrossGL/crosstl)**
 
-- [![PR #5839 (open, 2026-12-25)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Lời gọi có tiền tố dành riêng chưa được chuyển đổi lọt qua năm bộ sinh mã đích. Từ chối các lời gọi này nhưng giữ nguyên hàm nội tại CUDA/HIP và hàm đã khai báo để tránh mã không hợp lệ; PR ghi nhận 727 ca kiểm thử tập trung đạt, 14 ca bỏ qua.
+- [![PR #5839 (đã gộp, 2026-12-27)](https://img.shields.io/github/pulls/detail/state/CrossGL/crosstl/5839?style=flat-square&label=%235839)](https://github.com/CrossGL/crosstl/pull/5839) Lời gọi có tiền tố dành riêng chưa được chuyển đổi lọt qua năm bộ sinh mã đích. Từ chối các lời gọi này nhưng giữ nguyên hàm nội tại CUDA/HIP và hàm đã khai báo để tránh mã không hợp lệ; 727 ca kiểm thử tập trung đạt (14 ca bỏ qua) và toàn bộ CI (bao gồm Corpus) đều thành công.
 
 **[CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar)**
 
