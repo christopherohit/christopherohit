@@ -17,9 +17,9 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ## Những đóng góp của tôi
 
 <p align="center">
-  <strong>44</strong> pull request &nbsp;·&nbsp;
+  <strong>45</strong> pull request &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> đã gộp</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> đang mở</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> đang mở</a> &nbsp;·&nbsp;
   <strong>34</strong> dự án
 </p>
 <p align="center"><sub>Cập nhật 28/12/2026</sub></p>
@@ -41,7 +41,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ### Tất cả đóng góp
 
 <details>
-<summary><strong>Suy luận và phục vụ LLM</strong> · 11 dự án · 17 PR · 6 đã gộp</summary>
+<summary><strong>Suy luận và phục vụ LLM</strong> · 11 dự án · 18 PR · 6 đã gộp</summary>
 
 | Dự án | PR | Nội dung | Trạng thái |
 | :--- | :--- | :--- | :--- |
@@ -57,7 +57,8 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 | [GPUStack](https://github.com/gpustack/gpustack) | [#7610](https://github.com/gpustack/gpustack/pull/7610) | Ghi đúng mức sử dụng cho tổ chức kể cả khi khóa API đã bị xóa · **10/10** CI đạt | 🟡 Đang mở |
 | [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Đưa thông tin khóa đã xác thực vào báo cáo sử dụng · đã sửa version guard, kiểm thử cục bộ đạt; CI chờ maintainer duyệt | 🟡 Đang mở |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Đọc API key từ tệp thay cho tham số hoặc biến môi trường; cảnh báo quyền tệp quá rộng · CI chờ maintainer duyệt | 🟡 Đang mở |
-| [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Gộp việc nạp metadata LoRA thành một bước · độ trễ thành phần **0,91 → 0,21 ms**; chưa đo toàn luồng CPU offload | 🟡 Đang mở |
+| [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Gộp việc nạp metadata LoRA thành một bước · **0,91 → 0,21 ms** mức thành phần; E2E offload 8K khớp block ngang nhau (`±0,5%`, chạy `15–30%` số step) | 🟡 Đang mở |
+|  | [#78512](https://github.com/vllm-project/vllm/pull/78512) | Dựng `LoRAKernelMeta` trên CPU không sync GPU-CPU · nhanh hơn **1,35–2,67×** khi rảnh, **+4,5%** thông lượng & **-16%** TTFT p50 ở ABBA churn cao | 🟡 Đang mở |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Thêm kiểm tra biên và bố cục bộ nhớ cho bước xáo KV cache | 🟡 Đang mở |
 | [Core ML Tools](https://github.com/apple/coremltools) | [#2967](https://github.com/apple/coremltools/pull/2967) | Giải nén LUT không cần mảng tạm lớn · **5,0 → 2,0 ms**, bộ nhớ **37 → 2,2 MiB** | 🟡 Đang mở |
 | [Stream2LLM](https://github.com/rajveerb/stream2llm) | [#3](https://github.com/rajveerb/stream2llm/pull/3) | Benchmark báo lỗi khi không có dữ liệu đo, thay vì báo thành công | 🟡 Đang mở |
