@@ -22,7 +22,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> open</a> &nbsp;·&nbsp;
   <strong>34</strong> projects
 </p>
-<p align="center"><sub>Updated 27 Dec 2026</sub></p>
+<p align="center"><sub>Updated 28 Dec 2026</sub></p>
 
 ### Highlights
 
@@ -30,7 +30,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | :--- | :--- | :--- |
 | [Basalt #2660](https://github.com/jesdga95/basalt/pull/2660) | Stopped a background check from spinning the CPU | CPU **100% → 0.1%** |
 | [Basalt #2760](https://github.com/jesdga95/basalt/pull/2760) | Faster BF16/Q8 GPU kernels | **1.17–2.56×** faster |
-| [CTranslate2 #2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Fixed a crash when a batch job fails | **37/37** CI jobs pass |
+| [CTranslate2 #2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Fixed a crash when a batch job fails | **37** checks passed, 1 skipped |
 | [LongVT #28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) | Fixed CharXiv prompts | **234 → 1,000** of 1,000 match |
 | [LongVT #31](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) | Faster scene detection on CPU | **23.1 → 4.6 s** |
 | [CrossTL #5839](https://github.com/CrossGL/crosstl/pull/5839) | Blocked invalid shader code in 5 backends | **727** tests pass |
@@ -49,15 +49,15 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 |  | [#2660](https://github.com/jesdga95/basalt/pull/2660) | Stop the disconnect watcher from busy-looping · CPU **100% → 0.1%** | ✅ Merged |
 |  | [#2760](https://github.com/jesdga95/basalt/pull/2760) | Split wide BF16/Q8 kernels across 4 warps · **1.17–2.56×** faster | ✅ Merged |
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: decode quantized weights once for several tokens · **1.8–2.5%** less CPU time, same output | ✅ Merged |
-|  | [#4311](https://github.com/jesdga95/basalt/pull/4311) | Same speed-up for CPUs without VBMI · all CI checks pass | 🟡 Open |
-| [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Wait for running jobs before raising an error, so it can't crash · **37/37** CI jobs pass | ✅ Merged |
+|  | [#4311](https://github.com/jesdga95/basalt/pull/4311) | AVX-512 quantized rows without VBMI · parity and ISA checks pass; physical non-VBMI benchmark pending | 🟡 Open |
+| [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Wait for submitted batch jobs before propagating errors to prevent use-after-free · **37** checks passed, 1 skipped | ✅ Merged |
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Don't lose tool calls after broken JSON · **273** tests pass | 🟡 Open |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Don't switch on “thinking” mode because of user text · **173** tests pass | 🟡 Open |
 |  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Keep tool calls in the Ollama-style chat API · **65** tests pass | 🟡 Open |
 | [GPUStack](https://github.com/gpustack/gpustack) | [#7610](https://github.com/gpustack/gpustack/pull/7610) | Bill usage to the right org even after an API key is deleted · **10/10** CI pass | 🟡 Open |
-| [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Gateway half of GPUStack #7610: pass verified key info into usage reports | 🟡 Open |
-| [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Read API keys from a file so they don't leak through process args or env | 🟡 Open |
-| [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Upload LoRA metadata in one fused step · **0.91 → 0.21 ms** per step | 🟡 Open |
+| [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Relay verified key identity into usage reports · version guard fixed locally; CI awaiting maintainer approval | 🟡 Open |
+| [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Read API keys from a file instead of args or env; warn on open permissions · CI awaiting maintainer approval | 🟡 Open |
+| [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Upload LoRA metadata in one fused step · component latency **0.91 → 0.21 ms**; end-to-end offload benchmark pending | 🟡 Open |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Add bounds and memory-layout checks to the KV-cache shuffle | 🟡 Open |
 | [Core ML Tools](https://github.com/apple/coremltools) | [#2967](https://github.com/apple/coremltools/pull/2967) | Decompress vector LUTs without a large temp array · **5.0 → 2.0 ms**, memory **37 → 2.2 MiB** | 🟡 Open |
 | [Stream2LLM](https://github.com/rajveerb/stream2llm) | [#3](https://github.com/rajveerb/stream2llm/pull/3) | Make the benchmark fail when no data was logged instead of reporting success | 🟡 Open |

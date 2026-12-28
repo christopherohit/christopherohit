@@ -22,7 +22,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> đang mở</a> &nbsp;·&nbsp;
   <strong>34</strong> dự án
 </p>
-<p align="center"><sub>Cập nhật 27/12/2026</sub></p>
+<p align="center"><sub>Cập nhật 28/12/2026</sub></p>
 
 ### Nổi bật
 
@@ -30,7 +30,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 | :--- | :--- | :--- |
 | [Basalt #2660](https://github.com/jesdga95/basalt/pull/2660) | Sửa vòng kiểm tra chạy nền làm CPU luôn bận | CPU **100% → 0,1%** |
 | [Basalt #2760](https://github.com/jesdga95/basalt/pull/2760) | Kernel GPU BF16/Q8 nhanh hơn | nhanh hơn **1,17–2,56×** |
-| [CTranslate2 #2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Sửa lỗi crash khi một tác vụ trong lô bị lỗi | **37/37** CI đạt |
+| [CTranslate2 #2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Sửa lỗi crash khi một tác vụ trong lô bị lỗi | **37** kiểm tra đạt, 1 bỏ qua |
 | [LongVT #28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) | Sửa prompt CharXiv cho đúng bản chuẩn | khớp **234 → 1.000** / 1.000 |
 | [LongVT #31](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) | Tách cảnh trên CPU nhanh hơn | **23,1 → 4,6 s** |
 | [CrossTL #5839](https://github.com/CrossGL/crosstl/pull/5839) | Chặn mã shader không hợp lệ ở 5 backend | **727** test đạt |
@@ -49,15 +49,15 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 |  | [#2660](https://github.com/jesdga95/basalt/pull/2660) | Sửa vòng theo dõi ngắt kết nối chạy liên tục · CPU **100% → 0,1%** | ✅ Đã gộp |
 |  | [#2760](https://github.com/jesdga95/basalt/pull/2760) | Chia kernel BF16/Q8 cửa sổ rộng cho 4 warp · nhanh hơn **1,17–2,56×** | ✅ Đã gộp |
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: giải mã trọng số một lần cho nhiều token · giảm **1,8–2,5%** thời gian CPU, đầu ra không đổi | ✅ Đã gộp |
-|  | [#4311](https://github.com/jesdga95/basalt/pull/4311) | Tăng tốc tương tự cho CPU không có VBMI · CI đạt toàn bộ | 🟡 Đang mở |
-| [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Chờ các tác vụ đang chạy xong rồi mới báo lỗi, tránh crash · **37/37** CI đạt | ✅ Đã gộp |
+|  | [#4311](https://github.com/jesdga95/basalt/pull/4311) | Kernel AVX-512 lượng tử hóa không cần VBMI · kiểm tra tính đúng và tập lệnh đạt; chưa đo tốc độ trên CPU thực không có VBMI | 🟡 Đang mở |
+| [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Chờ tác vụ đã gửi chạy xong rồi mới báo lỗi, tránh truy cập bộ nhớ đã giải phóng · **37** kiểm tra đạt, 1 bỏ qua | ✅ Đã gộp |
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Không mất lời gọi công cụ khi gặp JSON lỗi · **273** test đạt | 🟡 Đang mở |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Không bật nhầm chế độ “thinking” vì nội dung người dùng · **173** test đạt | 🟡 Đang mở |
 |  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Giữ lời gọi công cụ trong API chat kiểu Ollama · **65** test đạt | 🟡 Đang mở |
 | [GPUStack](https://github.com/gpustack/gpustack) | [#7610](https://github.com/gpustack/gpustack/pull/7610) | Ghi đúng mức sử dụng cho tổ chức kể cả khi khóa API đã bị xóa · **10/10** CI đạt | 🟡 Đang mở |
-| [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Phần gateway của GPUStack #7610: đưa thông tin khóa đã xác thực vào báo cáo sử dụng | 🟡 Đang mở |
-| [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Đọc API key từ tệp để không bị lộ qua tham số hoặc biến môi trường | 🟡 Đang mở |
-| [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Gộp việc nạp metadata LoRA thành một bước · **0,91 → 0,21 ms** mỗi bước | 🟡 Đang mở |
+| [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Đưa thông tin khóa đã xác thực vào báo cáo sử dụng · đã sửa version guard, kiểm thử cục bộ đạt; CI chờ maintainer duyệt | 🟡 Đang mở |
+| [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Đọc API key từ tệp thay cho tham số hoặc biến môi trường; cảnh báo quyền tệp quá rộng · CI chờ maintainer duyệt | 🟡 Đang mở |
+| [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Gộp việc nạp metadata LoRA thành một bước · độ trễ thành phần **0,91 → 0,21 ms**; chưa đo toàn luồng CPU offload | 🟡 Đang mở |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Thêm kiểm tra biên và bố cục bộ nhớ cho bước xáo KV cache | 🟡 Đang mở |
 | [Core ML Tools](https://github.com/apple/coremltools) | [#2967](https://github.com/apple/coremltools/pull/2967) | Giải nén LUT không cần mảng tạm lớn · **5,0 → 2,0 ms**, bộ nhớ **37 → 2,2 MiB** | 🟡 Đang mở |
 | [Stream2LLM](https://github.com/rajveerb/stream2llm) | [#3](https://github.com/rajveerb/stream2llm/pull/3) | Benchmark báo lỗi khi không có dữ liệu đo, thay vì báo thành công | 🟡 Đang mở |

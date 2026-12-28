@@ -22,7 +22,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> offen</a> &nbsp;·&nbsp;
   <strong>34</strong> Projekte
 </p>
-<p align="center"><sub>Stand 27.12.2026</sub></p>
+<p align="center"><sub>Stand 28.12.2026</sub></p>
 
 ### Highlights
 
@@ -30,7 +30,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | :--- | :--- | :--- |
 | [Basalt #2660](https://github.com/jesdga95/basalt/pull/2660) | Hintergrundprüfung belastet die CPU nicht mehr | CPU **100 % → 0,1 %** |
 | [Basalt #2760](https://github.com/jesdga95/basalt/pull/2760) | Schnellere BF16/Q8-GPU-Kernel | **1,17–2,56×** schneller |
-| [CTranslate2 #2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Absturz bei fehlerhaftem Batch-Job behoben | **37/37** CI-Jobs grün |
+| [CTranslate2 #2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Absturz bei fehlerhaftem Batch-Job behoben | **37** Prüfungen bestanden, 1 übersprungen |
 | [LongVT #28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) | CharXiv-Prompts korrigiert | **234 → 1.000** von 1.000 Treffern |
 | [LongVT #31](https://github.com/EvolvingLMMs-Lab/LongVT/pull/31) | Schnellere Szenenerkennung auf der CPU | **23,1 → 4,6 s** |
 | [CrossTL #5839](https://github.com/CrossGL/crosstl/pull/5839) | Ungültigen Shader-Code in 5 Backends verhindert | **727** Tests grün |
@@ -49,15 +49,15 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 |  | [#2660](https://github.com/jesdga95/basalt/pull/2660) | Verbindungsüberwachung läuft nicht mehr in Dauerschleife · CPU **100 % → 0,1 %** | ✅ Übernommen |
 |  | [#2760](https://github.com/jesdga95/basalt/pull/2760) | Breite BF16/Q8-Kernel auf 4 Warps verteilt · **1,17–2,56×** schneller | ✅ Übernommen |
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: quantisierte Gewichte einmal für mehrere Token dekodieren · **1,8–2,5 %** weniger CPU-Zeit, gleiche Ausgabe | ✅ Übernommen |
-|  | [#4311](https://github.com/jesdga95/basalt/pull/4311) | Gleiche Beschleunigung für CPUs ohne VBMI · alle CI-Prüfungen grün | 🟡 Offen |
-| [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Laufende Jobs abwarten, bevor ein Fehler gemeldet wird – kein Absturz mehr · **37/37** CI-Jobs grün | ✅ Übernommen |
+|  | [#4311](https://github.com/jesdga95/basalt/pull/4311) | Quantisierte AVX-512-Zeilen ohne VBMI · Paritäts- und ISA-Tests bestanden; Benchmark auf echter Nicht-VBMI-Hardware ausstehend | 🟡 Offen |
+| [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Eingereichte Batch-Jobs vor der Fehlerweitergabe abwarten, um Zugriffe auf freigegebenen Speicher zu vermeiden · **37** Prüfungen bestanden, 1 übersprungen | ✅ Übernommen |
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Keine verlorenen Tool-Aufrufe bei kaputtem JSON · **273** Tests grün | 🟡 Offen |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Kein versehentlicher „Thinking“-Modus durch Nutzertext · **173** Tests grün | 🟡 Offen |
 |  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Tool-Aufrufe in der Ollama-kompatiblen Chat-API erhalten · **65** Tests grün | 🟡 Offen |
 | [GPUStack](https://github.com/gpustack/gpustack) | [#7610](https://github.com/gpustack/gpustack/pull/7610) | Nutzung auch nach Löschen eines API-Schlüssels richtig zuordnen · **10/10** CI grün | 🟡 Offen |
-| [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Gateway-Teil von GPUStack #7610: verifizierte Schlüsseldaten in Nutzungsberichte übernehmen | 🟡 Offen |
-| [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | API-Schlüssel aus einer Datei lesen, damit sie nicht in Argumenten oder Umgebung landen | 🟡 Offen |
-| [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | LoRA-Metadaten in einem Schritt hochladen · **0,91 → 0,21 ms** pro Schritt | 🟡 Offen |
+| [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Verifizierte Schlüsseldaten in Nutzungsberichte übernehmen · Versionsprüfung lokal korrigiert; CI wartet auf Maintainer-Freigabe | 🟡 Offen |
+| [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | API-Schlüssel aus Datei statt Argumenten oder Umgebung lesen; bei zu offenen Dateirechten warnen · CI wartet auf Maintainer-Freigabe | 🟡 Offen |
+| [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | LoRA-Metadaten in einem Schritt hochladen · Komponentenlatenz **0,91 → 0,21 ms**; End-to-End-Offload-Benchmark ausstehend | 🟡 Offen |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Grenz- und Layoutprüfungen für das KV-Cache-Umsortieren | 🟡 Offen |
 | [Core ML Tools](https://github.com/apple/coremltools) | [#2967](https://github.com/apple/coremltools/pull/2967) | Vektor-LUTs ohne großes Zwischenarray entpacken · **5,0 → 2,0 ms**, Speicher **37 → 2,2 MiB** | 🟡 Offen |
 | [Stream2LLM](https://github.com/rajveerb/stream2llm) | [#3](https://github.com/rajveerb/stream2llm/pull/3) | Benchmark schlägt fehl, wenn keine Messwerte vorliegen, statt Erfolg zu melden | 🟡 Offen |
