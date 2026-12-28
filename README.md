@@ -133,11 +133,11 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 <summary>Recently updated repositories</summary>
 
 <!-- RECENT_REPOS_START -->
-- [**Hybrid-3DGS**](https://github.com/christopherohit/Hybrid-3DGS) — Hybrid-3DGS: A Framework for High-Fidelity, Speech-Driven Talking Head Synthesis Free of Visual Artifacts
-- [**nerf_data_preprocessing**](https://github.com/christopherohit/nerf_data_preprocessing) (11★) — Audiovisual feature extraction, face tracking, and bundle adjustment preprocessing pipeline for NeRF.
-- [**kaggle-grandmaster-lab**](https://github.com/christopherohit/kaggle-grandmaster-lab) — Public Kaggle Grandmaster Lab mirror: 5 open datasets (Usability 10/10), reproducible builders, leakage audits & CPU/GPU benchmark notebooks.
-- [**KSE-2023**](https://github.com/christopherohit/KSE-2023) — Object detection implementation from scratch using a ResNet-101 backbone and region proposals in PyTorch and TensorFlow.
-- [**gittimeline**](https://github.com/christopherohit/gittimeline) — Watch any public GitHub repository perform its commit history live in your browser
+- [**zim-book-cover-ai**](https://github.com/christopherohit/zim-book-cover-ai) — ZIM Book Cover AI Publishing Pipeline — 4-layer deterministic compositor, anti-leakage sanitizer, QC gate & Studio GUI
+- [**artifact-frame-check**](https://github.com/christopherohit/artifact-frame-check) — Verify checkpoint sizes and SHA-256 digests offline and find the first mismatched frame between two video renders.
+- [**labfield**](https://github.com/christopherohit/labfield) — Offline Python tools for Vietnamese speech, synchronized audio and video clips, segmentation masks and aggregate zone-crossing counts.
+- [**contest-solution-atlas**](https://github.com/christopherohit/contest-solution-atlas) — Explore 301 C++ and Python contest submissions across 32 practice sets with a generated index and parallel syntax checks.
+- [**mask-pair-check**](https://github.com/christopherohit/mask-pair-check) — Check PNG image and mask pairs, preserve binary labels during resizing and measure Dice overlap before segmentation training.
 <!-- RECENT_REPOS_END -->
 
 </details>
