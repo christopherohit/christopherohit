@@ -17,12 +17,12 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ## What I’ve contributed
 
 <p align="center">
-  <strong>45</strong> pull requests &nbsp;·&nbsp;
+  <strong>48</strong> pull requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> open</a> &nbsp;·&nbsp;
-  <strong>34</strong> projects
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>31</strong> open</a> &nbsp;·&nbsp;
+  <strong>37</strong> projects
 </p>
-<p align="center"><sub>Updated 28 Dec 2026</sub></p>
+<p align="center"><sub>Updated 29 Dec 2026</sub></p>
 
 ### Highlights
 
@@ -67,7 +67,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 </details>
 
 <details>
-<summary><strong>Computer vision, video & 3D</strong> · 9 projects · 13 PRs · 7 merged</summary>
+<summary><strong>Computer vision, video & 3D</strong> · 10 projects · 14 PRs · 7 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
@@ -84,6 +84,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | [#232](https://github.com/Topdu/OpenOCR/pull/232) | Reuse already-checked polygons in evaluation · **85.5 → 27.0 ms**, same scores | 🟡 Open |
 | [SDST](https://github.com/davidpujol/SDST) | [#3](https://github.com/davidpujol/SDST/pull/3) | Compute overlaps only once · **2.6–2.8×** faster, same results | 🟡 Open |
 | [NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | [#2904](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2904) | Don't cache a sensor ID as a stream ID | 🟡 Open |
+| [gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) | [#13](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation/pull/13) | Fix duplicate-title lesson completion by index · author verified regression fixture; full upload not tested | 🟡 Open |
 
 </details>
 
@@ -102,7 +103,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 </details>
 
 <details>
-<summary><strong>Scientific computing & ML tools</strong> · 6 projects · 6 PRs · 1 merged</summary>
+<summary><strong>Scientific computing & ML tools</strong> · 7 projects · 7 PRs · 1 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
@@ -112,16 +113,18 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | [TSFEL](https://github.com/fraunhoferportugal/tsfel) | [#216](https://github.com/fraunhoferportugal/tsfel/pull/216) | Fix entropy for 1- and 2-sample windows | 🟡 Open |
 | [MO-Gymnasium](https://github.com/Farama-Foundation/MO-Gymnasium) | [#201](https://github.com/Farama-Foundation/MO-Gymnasium/pull/201) | Stop building a new array every step · steps **~11–13%** faster | 🟡 Open |
 | [Branches](https://github.com/Chaoukia/branches) | [#5](https://github.com/Chaoukia/branches/pull/5) | Respect the time limit even when logging is off | 🟡 Open |
+| [RAI](https://github.com/RobotecAI/rai) | [#913](https://github.com/RobotecAI/rai/pull/913) | Avoid false STOPPED matches in an agriculture demo · author reports 13/13 cases; ROS2 simulation not run; CI awaits approval | 🟡 Open |
 
 </details>
 
 <details>
-<summary><strong>Developer tooling</strong> · 2 projects · 2 PRs · 1 merged</summary>
+<summary><strong>Developer tooling</strong> · 3 projects · 3 PRs · 1 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
 | [CrossTL](https://github.com/CrossGL/crosstl) | [#5839](https://github.com/CrossGL/crosstl/pull/5839) | Reject invalid reserved-name calls in 5 shader backends · **727** tests pass | ✅ Merged |
 | [CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar) | [#5](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) | Add a Gitpod setup so the project opens in one click | 🟡 Open |
+| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Check documented CLI options as whole flags · author verified stubbed regression; full CLI not run; CI awaits approval | 🟡 Open |
 
 </details>
 

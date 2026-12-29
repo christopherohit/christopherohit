@@ -17,12 +17,12 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ## Meine Open-Source-Beiträge
 
 <p align="center">
-  <strong>45</strong> Pull Requests &nbsp;·&nbsp;
+  <strong>48</strong> Pull Requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> offen</a> &nbsp;·&nbsp;
-  <strong>34</strong> Projekte
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>31</strong> offen</a> &nbsp;·&nbsp;
+  <strong>37</strong> Projekte
 </p>
-<p align="center"><sub>Stand 28.12.2026</sub></p>
+<p align="center"><sub>Stand 29.12.2026</sub></p>
 
 ### Highlights
 
@@ -67,7 +67,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 </details>
 
 <details>
-<summary><strong>Computer Vision, Video und 3D</strong> · 9 Projekte · 13 PRs · 7 übernommen</summary>
+<summary><strong>Computer Vision, Video und 3D</strong> · 10 Projekte · 14 PRs · 7 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
@@ -84,6 +84,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | [#232](https://github.com/Topdu/OpenOCR/pull/232) | Geprüfte Polygone wiederverwenden · **85,5 → 27,0 ms**, gleiche Werte | 🟡 Offen |
 | [SDST](https://github.com/davidpujol/SDST) | [#3](https://github.com/davidpujol/SDST/pull/3) | Überlappungen nur einmal berechnen · **2,6–2,8×** schneller, gleiche Ergebnisse | 🟡 Offen |
 | [NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | [#2904](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2904) | Sensor-ID nicht mehr als Stream-ID zwischenspeichern | 🟡 Offen |
+| [gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) | [#13](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation/pull/13) | Abschluss gleichnamiger Lektionen per Index markieren · Regression laut Autor geprüft; kein vollständiger Upload-Test | 🟡 Offen |
 
 </details>
 
@@ -102,7 +103,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 </details>
 
 <details>
-<summary><strong>Wissenschaftliches Rechnen und ML-Werkzeuge</strong> · 6 Projekte · 6 PRs · 1 übernommen</summary>
+<summary><strong>Wissenschaftliches Rechnen und ML-Werkzeuge</strong> · 7 Projekte · 7 PRs · 1 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
@@ -112,16 +113,18 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | [TSFEL](https://github.com/fraunhoferportugal/tsfel) | [#216](https://github.com/fraunhoferportugal/tsfel/pull/216) | Entropie für Fenster mit 1 und 2 Werten korrigiert | 🟡 Offen |
 | [MO-Gymnasium](https://github.com/Farama-Foundation/MO-Gymnasium) | [#201](https://github.com/Farama-Foundation/MO-Gymnasium/pull/201) | Kein neues Array pro Schritt · Schritte **~11–13 %** schneller | 🟡 Offen |
 | [Branches](https://github.com/Chaoukia/branches) | [#5](https://github.com/Chaoukia/branches/pull/5) | Zeitlimit auch ohne Logging einhalten | 🟡 Offen |
+| [RAI](https://github.com/RobotecAI/rai) | [#913](https://github.com/RobotecAI/rai/pull/913) | Falsche STOPPED-Erkennung in der Landwirtschaftsdemo vermeiden · laut Autor 13/13 Fälle; keine ROS2-Simulation; CI wartet auf Freigabe | 🟡 Offen |
 
 </details>
 
 <details>
-<summary><strong>Entwicklungswerkzeuge</strong> · 2 Projekte · 2 PRs · 1 übernommen</summary>
+<summary><strong>Entwicklungswerkzeuge</strong> · 3 Projekte · 3 PRs · 1 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
 | [CrossTL](https://github.com/CrossGL/crosstl) | [#5839](https://github.com/CrossGL/crosstl/pull/5839) | Ungültige Aufrufe reservierter Namen in 5 Shader-Backends abweisen · **727** Tests grün | ✅ Übernommen |
 | [CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar) | [#5](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) | Gitpod-Konfiguration, damit das Projekt mit einem Klick startet | 🟡 Offen |
+| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Dokumentierte CLI-Optionen exakt abgleichen · Regression laut Autor mit Stub geprüft; kein vollständiger CLI-Test; CI wartet auf Freigabe | 🟡 Offen |
 
 </details>
 

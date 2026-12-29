@@ -17,12 +17,12 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ## Những đóng góp của tôi
 
 <p align="center">
-  <strong>45</strong> pull request &nbsp;·&nbsp;
+  <strong>48</strong> pull request &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> đã gộp</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> đang mở</a> &nbsp;·&nbsp;
-  <strong>34</strong> dự án
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>31</strong> đang mở</a> &nbsp;·&nbsp;
+  <strong>37</strong> dự án
 </p>
-<p align="center"><sub>Cập nhật 28/12/2026</sub></p>
+<p align="center"><sub>Cập nhật 29/12/2026</sub></p>
 
 ### Nổi bật
 
@@ -67,7 +67,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 </details>
 
 <details>
-<summary><strong>Thị giác máy tính, video và 3D</strong> · 9 dự án · 13 PR · 7 đã gộp</summary>
+<summary><strong>Thị giác máy tính, video và 3D</strong> · 10 dự án · 14 PR · 7 đã gộp</summary>
 
 | Dự án | PR | Nội dung | Trạng thái |
 | :--- | :--- | :--- | :--- |
@@ -84,6 +84,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | [#232](https://github.com/Topdu/OpenOCR/pull/232) | Tái dùng đa giác đã kiểm tra khi đánh giá · **85,5 → 27,0 ms**, điểm không đổi | 🟡 Đang mở |
 | [SDST](https://github.com/davidpujol/SDST) | [#3](https://github.com/davidpujol/SDST/pull/3) | Chỉ tính độ trùng một lần · nhanh hơn **2,6–2,8×**, kết quả không đổi | 🟡 Đang mở |
 | [NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | [#2904](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2904) | Không lưu nhầm mã cảm biến thành mã luồng | 🟡 Đang mở |
+| [gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) | [#13](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation/pull/13) | Sửa cập nhật bài học trùng tiêu đề theo chỉ số · tác giả kiểm tra ca hồi quy; chưa chạy tải video thực tế | 🟡 Đang mở |
 
 </details>
 
@@ -102,7 +103,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 </details>
 
 <details>
-<summary><strong>Tính toán khoa học và công cụ ML</strong> · 6 dự án · 6 PR · 1 đã gộp</summary>
+<summary><strong>Tính toán khoa học và công cụ ML</strong> · 7 dự án · 7 PR · 1 đã gộp</summary>
 
 | Dự án | PR | Nội dung | Trạng thái |
 | :--- | :--- | :--- | :--- |
@@ -112,16 +113,18 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 | [TSFEL](https://github.com/fraunhoferportugal/tsfel) | [#216](https://github.com/fraunhoferportugal/tsfel/pull/216) | Sửa entropy cho cửa sổ 1 và 2 mẫu | 🟡 Đang mở |
 | [MO-Gymnasium](https://github.com/Farama-Foundation/MO-Gymnasium) | [#201](https://github.com/Farama-Foundation/MO-Gymnasium/pull/201) | Không tạo mảng mới ở mỗi bước · mỗi bước nhanh hơn **~11–13%** | 🟡 Đang mở |
 | [Branches](https://github.com/Chaoukia/branches) | [#5](https://github.com/Chaoukia/branches/pull/5) | Vẫn dừng đúng giờ khi tắt log | 🟡 Đang mở |
+| [RAI](https://github.com/RobotecAI/rai) | [#913](https://github.com/RobotecAI/rai/pull/913) | Tránh nhận nhầm trạng thái STOPPED trong demo nông nghiệp · tác giả báo 13/13 ca; chưa chạy ROS2; CI chờ duyệt | 🟡 Đang mở |
 
 </details>
 
 <details>
-<summary><strong>Công cụ phát triển</strong> · 2 dự án · 2 PR · 1 đã gộp</summary>
+<summary><strong>Công cụ phát triển</strong> · 3 dự án · 3 PR · 1 đã gộp</summary>
 
 | Dự án | PR | Nội dung | Trạng thái |
 | :--- | :--- | :--- | :--- |
 | [CrossTL](https://github.com/CrossGL/crosstl) | [#5839](https://github.com/CrossGL/crosstl/pull/5839) | Chặn lời gọi tên dành riêng không hợp lệ ở 5 backend shader · **727** test đạt | ✅ Đã gộp |
 | [CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar) | [#5](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) | Thêm cấu hình Gitpod để mở dự án chỉ với một cú nhấp | 🟡 Đang mở |
+| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Kiểm tra cờ CLI trong tài liệu theo tên đầy đủ · tác giả kiểm tra hồi quy giả lập; chưa chạy CLI đầy đủ; CI chờ duyệt | 🟡 Đang mở |
 
 </details>
 
