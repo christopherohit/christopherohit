@@ -17,9 +17,9 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ## Những đóng góp của tôi
 
 <p align="center">
-  <strong>48</strong> pull request &nbsp;·&nbsp;
+  <strong>47</strong> pull request &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> đã gộp</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>31</strong> đang mở</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>30</strong> đang mở</a> &nbsp;·&nbsp;
   <strong>37</strong> dự án
 </p>
 <p align="center"><sub>Cập nhật 29/12/2026</sub></p>
@@ -41,7 +41,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ### Tất cả đóng góp
 
 <details>
-<summary><strong>Suy luận và phục vụ LLM</strong> · 11 dự án · 18 PR · 6 đã gộp</summary>
+<summary><strong>Suy luận và phục vụ LLM</strong> · 11 dự án · 17 PR · 6 đã gộp</summary>
 
 | Dự án | PR | Nội dung | Trạng thái |
 | :--- | :--- | :--- | :--- |
@@ -58,7 +58,6 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 | [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Đưa thông tin khóa đã xác thực vào báo cáo sử dụng · đã sửa version guard, kiểm thử cục bộ đạt; CI chờ maintainer duyệt | 🟡 Đang mở |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Đọc API key từ tệp thay cho tham số hoặc biến môi trường; cảnh báo quyền tệp quá rộng · CI chờ maintainer duyệt | 🟡 Đang mở |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Gộp việc nạp metadata LoRA thành một bước · **0,91 → 0,21 ms** mức thành phần; E2E offload 8K khớp block ngang nhau (`±0,5%`, chạy `15–30%` số step) | 🟡 Đang mở |
-|  | [#78512](https://github.com/vllm-project/vllm/pull/78512) | Dựng `LoRAKernelMeta` trên CPU, bỏ 6 lần sync CUDA ngoài chế độ graph capture · số liệu PR: khi rảnh nhanh hơn **1,04–2,67×**; ABBA trên RTX 5090 với LoRA đổi thường xuyên (không offload): thông lượng **+4,54%**, thời gian **−4,37%**, TTFT p50 **−16,06%**; đầu ra khớp 177/192, bằng lần lặp baseline, không khớp tuyệt đối. CI chờ maintainer duyệt | 🟡 Đang mở |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Thêm kiểm tra biên và bố cục bộ nhớ cho bước xáo KV cache | 🟡 Đang mở |
 | [Core ML Tools](https://github.com/apple/coremltools) | [#2967](https://github.com/apple/coremltools/pull/2967) | Giải nén LUT không cần mảng tạm lớn · **5,0 → 2,0 ms**, bộ nhớ **37 → 2,2 MiB** | 🟡 Đang mở |
 | [Stream2LLM](https://github.com/rajveerb/stream2llm) | [#3](https://github.com/rajveerb/stream2llm/pull/3) | Benchmark báo lỗi khi không có dữ liệu đo, thay vì báo thành công | 🟡 Đang mở |

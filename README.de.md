@@ -17,9 +17,9 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ## Meine Open-Source-Beiträge
 
 <p align="center">
-  <strong>48</strong> Pull Requests &nbsp;·&nbsp;
+  <strong>47</strong> Pull Requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>31</strong> offen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>30</strong> offen</a> &nbsp;·&nbsp;
   <strong>37</strong> Projekte
 </p>
 <p align="center"><sub>Stand 29.12.2026</sub></p>
@@ -41,7 +41,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ### Alle Beiträge
 
 <details>
-<summary><strong>LLM-Inferenz und Betrieb</strong> · 11 Projekte · 18 PRs · 6 übernommen</summary>
+<summary><strong>LLM-Inferenz und Betrieb</strong> · 11 Projekte · 17 PRs · 6 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
@@ -58,7 +58,6 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Verifizierte Schlüsseldaten in Nutzungsberichte übernehmen · Versionsprüfung lokal korrigiert; CI wartet auf Maintainer-Freigabe | 🟡 Offen |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | API-Schlüssel aus Datei statt Argumenten oder Umgebung lesen; bei zu offenen Dateirechten warnen · CI wartet auf Maintainer-Freigabe | 🟡 Offen |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | LoRA-Metadaten in einem Schritt hochladen · **0,91 → 0,21 ms** isoliert; 8K-Offload-E2E gleichauf (`±0,5 %`, `15–30 %` der Schritte) | 🟡 Offen |
-|  | [#78512](https://github.com/vllm-project/vllm/pull/78512) | `LoRAKernelMeta` auf der CPU bauen, 6 CUDA-Syncs außerhalb der Graph-Aufzeichnung vermeiden · im PR gemessen: **1,04–2,67×** im Leerlauf; RTX 5090, ABBA bei häufigem LoRA-Wechsel (ohne Offload): Durchsatz **+4,54 %**, Laufzeit **−4,37 %**, TTFT p50 **−16,06 %**; 177/192 Ausgaben stimmen überein, wie bei Baseline-Wiederholung, nicht exakt. CI wartet auf Maintainer-Freigabe | 🟡 Offen |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Grenz- und Layoutprüfungen für das KV-Cache-Umsortieren | 🟡 Offen |
 | [Core ML Tools](https://github.com/apple/coremltools) | [#2967](https://github.com/apple/coremltools/pull/2967) | Vektor-LUTs ohne großes Zwischenarray entpacken · **5,0 → 2,0 ms**, Speicher **37 → 2,2 MiB** | 🟡 Offen |
 | [Stream2LLM](https://github.com/rajveerb/stream2llm) | [#3](https://github.com/rajveerb/stream2llm/pull/3) | Benchmark schlägt fehl, wenn keine Messwerte vorliegen, statt Erfolg zu melden | 🟡 Offen |

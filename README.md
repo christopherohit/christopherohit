@@ -17,9 +17,9 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ## What I’ve contributed
 
 <p align="center">
-  <strong>48</strong> pull requests &nbsp;·&nbsp;
+  <strong>47</strong> pull requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>31</strong> open</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>30</strong> open</a> &nbsp;·&nbsp;
   <strong>37</strong> projects
 </p>
 <p align="center"><sub>Updated 29 Dec 2026</sub></p>
@@ -41,7 +41,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ### All contributions
 
 <details>
-<summary><strong>LLM inference & serving</strong> · 11 projects · 18 PRs · 6 merged</summary>
+<summary><strong>LLM inference & serving</strong> · 11 projects · 17 PRs · 6 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
@@ -58,7 +58,6 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Relay verified key identity into usage reports · version guard fixed locally; CI awaiting maintainer approval | 🟡 Open |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Read API keys from a file instead of args or env; warn on open permissions · CI awaiting maintainer approval | 🟡 Open |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Upload LoRA metadata in one fused step · **0.91 → 0.21 ms** component; matched 8K offload E2E flat (`±0.5%`, `15–30%` step trigger rate) | 🟡 Open |
-|  | [#78512](https://github.com/vllm-project/vllm/pull/78512) | Build `LoRAKernelMeta` on CPU to remove 6 CUDA syncs outside graph capture · reported idle **1.04–2.67×**; RTX 5090 high-churn ABBA (no offload): throughput **+4.54%**, wall **−4.37%**, TTFT p50 **−16.06%**; outputs matched 177/192, same as baseline repeat, not exact. CI awaiting maintainer approval | 🟡 Open |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Add bounds and memory-layout checks to the KV-cache shuffle | 🟡 Open |
 | [Core ML Tools](https://github.com/apple/coremltools) | [#2967](https://github.com/apple/coremltools/pull/2967) | Decompress vector LUTs without a large temp array · **5.0 → 2.0 ms**, memory **37 → 2.2 MiB** | 🟡 Open |
 | [Stream2LLM](https://github.com/rajveerb/stream2llm) | [#3](https://github.com/rajveerb/stream2llm/pull/3) | Make the benchmark fail when no data was logged instead of reporting success | 🟡 Open |
