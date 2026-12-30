@@ -135,11 +135,11 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 <summary>Recently updated repositories</summary>
 
 <!-- RECENT_REPOS_START -->
-- [**zim-book-cover-ai**](https://github.com/christopherohit/zim-book-cover-ai) — ZIM Book Cover AI Publishing Pipeline — 4-layer deterministic compositor, anti-leakage sanitizer, QC gate & Studio GUI
 - [**artifact-frame-check**](https://github.com/christopherohit/artifact-frame-check) — Verify checkpoint sizes and SHA-256 digests offline and find the first mismatched frame between two video renders.
 - [**labfield**](https://github.com/christopherohit/labfield) — Offline Python tools for Vietnamese speech, synchronized audio and video clips, segmentation masks and aggregate zone-crossing counts.
 - [**contest-solution-atlas**](https://github.com/christopherohit/contest-solution-atlas) — Explore 301 C++ and Python contest submissions across 32 practice sets with a generated index and parallel syntax checks.
 - [**mask-pair-check**](https://github.com/christopherohit/mask-pair-check) — Check PNG image and mask pairs, preserve binary labels during resizing and measure Dice overlap before segmentation training.
+- [**speech-corpus-ledger**](https://github.com/christopherohit/speech-corpus-ledger) — Build speech training manifests from Common Voice TSV files and audit clip duration, duplicates and votes per speaker.
 <!-- RECENT_REPOS_END -->
 
 </details>
