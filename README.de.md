@@ -17,12 +17,12 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ## Meine Open-Source-Beiträge
 
 <p align="center">
-  <strong>47</strong> Pull Requests &nbsp;·&nbsp;
+  <strong>45</strong> Pull Requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>30</strong> offen</a> &nbsp;·&nbsp;
-  <strong>37</strong> Projekte
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> offen</a> &nbsp;·&nbsp;
+  <strong>35</strong> Projekte
 </p>
-<p align="center"><sub>Stand 29.12.2026</sub></p>
+<p align="center"><sub>Stand 31.12.2026</sub></p>
 
 ### Highlights
 
@@ -41,7 +41,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ### Alle Beiträge
 
 <details>
-<summary><strong>LLM-Inferenz und Betrieb</strong> · 11 Projekte · 17 PRs · 6 übernommen</summary>
+<summary><strong>LLM-Inferenz und Betrieb</strong> · 9 Projekte · 15 PRs · 6 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
@@ -54,8 +54,6 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Keine verlorenen Tool-Aufrufe bei kaputtem JSON · **273** Tests grün | 🟡 Offen |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Kein versehentlicher „Thinking“-Modus durch Nutzertext · **173** Tests grün | 🟡 Offen |
 |  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Tool-Aufrufe in der Ollama-kompatiblen Chat-API erhalten · **65** Tests grün | 🟡 Offen |
-| [GPUStack](https://github.com/gpustack/gpustack) | [#7610](https://github.com/gpustack/gpustack/pull/7610) | Nutzung auch nach Löschen eines API-Schlüssels richtig zuordnen · **10/10** CI grün | 🟡 Offen |
-| [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Verifizierte Schlüsseldaten in Nutzungsberichte übernehmen · Versionsprüfung lokal korrigiert; CI wartet auf Maintainer-Freigabe | 🟡 Offen |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | API-Schlüssel aus Datei statt Argumenten oder Umgebung lesen; bei zu offenen Dateirechten warnen · CI wartet auf Maintainer-Freigabe | 🟡 Offen |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | LoRA-Metadaten in einem Schritt hochladen · **0,91 → 0,21 ms** isoliert; 8K-Offload-E2E gleichauf (`±0,5 %`, `15–30 %` der Schritte) | 🟡 Offen |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Grenz- und Layoutprüfungen für das KV-Cache-Umsortieren | 🟡 Offen |
