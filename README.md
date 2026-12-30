@@ -17,12 +17,12 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ## What I’ve contributed
 
 <p align="center">
-  <strong>47</strong> pull requests &nbsp;·&nbsp;
+  <strong>45</strong> pull requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>30</strong> open</a> &nbsp;·&nbsp;
-  <strong>37</strong> projects
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> open</a> &nbsp;·&nbsp;
+  <strong>35</strong> projects
 </p>
-<p align="center"><sub>Updated 29 Dec 2026</sub></p>
+<p align="center"><sub>Updated 31 Dec 2026</sub></p>
 
 ### Highlights
 
@@ -41,7 +41,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ### All contributions
 
 <details>
-<summary><strong>LLM inference & serving</strong> · 11 projects · 17 PRs · 6 merged</summary>
+<summary><strong>LLM inference & serving</strong> · 9 projects · 15 PRs · 6 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
@@ -54,8 +54,6 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Don't lose tool calls after broken JSON · **273** tests pass | 🟡 Open |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Don't switch on “thinking” mode because of user text · **173** tests pass | 🟡 Open |
 |  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Keep tool calls in the Ollama-style chat API · **65** tests pass | 🟡 Open |
-| [GPUStack](https://github.com/gpustack/gpustack) | [#7610](https://github.com/gpustack/gpustack/pull/7610) | Bill usage to the right org even after an API key is deleted · **10/10** CI pass | 🟡 Open |
-| [GPUStack Higress Plugin](https://github.com/gpustack/gpustack-higress-plugin) | [#104](https://github.com/gpustack/gpustack-higress-plugin/pull/104) | Relay verified key identity into usage reports · version guard fixed locally; CI awaiting maintainer approval | 🟡 Open |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Read API keys from a file instead of args or env; warn on open permissions · CI awaiting maintainer approval | 🟡 Open |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Upload LoRA metadata in one fused step · **0.91 → 0.21 ms** component; matched 8K offload E2E flat (`±0.5%`, `15–30%` step trigger rate) | 🟡 Open |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Add bounds and memory-layout checks to the KV-cache shuffle | 🟡 Open |
