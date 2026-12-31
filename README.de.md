@@ -18,8 +18,8 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 
 <p align="center">
   <strong>45</strong> Pull Requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> offen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> übernommen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> offen</a> &nbsp;·&nbsp;
   <strong>35</strong> Projekte
 </p>
 <p align="center"><sub>Stand 31.12.2026</sub></p>
@@ -115,13 +115,13 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 </details>
 
 <details>
-<summary><strong>Entwicklungswerkzeuge</strong> · 3 Projekte · 3 PRs · 1 übernommen</summary>
+<summary><strong>Entwicklungswerkzeuge</strong> · 3 Projekte · 3 PRs · 2 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
 | [CrossTL](https://github.com/CrossGL/crosstl) | [#5839](https://github.com/CrossGL/crosstl/pull/5839) | Ungültige Aufrufe reservierter Namen in 5 Shader-Backends abweisen · **727** Tests grün | ✅ Übernommen |
 | [CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar) | [#5](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) | Gitpod-Konfiguration, damit das Projekt mit einem Klick startet | 🟡 Offen |
-| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Dokumentierte CLI-Optionen exakt abgleichen · Regression laut Autor mit Stub geprüft; kein vollständiger CLI-Test; CI erfolgreich | 🟡 Offen |
+| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Dokumentierte CLI-Optionen exakt abgleichen · Regression laut Autor mit Stub geprüft; kein vollständiger CLI-Test; CI erfolgreich | ✅ Übernommen |
 
 </details>
 
