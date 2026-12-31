@@ -18,8 +18,8 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 
 <p align="center">
   <strong>45</strong> pull requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> open</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> merged</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> open</a> &nbsp;·&nbsp;
   <strong>35</strong> projects
 </p>
 <p align="center"><sub>Updated 31 Dec 2026</sub></p>
@@ -115,13 +115,13 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 </details>
 
 <details>
-<summary><strong>Developer tooling</strong> · 3 projects · 3 PRs · 1 merged</summary>
+<summary><strong>Developer tooling</strong> · 3 projects · 3 PRs · 2 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
 | [CrossTL](https://github.com/CrossGL/crosstl) | [#5839](https://github.com/CrossGL/crosstl/pull/5839) | Reject invalid reserved-name calls in 5 shader backends · **727** tests pass | ✅ Merged |
 | [CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar) | [#5](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) | Add a Gitpod setup so the project opens in one click | 🟡 Open |
-| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Check documented CLI options as whole flags · author verified stubbed regression; full CLI not run; CI passed | 🟡 Open |
+| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Check documented CLI options as whole flags · author verified stubbed regression; full CLI not run; CI passed | ✅ Merged |
 
 </details>
 
