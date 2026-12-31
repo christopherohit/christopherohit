@@ -18,8 +18,8 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 
 <p align="center">
   <strong>45</strong> pull request &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>17</strong> đã gộp</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> đang mở</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> đã gộp</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> đang mở</a> &nbsp;·&nbsp;
   <strong>35</strong> dự án
 </p>
 <p align="center"><sub>Cập nhật 31/12/2026</sub></p>
@@ -115,13 +115,13 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 </details>
 
 <details>
-<summary><strong>Công cụ phát triển</strong> · 3 dự án · 3 PR · 1 đã gộp</summary>
+<summary><strong>Công cụ phát triển</strong> · 3 dự án · 3 PR · 2 đã gộp</summary>
 
 | Dự án | PR | Nội dung | Trạng thái |
 | :--- | :--- | :--- | :--- |
 | [CrossTL](https://github.com/CrossGL/crosstl) | [#5839](https://github.com/CrossGL/crosstl/pull/5839) | Chặn lời gọi tên dành riêng không hợp lệ ở 5 backend shader · **727** test đạt | ✅ Đã gộp |
 | [CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar) | [#5](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) | Thêm cấu hình Gitpod để mở dự án chỉ với một cú nhấp | 🟡 Đang mở |
-| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Kiểm tra cờ CLI trong tài liệu theo tên đầy đủ · tác giả kiểm tra hồi quy giả lập; chưa chạy CLI đầy đủ; CI đã đạt | 🟡 Đang mở |
+| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Kiểm tra cờ CLI trong tài liệu theo tên đầy đủ · tác giả kiểm tra hồi quy giả lập; chưa chạy CLI đầy đủ; CI đã đạt | ✅ Đã gộp |
 
 </details>
 
