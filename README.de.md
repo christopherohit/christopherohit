@@ -121,7 +121,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | :--- | :--- | :--- | :--- |
 | [CrossTL](https://github.com/CrossGL/crosstl) | [#5839](https://github.com/CrossGL/crosstl/pull/5839) | Ungültige Aufrufe reservierter Namen in 5 Shader-Backends abweisen · **727** Tests grün | ✅ Übernommen |
 | [CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar) | [#5](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) | Gitpod-Konfiguration, damit das Projekt mit einem Klick startet | 🟡 Offen |
-| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Dokumentierte CLI-Optionen exakt abgleichen · Regression laut Autor mit Stub geprüft; kein vollständiger CLI-Test; CI eingereiht; Ergebnis ausstehend | 🟡 Offen |
+| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Dokumentierte CLI-Optionen exakt abgleichen · Regression laut Autor mit Stub geprüft; kein vollständiger CLI-Test; CI erfolgreich | 🟡 Offen |
 
 </details>
 
