@@ -121,7 +121,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | :--- | :--- | :--- | :--- |
 | [CrossTL](https://github.com/CrossGL/crosstl) | [#5839](https://github.com/CrossGL/crosstl/pull/5839) | Reject invalid reserved-name calls in 5 shader backends · **727** tests pass | ✅ Merged |
 | [CS50 Rails Seminar](https://github.com/lhofer/CS50_Rails_Seminar) | [#5](https://github.com/lhofer/CS50_Rails_Seminar/pull/5) | Add a Gitpod setup so the project opens in one click | 🟡 Open |
-| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Check documented CLI options as whole flags · author verified stubbed regression; full CLI not run; CI queued; result pending | 🟡 Open |
+| [localdive](https://github.com/EschatiaLabs/localdive) | [#507](https://github.com/EschatiaLabs/localdive/pull/507) | Check documented CLI options as whole flags · author verified stubbed regression; full CLI not run; CI passed | 🟡 Open |
 
 </details>
 
