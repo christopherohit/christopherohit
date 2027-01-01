@@ -17,12 +17,12 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ## What I’ve contributed
 
 <p align="center">
-  <strong>45</strong> pull requests &nbsp;·&nbsp;
+  <strong>46</strong> pull requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> open</a> &nbsp;·&nbsp;
-  <strong>35</strong> projects
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> open</a> &nbsp;·&nbsp;
+  <strong>36</strong> projects
 </p>
-<p align="center"><sub>Updated 31 Dec 2026</sub></p>
+<p align="center"><sub>Updated 2 Jan 2027</sub></p>
 
 ### Highlights
 
@@ -64,10 +64,11 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 </details>
 
 <details>
-<summary><strong>Computer vision, video & 3D</strong> · 10 projects · 14 PRs · 7 merged</summary>
+<summary><strong>Computer vision, video & 3D</strong> · 11 projects · 15 PRs · 7 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
+| [ai-avatar-system](https://github.com/PunithVT/ai-avatar-system) | [#42](https://github.com/PunithVT/ai-avatar-system/pull/42) | Report avatar-list HTTP/auth and response-format errors instead of crashing · author tested 7 stubbed cases; CI awaiting maintainer approval | 🟡 Open |
 | [LongVT](https://github.com/EvolvingLMMs-Lab/LongVT) | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) | Use the right field for CharXiv prompts · matches **234 → 1,000** of 1,000 | ✅ Merged |
 |  | [#29](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) | Keep subtitles for .MP4 and .mkv videos | ✅ Merged |
 |  | [#30](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) | Attach scene timestamps to the right video · correct **5/24 → 24/24** | ✅ Merged |
