@@ -17,12 +17,12 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ## Meine Open-Source-Beiträge
 
 <p align="center">
-  <strong>45</strong> Pull Requests &nbsp;·&nbsp;
+  <strong>46</strong> Pull Requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> offen</a> &nbsp;·&nbsp;
-  <strong>35</strong> Projekte
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> offen</a> &nbsp;·&nbsp;
+  <strong>36</strong> Projekte
 </p>
-<p align="center"><sub>Stand 31.12.2026</sub></p>
+<p align="center"><sub>Stand 02.01.2027</sub></p>
 
 ### Highlights
 
@@ -64,10 +64,11 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 </details>
 
 <details>
-<summary><strong>Computer Vision, Video und 3D</strong> · 10 Projekte · 14 PRs · 7 übernommen</summary>
+<summary><strong>Computer Vision, Video und 3D</strong> · 11 Projekte · 15 PRs · 7 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
+| [ai-avatar-system](https://github.com/PunithVT/ai-avatar-system) | [#42](https://github.com/PunithVT/ai-avatar-system/pull/42) | HTTP-, Anmelde- und Antwortformatfehler beim Abrufen der Avatare melden statt abzustürzen · Autor prüfte 7 Stub-Fälle; CI wartet auf Maintainer-Freigabe | 🟡 Offen |
 | [LongVT](https://github.com/EvolvingLMMs-Lab/LongVT) | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) | Richtiges Feld für CharXiv-Prompts · Treffer **234 → 1.000** von 1.000 | ✅ Übernommen |
 |  | [#29](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) | Untertitel für .MP4- und .mkv-Videos erhalten | ✅ Übernommen |
 |  | [#30](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) | Szenenzeiten dem richtigen Video zuordnen · korrekt **5/24 → 24/24** | ✅ Übernommen |
