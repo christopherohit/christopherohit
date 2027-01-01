@@ -17,12 +17,12 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ## Những đóng góp của tôi
 
 <p align="center">
-  <strong>45</strong> pull request &nbsp;·&nbsp;
+  <strong>46</strong> pull request &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> đã gộp</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> đang mở</a> &nbsp;·&nbsp;
-  <strong>35</strong> dự án
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> đang mở</a> &nbsp;·&nbsp;
+  <strong>36</strong> dự án
 </p>
-<p align="center"><sub>Cập nhật 31/12/2026</sub></p>
+<p align="center"><sub>Cập nhật 02/01/2027</sub></p>
 
 ### Nổi bật
 
@@ -64,10 +64,11 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 </details>
 
 <details>
-<summary><strong>Thị giác máy tính, video và 3D</strong> · 10 dự án · 14 PR · 7 đã gộp</summary>
+<summary><strong>Thị giác máy tính, video và 3D</strong> · 11 dự án · 15 PR · 7 đã gộp</summary>
 
 | Dự án | PR | Nội dung | Trạng thái |
 | :--- | :--- | :--- | :--- |
+| [ai-avatar-system](https://github.com/PunithVT/ai-avatar-system) | [#42](https://github.com/PunithVT/ai-avatar-system/pull/42) | Báo rõ lỗi HTTP, xác thực và định dạng phản hồi khi lấy danh sách avatar thay vì crash · tác giả kiểm tra 7 trường hợp giả lập; CI chờ maintainer duyệt | 🟡 Đang mở |
 | [LongVT](https://github.com/EvolvingLMMs-Lab/LongVT) | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) | Dùng đúng trường dữ liệu cho prompt CharXiv · khớp **234 → 1.000** / 1.000 | ✅ Đã gộp |
 |  | [#29](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) | Giữ phụ đề cho video .MP4 và .mkv | ✅ Đã gộp |
 |  | [#30](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) | Gắn mốc cảnh vào đúng video · đúng **5/24 → 24/24** | ✅ Đã gộp |
