@@ -17,9 +17,9 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ## What I’ve contributed
 
 <p align="center">
-  <strong>46</strong> pull requests &nbsp;·&nbsp;
+  <strong>47</strong> pull requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>19</strong> merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> open</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> open</a> &nbsp;·&nbsp;
   <strong>36</strong> projects
 </p>
 <p align="center"><sub>Updated 2 Jan 2027</sub></p>
@@ -51,9 +51,9 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: decode quantized weights once for several tokens · **1.8–2.5%** less CPU time, same output | ✅ Merged |
 |  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Allow prompt-lookup adoption for seeded or known undrawn drafts, retain sampling-bias guard · maintainer RTX 5090 seeded Mistral-5 ABBA: text **256.3 → 490.3 tok/s**, tool **252.8 → 304.7 tok/s**, matching replies; Windows independent check: copy text **512 → 863 tok/s**, tool **543 → 680**, new-test throughput within run variation; CI passed | ✅ Merged |
 | [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Wait for submitted batch jobs before propagating errors to prevent use-after-free · **37** checks passed, 1 skipped | ✅ Merged |
-| [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Don't lose tool calls after broken JSON · **273** tests pass | 🟡 Open |
-|  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Don't switch on “thinking” mode because of user text · **173** tests pass | 🟡 Open |
-|  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Keep tool calls in the Ollama-style chat API · **65** tests pass | 🟡 Open |
+| [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Don't lose tool calls after broken JSON · **273** tests pass; DCO trailer added, CI approval pending | 🟡 Open |
+|  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Don't switch on “thinking” mode because of user text · **173** tests pass; DCO trailer added, CI approval pending | 🟡 Open |
+|  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Keep tool calls in the Ollama-style chat API · **65** tests pass; DCO trailer added, CI approval pending | 🟡 Open |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Read API keys from a file instead of args or env; warn on open permissions · CI awaiting maintainer approval | 🟡 Open |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Upload LoRA metadata in one fused step · **0.91 → 0.21 ms** component; matched 8K offload E2E flat (`±0.5%`, `15–30%` step trigger rate) | 🟡 Open |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Add bounds and memory-layout checks to the KV-cache shuffle | 🟡 Open |
@@ -64,7 +64,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 </details>
 
 <details>
-<summary><strong>Computer vision, video & 3D</strong> · 11 projects · 15 PRs · 7 merged</summary>
+<summary><strong>Computer vision, video & 3D</strong> · 11 projects · 16 PRs · 7 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
@@ -82,6 +82,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | [#232](https://github.com/Topdu/OpenOCR/pull/232) | Reuse already-checked polygons in evaluation · **85.5 → 27.0 ms**, same scores | 🟡 Open |
 | [SDST](https://github.com/davidpujol/SDST) | [#3](https://github.com/davidpujol/SDST/pull/3) | Compute overlaps only once · **2.6–2.8×** faster, same results | 🟡 Open |
 | [NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | [#2904](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2904) | Don't cache a sensor ID as a stream ID | 🟡 Open |
+|  | [#2912](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2912) | Respect KAFKA_ENABLED=false for message/error buses; Redis unchanged · author 9/9 extracted cases pass, full suite pending; docs review, CI approval pending | 🟡 Open |
 | [gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) | [#13](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation/pull/13) | Fix duplicate-title lesson completion by index · author verified regression fixture; full upload not tested | 🟡 Open |
 
 </details>
