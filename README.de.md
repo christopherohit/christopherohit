@@ -18,8 +18,8 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 
 <p align="center">
   <strong>46</strong> Pull Requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> offen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>19</strong> übernommen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> offen</a> &nbsp;·&nbsp;
   <strong>36</strong> Projekte
 </p>
 <p align="center"><sub>Stand 02.01.2027</sub></p>
@@ -49,7 +49,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 |  | [#2660](https://github.com/jesdga95/basalt/pull/2660) | Verbindungsüberwachung läuft nicht mehr in Dauerschleife · CPU **100 % → 0,1 %** | ✅ Übernommen |
 |  | [#2760](https://github.com/jesdga95/basalt/pull/2760) | Breite BF16/Q8-Kernel auf 4 Warps verteilt · **1,17–2,56×** schneller | ✅ Übernommen |
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: quantisierte Gewichte einmal für mehrere Token dekodieren · **1,8–2,5 %** weniger CPU-Zeit, gleiche Ausgabe | ✅ Übernommen |
-|  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Prompt-Lookup bei Seed oder nachweislich nicht gezogenen Drafts zulassen, Schutz vor Stichprobenverzerrung beibehalten · CPU-Unit-Tests laut Autor bestanden; E2E ausstehend, CI läuft | 🟡 Offen |
+|  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Prompt-Lookup bei Seed oder nachweislich nicht gezogenen Drafts zulassen, Schutz vor Stichprobenverzerrung beibehalten · Maintainer-ABBA mit gesetztem Seed, Mistral-5 und RTX 5090: Text **256,3 → 490,3 tok/s**, Tools **252,8 → 304,7 tok/s**, identische Antworten; CI grün | ✅ Übernommen |
 | [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Eingereichte Batch-Jobs vor der Fehlerweitergabe abwarten, um Zugriffe auf freigegebenen Speicher zu vermeiden · **37** Prüfungen bestanden, 1 übersprungen | ✅ Übernommen |
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Keine verlorenen Tool-Aufrufe bei kaputtem JSON · **273** Tests grün | 🟡 Offen |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Kein versehentlicher „Thinking“-Modus durch Nutzertext · **173** Tests grün | 🟡 Offen |
