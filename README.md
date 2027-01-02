@@ -17,10 +17,10 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ## What I’ve contributed
 
 <p align="center">
-  <strong>47</strong> pull requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>19</strong> merged</a> &nbsp;·&nbsp;
+  <strong>48</strong> pull requests &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>20</strong> merged</a> &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> open</a> &nbsp;·&nbsp;
-  <strong>36</strong> projects
+  <strong>37</strong> projects
 </p>
 <p align="center"><sub>Updated 2 Jan 2027</sub></p>
 
@@ -41,7 +41,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 ### All contributions
 
 <details>
-<summary><strong>LLM inference & serving</strong> · 9 projects · 15 PRs · 6 merged</summary>
+<summary><strong>LLM inference & serving</strong> · 10 projects · 16 PRs · 6 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
@@ -54,6 +54,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Don't lose tool calls after broken JSON · **273** tests pass; DCO trailer added, CI approval pending | 🟡 Open |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Don't switch on “thinking” mode because of user text · **173** tests pass; DCO trailer added, CI approval pending | 🟡 Open |
 |  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Keep tool calls in the Ollama-style chat API · **65** tests pass; DCO trailer added, CI approval pending | 🟡 Open |
+| [Ray](https://github.com/ray-project/ray) | [#69701](https://github.com/ray-project/ray/pull/69701) | Prefer recent prefix-cache replicas after load spikes · author 51 non-actor tests; standalone 4-replica simulation after burst **2.1 → 1.0 replicas/doc**, Ray actor tests pending | 🟡 Open |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Read API keys from a file instead of args or env; warn on open permissions · CI awaiting maintainer approval | 🟡 Open |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Upload LoRA metadata in one fused step · **0.91 → 0.21 ms** component; matched 8K offload E2E flat (`±0.5%`, `15–30%` step trigger rate) | 🟡 Open |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Add bounds and memory-layout checks to the KV-cache shuffle | 🟡 Open |
@@ -64,11 +65,11 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 </details>
 
 <details>
-<summary><strong>Computer vision, video & 3D</strong> · 11 projects · 16 PRs · 7 merged</summary>
+<summary><strong>Computer vision, video & 3D</strong> · 11 projects · 16 PRs · 8 merged</summary>
 
 | Project | PR | What it does | Status |
 | :--- | :--- | :--- | :--- |
-| [ai-avatar-system](https://github.com/PunithVT/ai-avatar-system) | [#42](https://github.com/PunithVT/ai-avatar-system/pull/42) | Report avatar-list HTTP/auth and response-format errors instead of crashing · author tested 7 stubbed cases; CI awaiting maintainer approval | 🟡 Open |
+| [ai-avatar-system](https://github.com/PunithVT/ai-avatar-system) | [#42](https://github.com/PunithVT/ai-avatar-system/pull/42) | Report avatar-list HTTP/auth and response-format errors instead of crashing · author tested 7 stubbed cases; final CI passed | ✅ Merged |
 | [LongVT](https://github.com/EvolvingLMMs-Lab/LongVT) | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) | Use the right field for CharXiv prompts · matches **234 → 1,000** of 1,000 | ✅ Merged |
 |  | [#29](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) | Keep subtitles for .MP4 and .mkv videos | ✅ Merged |
 |  | [#30](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) | Attach scene timestamps to the right video · correct **5/24 → 24/24** | ✅ Merged |
@@ -82,7 +83,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | [#232](https://github.com/Topdu/OpenOCR/pull/232) | Reuse already-checked polygons in evaluation · **85.5 → 27.0 ms**, same scores | 🟡 Open |
 | [SDST](https://github.com/davidpujol/SDST) | [#3](https://github.com/davidpujol/SDST/pull/3) | Compute overlaps only once · **2.6–2.8×** faster, same results | 🟡 Open |
 | [NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | [#2904](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2904) | Don't cache a sensor ID as a stream ID | 🟡 Open |
-|  | [#2912](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2912) | Respect KAFKA_ENABLED=false for message/error buses; Redis unchanged · author 9/9 extracted cases pass, full suite pending; docs review, CI approval pending | 🟡 Open |
+|  | [#2912](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2912) | Respect KAFKA_ENABLED=false for message/error buses; Redis unchanged · author 9/9 extracted cases pass, full suite pending; Compose/docs revised, CI approval pending | 🟡 Open |
 | [gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) | [#13](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation/pull/13) | Fix duplicate-title lesson completion by index · author verified regression fixture; full upload not tested | 🟡 Open |
 
 </details>
