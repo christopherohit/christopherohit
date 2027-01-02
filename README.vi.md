@@ -18,8 +18,8 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 
 <p align="center">
   <strong>46</strong> pull request &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> đã gộp</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> đang mở</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>19</strong> đã gộp</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> đang mở</a> &nbsp;·&nbsp;
   <strong>36</strong> dự án
 </p>
 <p align="center"><sub>Cập nhật 02/01/2027</sub></p>
@@ -49,7 +49,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 |  | [#2660](https://github.com/jesdga95/basalt/pull/2660) | Sửa vòng theo dõi ngắt kết nối chạy liên tục · CPU **100% → 0,1%** | ✅ Đã gộp |
 |  | [#2760](https://github.com/jesdga95/basalt/pull/2760) | Chia kernel BF16/Q8 cửa sổ rộng cho 4 warp · nhanh hơn **1,17–2,56×** | ✅ Đã gộp |
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: giải mã trọng số một lần cho nhiều token · giảm **1,8–2,5%** thời gian CPU, đầu ra không đổi | ✅ Đã gộp |
-|  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Cho phép dùng prompt-lookup khi draft có seed hoặc xác nhận không lấy mẫu, vẫn giữ cơ chế tránh sai lệch phân phối · tác giả chạy test CPU đạt; E2E chưa đo, CI đang chạy | 🟡 Đang mở |
+|  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Cho phép dùng prompt-lookup với draft có seed hoặc xác nhận không lấy mẫu, giữ cơ chế tránh sai lệch · maintainer đo ABBA Mistral-5 có seed trên RTX 5090: văn bản **256,3 → 490,3 tok/s**, công cụ **252,8 → 304,7 tok/s**, phản hồi khớp; CI đạt | ✅ Đã gộp |
 | [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Chờ tác vụ đã gửi chạy xong rồi mới báo lỗi, tránh truy cập bộ nhớ đã giải phóng · **37** kiểm tra đạt, 1 bỏ qua | ✅ Đã gộp |
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Không mất lời gọi công cụ khi gặp JSON lỗi · **273** test đạt | 🟡 Đang mở |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Không bật nhầm chế độ “thinking” vì nội dung người dùng · **173** test đạt | 🟡 Đang mở |
