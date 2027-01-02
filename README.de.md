@@ -17,10 +17,10 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ## Meine Open-Source-Beiträge
 
 <p align="center">
-  <strong>47</strong> Pull Requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>19</strong> übernommen</a> &nbsp;·&nbsp;
+  <strong>48</strong> Pull Requests &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>20</strong> übernommen</a> &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> offen</a> &nbsp;·&nbsp;
-  <strong>36</strong> Projekte
+  <strong>37</strong> Projekte
 </p>
 <p align="center"><sub>Stand 02.01.2027</sub></p>
 
@@ -41,7 +41,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ### Alle Beiträge
 
 <details>
-<summary><strong>LLM-Inferenz und Betrieb</strong> · 9 Projekte · 15 PRs · 6 übernommen</summary>
+<summary><strong>LLM-Inferenz und Betrieb</strong> · 10 Projekte · 16 PRs · 6 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
@@ -54,6 +54,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Keine verlorenen Tool-Aufrufe bei kaputtem JSON · **273** Tests grün; DCO-Trailer ergänzt, CI-Freigabe ausstehend | 🟡 Offen |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Kein versehentlicher „Thinking“-Modus durch Nutzertext · **173** Tests grün; DCO-Trailer ergänzt, CI-Freigabe ausstehend | 🟡 Offen |
 |  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Tool-Aufrufe in der Ollama-kompatiblen Chat-API erhalten · **65** Tests grün; DCO-Trailer ergänzt, CI-Freigabe ausstehend | 🟡 Offen |
+| [Ray](https://github.com/ray-project/ray) | [#69701](https://github.com/ray-project/ray/pull/69701) | Zuletzt genutzte Prefix-Cache-Replikate nach Lastspitzen bevorzugen · 51 Nicht-Actor-Tests laut Autor; CPU-Simulation mit 4 Replikaten **2,1 → 1,0 Replikate/Dokument**, Ray-Actor-Tests ausstehend | 🟡 Offen |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | API-Schlüssel aus Datei statt Argumenten oder Umgebung lesen; bei zu offenen Dateirechten warnen · CI wartet auf Maintainer-Freigabe | 🟡 Offen |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | LoRA-Metadaten in einem Schritt hochladen · **0,91 → 0,21 ms** isoliert; 8K-Offload-E2E gleichauf (`±0,5 %`, `15–30 %` der Schritte) | 🟡 Offen |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Grenz- und Layoutprüfungen für das KV-Cache-Umsortieren | 🟡 Offen |
@@ -64,11 +65,11 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 </details>
 
 <details>
-<summary><strong>Computer Vision, Video und 3D</strong> · 11 Projekte · 16 PRs · 7 übernommen</summary>
+<summary><strong>Computer Vision, Video und 3D</strong> · 11 Projekte · 16 PRs · 8 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
-| [ai-avatar-system](https://github.com/PunithVT/ai-avatar-system) | [#42](https://github.com/PunithVT/ai-avatar-system/pull/42) | HTTP-, Anmelde- und Antwortformatfehler beim Abrufen der Avatare melden statt abzustürzen · Autor prüfte 7 Stub-Fälle; CI wartet auf Maintainer-Freigabe | 🟡 Offen |
+| [ai-avatar-system](https://github.com/PunithVT/ai-avatar-system) | [#42](https://github.com/PunithVT/ai-avatar-system/pull/42) | HTTP-, Anmelde- und Antwortformatfehler beim Abrufen der Avatare melden statt abzustürzen · Autor prüfte 7 Stub-Fälle; finale CI grün | ✅ Übernommen |
 | [LongVT](https://github.com/EvolvingLMMs-Lab/LongVT) | [#28](https://github.com/EvolvingLMMs-Lab/LongVT/pull/28) | Richtiges Feld für CharXiv-Prompts · Treffer **234 → 1.000** von 1.000 | ✅ Übernommen |
 |  | [#29](https://github.com/EvolvingLMMs-Lab/LongVT/pull/29) | Untertitel für .MP4- und .mkv-Videos erhalten | ✅ Übernommen |
 |  | [#30](https://github.com/EvolvingLMMs-Lab/LongVT/pull/30) | Szenenzeiten dem richtigen Video zuordnen · korrekt **5/24 → 24/24** | ✅ Übernommen |
@@ -82,7 +83,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | [#232](https://github.com/Topdu/OpenOCR/pull/232) | Geprüfte Polygone wiederverwenden · **85,5 → 27,0 ms**, gleiche Werte | 🟡 Offen |
 | [SDST](https://github.com/davidpujol/SDST) | [#3](https://github.com/davidpujol/SDST/pull/3) | Überlappungen nur einmal berechnen · **2,6–2,8×** schneller, gleiche Ergebnisse | 🟡 Offen |
 | [NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | [#2904](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2904) | Sensor-ID nicht mehr als Stream-ID zwischenspeichern | 🟡 Offen |
-|  | [#2912](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2912) | KAFKA_ENABLED=false für Nachrichten-/Fehlerbus beachten, Redis unverändert · 9/9 isolierte Fälle laut Autor; Doku-Review und CI-Freigabe ausstehend | 🟡 Offen |
+|  | [#2912](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2912) | KAFKA_ENABLED=false für Nachrichten-/Fehlerbus beachten, Redis unverändert · 9/9 isolierte Fälle laut Autor; Compose/Doku angepasst, CI-Freigabe ausstehend | 🟡 Offen |
 | [gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) | [#13](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation/pull/13) | Abschluss gleichnamiger Lektionen per Index markieren · Regression laut Autor geprüft; kein vollständiger Upload-Test | 🟡 Offen |
 
 </details>
