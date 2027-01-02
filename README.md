@@ -18,8 +18,8 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 
 <p align="center">
   <strong>46</strong> pull requests &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>18</strong> merged</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> open</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>19</strong> merged</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> open</a> &nbsp;·&nbsp;
   <strong>36</strong> projects
 </p>
 <p align="center"><sub>Updated 2 Jan 2027</sub></p>
@@ -49,7 +49,7 @@ I'm a senior AI engineer and researcher based in Ho Chi Minh City. I work on com
 |  | [#2660](https://github.com/jesdga95/basalt/pull/2660) | Stop the disconnect watcher from busy-looping · CPU **100% → 0.1%** | ✅ Merged |
 |  | [#2760](https://github.com/jesdga95/basalt/pull/2760) | Split wide BF16/Q8 kernels across 4 warps · **1.17–2.56×** faster | ✅ Merged |
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: decode quantized weights once for several tokens · **1.8–2.5%** less CPU time, same output | ✅ Merged |
-|  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Allow prompt-lookup adoption for seeded or known undrawn drafts while retaining the sampling-bias guard · author CPU unit tests pass; E2E pending, CI running | 🟡 Open |
+|  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Allow prompt-lookup adoption for seeded or known undrawn drafts, retain sampling-bias guard · maintainer RTX 5090 seeded Mistral-5 ABBA: text **256.3 → 490.3 tok/s**, tool **252.8 → 304.7 tok/s**, matching replies; CI passed | ✅ Merged |
 | [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Wait for submitted batch jobs before propagating errors to prevent use-after-free · **37** checks passed, 1 skipped | ✅ Merged |
 | [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Don't lose tool calls after broken JSON · **273** tests pass | 🟡 Open |
 |  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Don't switch on “thinking” mode because of user text · **173** tests pass | 🟡 Open |
