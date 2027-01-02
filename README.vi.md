@@ -17,9 +17,9 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 ## Những đóng góp của tôi
 
 <p align="center">
-  <strong>46</strong> pull request &nbsp;·&nbsp;
+  <strong>47</strong> pull request &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>19</strong> đã gộp</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> đang mở</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> đang mở</a> &nbsp;·&nbsp;
   <strong>36</strong> dự án
 </p>
 <p align="center"><sub>Cập nhật 02/01/2027</sub></p>
@@ -51,9 +51,9 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: giải mã trọng số một lần cho nhiều token · giảm **1,8–2,5%** thời gian CPU, đầu ra không đổi | ✅ Đã gộp |
 |  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Cho phép dùng prompt-lookup với draft có seed hoặc xác nhận không lấy mẫu, giữ cơ chế tránh sai lệch · maintainer đo ABBA Mistral-5 có seed trên RTX 5090: văn bản **256,3 → 490,3 tok/s**, công cụ **252,8 → 304,7 tok/s**, phản hồi khớp; kiểm tra độc lập trên Windows: chép văn bản **512 → 863 tok/s**, công cụ **543 → 680**, tốc độ sinh test mới trong dao động giữa các lần chạy; CI đạt | ✅ Đã gộp |
 | [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Chờ tác vụ đã gửi chạy xong rồi mới báo lỗi, tránh truy cập bộ nhớ đã giải phóng · **37** kiểm tra đạt, 1 bỏ qua | ✅ Đã gộp |
-| [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Không mất lời gọi công cụ khi gặp JSON lỗi · **273** test đạt | 🟡 Đang mở |
-|  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Không bật nhầm chế độ “thinking” vì nội dung người dùng · **173** test đạt | 🟡 Đang mở |
-|  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Giữ lời gọi công cụ trong API chat kiểu Ollama · **65** test đạt | 🟡 Đang mở |
+| [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Không mất lời gọi công cụ khi gặp JSON lỗi · **273** test đạt; đã thêm DCO, CI chờ duyệt | 🟡 Đang mở |
+|  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Không bật nhầm chế độ “thinking” vì nội dung người dùng · **173** test đạt; đã thêm DCO, CI chờ duyệt | 🟡 Đang mở |
+|  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Giữ lời gọi công cụ trong API chat kiểu Ollama · **65** test đạt; đã thêm DCO, CI chờ duyệt | 🟡 Đang mở |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | Đọc API key từ tệp thay cho tham số hoặc biến môi trường; cảnh báo quyền tệp quá rộng · CI chờ maintainer duyệt | 🟡 Đang mở |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | Gộp việc nạp metadata LoRA thành một bước · **0,91 → 0,21 ms** mức thành phần; E2E offload 8K khớp block ngang nhau (`±0,5%`, chạy `15–30%` số step) | 🟡 Đang mở |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Thêm kiểm tra biên và bố cục bộ nhớ cho bước xáo KV cache | 🟡 Đang mở |
@@ -64,7 +64,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 </details>
 
 <details>
-<summary><strong>Thị giác máy tính, video và 3D</strong> · 11 dự án · 15 PR · 7 đã gộp</summary>
+<summary><strong>Thị giác máy tính, video và 3D</strong> · 11 dự án · 16 PR · 7 đã gộp</summary>
 
 | Dự án | PR | Nội dung | Trạng thái |
 | :--- | :--- | :--- | :--- |
@@ -82,6 +82,7 @@ Tôi là kỹ sư AI cao cấp và nhà nghiên cứu ở TP. Hồ Chí Minh. T�
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | [#232](https://github.com/Topdu/OpenOCR/pull/232) | Tái dùng đa giác đã kiểm tra khi đánh giá · **85,5 → 27,0 ms**, điểm không đổi | 🟡 Đang mở |
 | [SDST](https://github.com/davidpujol/SDST) | [#3](https://github.com/davidpujol/SDST/pull/3) | Chỉ tính độ trùng một lần · nhanh hơn **2,6–2,8×**, kết quả không đổi | 🟡 Đang mở |
 | [NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | [#2904](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2904) | Không lưu nhầm mã cảm biến thành mã luồng | 🟡 Đang mở |
+|  | [#2912](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2912) | Tôn trọng KAFKA_ENABLED=false cho bus thông báo/lỗi, Redis không đổi · tác giả kiểm tra 9/9 trường hợp tách riêng đạt; còn review tài liệu và CI | 🟡 Đang mở |
 | [gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) | [#13](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation/pull/13) | Sửa cập nhật bài học trùng tiêu đề theo chỉ số · tác giả kiểm tra ca hồi quy; chưa chạy tải video thực tế | 🟡 Đang mở |
 
 </details>
