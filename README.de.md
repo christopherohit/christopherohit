@@ -17,9 +17,9 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 ## Meine Open-Source-Beiträge
 
 <p align="center">
-  <strong>46</strong> Pull Requests &nbsp;·&nbsp;
+  <strong>47</strong> Pull Requests &nbsp;·&nbsp;
   <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Amerged&type=pullrequests"><strong>19</strong> übernommen</a> &nbsp;·&nbsp;
-  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>27</strong> offen</a> &nbsp;·&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Achristopherohit+-user%3Achristopherohit+is%3Aopen&type=pullrequests"><strong>28</strong> offen</a> &nbsp;·&nbsp;
   <strong>36</strong> Projekte
 </p>
 <p align="center"><sub>Stand 02.01.2027</sub></p>
@@ -51,9 +51,9 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 |  | [#4307](https://github.com/jesdga95/basalt/pull/4307) | AVX-512: quantisierte Gewichte einmal für mehrere Token dekodieren · **1,8–2,5 %** weniger CPU-Zeit, gleiche Ausgabe | ✅ Übernommen |
 |  | [#5984](https://github.com/jesdga95/basalt/pull/5984) | Prompt-Lookup bei Seed oder nachweislich nicht gezogenen Drafts zulassen, Schutz vor Stichprobenverzerrung beibehalten · Maintainer-ABBA mit gesetztem Seed, Mistral-5 und RTX 5090: Text **256,3 → 490,3 tok/s**, Tools **252,8 → 304,7 tok/s**, identische Antworten; unabhängiger Windows-Test: Textkopie **512 → 863 tok/s**, Tools **543 → 680**, neue Tests innerhalb der Laufstreuung; CI grün | ✅ Übernommen |
 | [CTranslate2](https://github.com/OpenNMT/CTranslate2) | [#2300](https://github.com/OpenNMT/CTranslate2/pull/2300) | Eingereichte Batch-Jobs vor der Fehlerweitergabe abwarten, um Zugriffe auf freigegebenen Speicher zu vermeiden · **37** Prüfungen bestanden, 1 übersprungen | ✅ Übernommen |
-| [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Keine verlorenen Tool-Aufrufe bei kaputtem JSON · **273** Tests grün | 🟡 Offen |
-|  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Kein versehentlicher „Thinking“-Modus durch Nutzertext · **173** Tests grün | 🟡 Offen |
-|  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Tool-Aufrufe in der Ollama-kompatiblen Chat-API erhalten · **65** Tests grün | 🟡 Offen |
+| [LocalAI](https://github.com/mudler/LocalAI) | [#14196](https://github.com/mudler/LocalAI/pull/14196) | Keine verlorenen Tool-Aufrufe bei kaputtem JSON · **273** Tests grün; DCO-Trailer ergänzt, CI-Freigabe ausstehend | 🟡 Offen |
+|  | [#14197](https://github.com/mudler/LocalAI/pull/14197) | Kein versehentlicher „Thinking“-Modus durch Nutzertext · **173** Tests grün; DCO-Trailer ergänzt, CI-Freigabe ausstehend | 🟡 Offen |
+|  | [#14206](https://github.com/mudler/LocalAI/pull/14206) | Tool-Aufrufe in der Ollama-kompatiblen Chat-API erhalten · **65** Tests grün; DCO-Trailer ergänzt, CI-Freigabe ausstehend | 🟡 Offen |
 | [Splash](https://github.com/incoai/splash) | [#1451](https://github.com/incoai/splash/pull/1451) | API-Schlüssel aus Datei statt Argumenten oder Umgebung lesen; bei zu offenen Dateirechten warnen · CI wartet auf Maintainer-Freigabe | 🟡 Offen |
 | [vLLM](https://github.com/vllm-project/vllm) | [#74081](https://github.com/vllm-project/vllm/pull/74081) | LoRA-Metadaten in einem Schritt hochladen · **0,91 → 0,21 ms** isoliert; 8K-Offload-E2E gleichauf (`±0,5 %`, `15–30 %` der Schritte) | 🟡 Offen |
 | [SGLang](https://github.com/sgl-project/sglang) | [#57757](https://github.com/sgl-project/sglang/pull/57757) | Grenz- und Layoutprüfungen für das KV-Cache-Umsortieren | 🟡 Offen |
@@ -64,7 +64,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 </details>
 
 <details>
-<summary><strong>Computer Vision, Video und 3D</strong> · 11 Projekte · 15 PRs · 7 übernommen</summary>
+<summary><strong>Computer Vision, Video und 3D</strong> · 11 Projekte · 16 PRs · 7 übernommen</summary>
 
 | Projekt | PR | Was es macht | Status |
 | :--- | :--- | :--- | :--- |
@@ -82,6 +82,7 @@ Ich bin Senior AI Engineer und Forscher in Ho-Chi-Minh-Stadt. Ich arbeite an Com
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | [#232](https://github.com/Topdu/OpenOCR/pull/232) | Geprüfte Polygone wiederverwenden · **85,5 → 27,0 ms**, gleiche Werte | 🟡 Offen |
 | [SDST](https://github.com/davidpujol/SDST) | [#3](https://github.com/davidpujol/SDST/pull/3) | Überlappungen nur einmal berechnen · **2,6–2,8×** schneller, gleiche Ergebnisse | 🟡 Offen |
 | [NVIDIA VSS](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | [#2904](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2904) | Sensor-ID nicht mehr als Stream-ID zwischenspeichern | 🟡 Offen |
+|  | [#2912](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization/pull/2912) | KAFKA_ENABLED=false für Nachrichten-/Fehlerbus beachten, Redis unverändert · 9/9 isolierte Fälle laut Autor; Doku-Review und CI-Freigabe ausstehend | 🟡 Offen |
 | [gemini-youtube-automation](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) | [#13](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation/pull/13) | Abschluss gleichnamiger Lektionen per Index markieren · Regression laut Autor geprüft; kein vollständiger Upload-Test | 🟡 Offen |
 
 </details>
